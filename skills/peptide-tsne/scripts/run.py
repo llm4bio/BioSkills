@@ -1,0 +1,22 @@
+import csv
+import json
+import sys
+import numpy as np
+from sklearn.preprocessing import StandardScaler
+from sklearn.manifold import TSNE
+
+with open(sys.argv[1], encoding="utf-8-sig", newline="") as stream:
+    header, *rows = csv.reader(stream)
+ids = [row[0] for row in rows]
+values = np.asarray([row[1:] for row in rows], dtype=float)
+if len(set(ids)) != len(ids) or "" in ids or len(ids) < 3:
+    raise ValueError("Need at least three distinct nonempty IDs with one row each")
+if values.shape[1] != len(header) - 1 or values.shape[1] < 2 or not np.isfinite(values).all():
+    raise ValueError("Check numeric features and header")
+if not np.any(values.std(axis=0)):
+    raise ValueError("All columns are constant")
+matrix = StandardScaler().fit_transform(values)
+output = {"ids": ids, "features": header[1:]}
+model = TSNE(perplexity=float(sys.argv[2]), random_state=42, init="random")
+output["coordinates"] = model.fit_transform(matrix).tolist()
+print(json.dumps(output, allow_nan=False))
