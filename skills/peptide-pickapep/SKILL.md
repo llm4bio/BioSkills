@@ -1,19 +1,34 @@
 ---
 name: peptide-pickapep
-description: "使用 PICKAPEP 绘制修饰肽并复查环化结构。适用于图形界面任务。"
+description: "PICKAPEP — Review modified or cyclic peptide structures in PICKAPEP. A covalent closure changes connectivity and can change mass. Verify the exported graph after each edit."
 ---
 
 # PICKAPEP
 
-确认本地或授权实例的工具版本，先用示例确认导入和导出格式。
+Review modified or cyclic peptide structures in PICKAPEP. A covalent closure changes connectivity and can change mass. Verify the exported graph after each edit.
 
-## 操作
+## Before you start
 
-1. 从 [ETH 发布记录](https://www.research-collection.ethz.ch/handle/20.500.11850/681174) 获取对应版本，先录入主链并标注末端。
-2. 逐个添加修饰和侧链连接，核对预览中的成键原子及游离基团，导出结构与描述符，记录库外残基。
+Open a compatible installation or authorized instance. Record the version, chosen options and exported fields.
 
-## 交付
+Obtain the release from the [ETH archive](https://www.research-collection.ethz.ch/handle/20.500.11850/681174). Define backbone and termini first.
 
-逐条保留输入、输出与转换状态，标出未解析单体、构型或连接。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 22](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/PharmalyticsLab/PICKAPEP)
+Apply modifications and closures one at a time. Inspect attachment atoms and remaining functional groups before library mode.
+
+## Worked example
+
+Compare linear Gly-Gly with cyclic Gly-Gly. **Expected result:** Loss of one water, 18.01056 Da.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+This control assumes a head-to-tail amide closure. A disulfide has a different mass change.
+
+Export SMILES and descriptors with custom building blocks and rejected records.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 22](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/PharmalyticsLab/PICKAPEP)

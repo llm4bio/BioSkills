@@ -1,19 +1,34 @@
 ---
 name: peptide-lstm-pep
-description: "使用 LSTM_Pep 追踪靶点条件下的 LSTM 输出。适用于结果分析任务。"
+description: "LSTM_Pep — Trace LSTM_Pep iterations and sample identities. Iteration records distinguish a new sequence from one seen in a previous round."
 ---
 
 # LSTM_Pep
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Trace LSTM_Pep iterations and sample identities. Iteration records distinguish a new sequence from one seen in a previous round.
 
-## 操作
+## Before you start
 
-1. 核对论文与本地实现版本，建立靶点、轮次、模型权重与序列 ID 的关联表。
-2. 比较各轮有效记录、天然字母表覆盖和重复比例，分列计算得分与实测结合结果。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Check the LSTM_Pep directory and archived paper data. Record target, iteration, checkpoint and sequence ID.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 124](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/haiping1010/New_peptide_iteration)
+Compare valid alphabet counts and repeats within and across iterations.
+
+## Worked example
+
+Compare AG,GS then GS,ST. **Expected result:** GS repeats.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Keep both occurrences of GS with their round IDs. Count it once when reporting unique sequences.
+
+Return lineage and overlap by round. Keep model scores separate from experimental binding.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 124](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/haiping1010/New_peptide_iteration)

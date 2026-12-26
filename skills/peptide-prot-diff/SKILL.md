@@ -1,19 +1,34 @@
 ---
 name: peptide-prot-diff
-description: "使用 ProT-Diff 核查蛋白语言模型与扩散模型的输出统计。适用于结果分析任务。"
+description: "ProT-Diff — Audit ProT-Diff stage counts and provenance. A stage audit follows how many distinct records survive successive processing steps."
 ---
 
 # ProT-Diff
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Audit ProT-Diff stage counts and provenance. A stage audit follows how many distinct records survive successive processing steps.
 
-## 操作
+## Before you start
 
-1. 分开读取扩散采样、属性筛选和实验报告中的样本数。
-2. 按阶段追踪重复、无效和缺测记录，给出每阶段有效分母和来源页码。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Extract reported totals for diffusion sampling, property filtering and experimental follow-up.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.4，参考文献 110](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://doi.org/10.1002/advs.202406305)
+Reconcile repeated IDs, missing observations and invalid rows between stages.
+
+## Worked example
+
+Check raw IDs A,B,C against filtered A,C. **Expected result:** B was removed.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The retained fraction is two thirds. Only the stage log can explain the reason B disappeared.
+
+Return stage counts with source locations and explain any attrition that cannot be assigned.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 110](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://doi.org/10.1002/advs.202406305)

@@ -1,19 +1,34 @@
 ---
 name: peptide-pu-peptides
-description: "使用 Pu-Peptides 复核正例与未标注数据的性质分类。适用于方法复现任务。"
+description: "Pu-Peptides — Evaluate positive-unlabeled peptide classification. Unlabeled means that the outcome is unknown. It can include real positives."
 ---
 
 # Pu-Peptides
 
-从原方法提取参数和数据划分。缺少定义时列出缺口，将替代实现标记为近似。
+Evaluate positive-unlabeled peptide classification. Unlabeled means that the outcome is unknown. It can include real positives.
 
-## 操作
+## Before you start
 
-1. 分别建立 P、U 与独立有标签验证集，检查样品重复与先验假设。
-2. 对比基分类器校正和可靠负例识别，输出各自的假设、验证指标和先验敏感性，保留 U 的未知状态。
+Retrieve the cited definitions before reproducing the full method. Record deviations, especially missing dictionaries or model parameters.
 
-## 交付
+Separate known positives, unlabeled records and a labeled evaluation set. Check duplicate samples.
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 133](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/ur-whitelab/pu-peptides)
+Compare base classifier adjustment and reliable-negative identification under stated class priors.
+
+## Worked example
+
+Count P,U,U,P records. **Expected result:** Two positives and two unknowns.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Only P records carry verified labels. Treating every U as a negative would introduce two unsupported labels.
+
+Report sensitivity to priors and retain unknown labels in the source table.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 133](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/ur-whitelab/pu-peptides)

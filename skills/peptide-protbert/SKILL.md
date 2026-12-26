@@ -1,19 +1,34 @@
 ---
 name: peptide-protbert
-description: "使用 ProtBERT 生成 ProtBERT 序列向量。适用于模型与权重任务。"
+description: "ProtBERT — Prepare ProtBERT inputs and check residue embeddings. ProtBERT expects amino acids as separate tokens. Some rare symbols map to an unknown marker."
 ---
 
 # ProtBERT
 
-从项目文档核对依赖、检查点、分词器或图处理版本及推理样例。缺少配套权重时报告缺项，保留可验证的输入检查。
+Prepare ProtBERT inputs and check residue embeddings. ProtBERT expects amino acids as separate tokens. Some rare symbols map to an unknown marker.
 
-## 操作
+## Before you start
 
-1. 按模型卡在残基间插空格，核实大小写和罕见字母映射。
-2. 读取 last_hidden_state，结合特殊 token 掩码和 attention mask 取有效位，核对长度。
+Match code, pretrained weights, preprocessing and task head to the same release. Without weights, check the inputs and report inference as pending.
 
-## 交付
+Use the model card convention for case and rare residues. Separate amino acids by spaces.
 
-返回 ID 对应的矩阵、列或维度定义、预处理设置及缺失记录。
+## Procedure
 
-[综述 · 正文，参考文献 74, 75](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://huggingface.co/Rostlab/prot_bert)
+Mask special and padding tokens in last_hidden_state. Track original positions through replacements.
+
+## Worked example
+
+Apply the standard U,Z,O,B replacement to AUZ. **Expected result:** A X X.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The two X tokens preserve the residue count while losing the original residue identities. Save the original string.
+
+Report mapped letters, retained length and vector dimensions for each peptide.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 74, 75](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://huggingface.co/Rostlab/prot_bert)

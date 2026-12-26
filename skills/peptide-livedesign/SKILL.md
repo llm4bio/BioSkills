@@ -1,19 +1,34 @@
 ---
 name: peptide-livedesign
-description: "使用 LiveDesign 比对大环肽并查看构效关系。适用于授权平台任务。"
+description: "LiveDesign — Compare macrocycles in LiveDesign. A head-to-tail cycle can start at any residue without changing its directed connectivity."
 ---
 
 # LiveDesign
 
-使用有权限的项目及其实际开放的功能。只有导出文件时记录文件版本、字段和可复核范围。
+Compare macrocycles in LiveDesign. A head-to-tail cycle can start at any residue without changing its directed connectivity.
 
-## 操作
+## Before you start
 
-1. 在授权项目确认单体字典和化学连接，统一环起点并保存原始编号。
-2. 运行多序列比对，用旋转等价样品检查列偏移，导出结构 ID、对齐位置和同一实验体系的活性。
+Use an authorized workspace or a project export. With an export alone, limit conclusions to the fields it contains.
 
-## 交付
+Check project monomer definitions and linkage chemistry. Preserve original residue numbering.
 
-保留原始编号、比对或检索参数及样品映射，单列无法对应的记录。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 121](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www.schrodinger.com/platform/products/livedesign/)
+Normalize cyclic starting positions and test a rotated copy in the multiple alignment view. Keep chain direction fixed.
+
+## Worked example
+
+Compare AGS and GSA as simple directed cycles. **Expected result:** Same rotation class.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Moving A from the beginning to the end rotates this simple ring. This rule assumes unchanged edge chemistry and direction.
+
+Export aligned positions and activity from comparable assays with the original index mapping.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 121](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://www.schrodinger.com/platform/products/livedesign/)

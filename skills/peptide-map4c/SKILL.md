@@ -1,29 +1,41 @@
 ---
 name: peptide-map4c
-description: "使用 MAP4C 用 mapchiral 的手性感知 MAP 指纹比较立体异构肽。适用于随附脚本任务。"
+description: "MAP4C — Compare stereoisomeric peptides with the chiral MAP fingerprint. A chiral fingerprint can change when just one stereocenter is inverted."
 ---
 
 # MAP4C
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Compare stereoisomeric peptides with the chiral MAP fingerprint. A chiral fingerprint can change when just one stereocenter is inverted.
 
-## 本地示例
+## Before you start
+
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Supply two isomeric SMILES and identify unspecified stereocenters and double bonds. The implementation is called mapchiral or MAPC.
+
+## Run locally
 
 ```bash
 python -m pip install rdkit mapchiral
 python scripts/run.py 'NCC(=O)N[C@@H](C)C(=O)O' 'NCC(=O)N[C@H](C)C(=O)O'
 ```
 
-## 操作
+## Procedure
 
-1. 以异构 SMILES 提供两分子，核对所有待比较手性中心和双键 E/Z。文献写 MAP4C，上游称 MAPC 或 mapchiral。
-2. 用相同的 `max_radius=2`、`n_permutations=2048` 和默认种子编码两者。先测自相似性，再用 `jaccard_similarity` 计算签名匹配。
-3. 报告设置、相似度、未指定中心及结构差异。近似签名碰撞时以带手性的原图复核，避免用相似度判定结构同一性。
+Use mapchiral.encode with max_radius=2 and n_permutations=2048. Check self-similarity before calling jaccard_similarity.
 
-## 交付
+## Worked example
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+Compare the Gly-Ala pair and a self-match. **Expected result:** Pair below 1 and self equal to 1.
 
-示例请求：比较一对只改变丙氨酸手性的二肽。
+This example was checked locally. Record the software version if your result differs.
 
-[综述 · 表 1 · p.4，参考文献 56](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/reymond-group/mapchiral)
+## How to interpret the result
+
+Compare the reported number with the self-match of 1. A lower value reflects a fingerprint difference. Use a separate assay to assess activity.
+
+Return signature similarity and structural differences. Use the original graph to resolve collisions.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 56](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/reymond-group/mapchiral)

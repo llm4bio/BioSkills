@@ -1,26 +1,41 @@
 ---
 name: peptide-atom-pair
-description: "使用 Atom Pair 计算原子对指纹。适用于随附脚本任务。"
+description: "Atom Pair — Compute atom-pair fingerprints for two peptide structures. An atom pair records two atom environments and their separation. Folding can merge different features."
 ---
 
 # Atom Pair
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Compute atom-pair fingerprints for two peptide structures. An atom pair records two atom environments and their separation. Folding can merge different features.
 
-## 本地示例
+## Before you start
+
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Use identical component handling and topological distance settings for both molecules.
+
+## Run locally
 
 ```bash
 python -m pip install rdkit
 python scripts/run.py 'NCC(=O)N[C@@H](C)C(=O)O' 'NCC(=O)N[C@H](C)C(=O)O'
 ```
 
-## 操作
+## Procedure
 
-1. 指定拓扑距离、手性与位长，确保两个输入的组分处理一致。
-2. 用相同发生器编码并报告按位相似度，核查长程距离上限与哈希碰撞。
+Encode with the same RDKit generator, chirality enabled and 2048 bits. Inspect long-distance limits and folding collisions.
 
-## 交付
+## Worked example
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+Fingerprint the first example against itself. **Expected result:** 2048 bits and self-similarity 1.
 
-[综述 · 正文，参考文献 53](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/rdkit/rdkit)
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+Repeat the same SMILES twice for the self-control. The provided stereoisomer pair can also collide in this representation.
+
+Report active bits and similarities. Chirality settings alone cannot guarantee distinct bit vectors.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.9, ref. 53](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/rdkit/rdkit)

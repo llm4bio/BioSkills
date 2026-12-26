@@ -1,26 +1,44 @@
 ---
 name: peptide-cyclicpeptide
-description: "使用 Cyclicpeptide 解析环肽单体与额外连接。适用于随附脚本任务。"
+description: "Cyclicpeptide — Read cyclic peptide monomers and extra connections. A cyclic peptide has at least one extra connection beyond the open backbone. Node zero is the first monomer here."
 ---
 
 # Cyclicpeptide
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Read cyclic peptide monomers and extra connections. A cyclic peptide has at least one extra connection beyond the open backbone. Node zero is the first monomer here.
 
-## 本地示例
+## Before you start
+
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Use IUPAC condensed notation or comma-separated graph nodes followed by space-separated @i,j edges. Graph indices start at zero.
+
+## Run locally
+
+The parser alone uses the package data and the Python standard library. The minimal install below skips dependencies for unrelated modules. Use the full upstream environment for other modules.
 
 ```bash
-python -m pip install cyclicpeptide==1.4.2
+python -m pip install --no-deps cyclicpeptide==1.4.2
 python scripts/run.py Ala-Gly-Ser
+python scripts/run.py 'Ala,Gly,Ser @0,2'
 ```
 
-## 操作
+## Procedure
 
-1. 选用上游支持的序列语法，保留分支和闭环编号，先用线性对照检查默认边定义。
-2. 调用 SequenceTransformer.read_sequence，核对额外边与隐含主链，比较旋转前后的图同构性，单独记录手性。
+Call SequenceTransformer.read_sequence. Check implicit backbone order separately from extra edges. Confirm attachment chemistry from the source structure.
 
-## 交付
+## Worked example
 
-逐条保留输入、输出与转换状态，标出未解析单体、构型或连接。
+Read Ala,Gly,Ser @0,2. **Expected result:** One edge from 0 to 2.
 
-[综述 · 表 1 · p.6，参考文献 123](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/dfwlab/cyclicpeptide)
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+The implicit edges connect 0 to 1 and 1 to 2. The extra edge connects the first and last monomers.
+
+Return syntax, ordered nodes and extra edges. A graph edge alone leaves attachment atoms and stereochemistry unresolved.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 123](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/dfwlab/cyclicpeptide)

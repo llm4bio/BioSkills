@@ -1,19 +1,34 @@
 ---
 name: peptide-pepsysco
-description: "使用 PepSySco 评估线性肽合成成功评分。适用于在线工具任务。"
+description: "PepSySco — Interpret peptide synthesis success predictions. A success prediction can be checked against completed synthesis records. Pending samples have no known outcome."
 ---
 
 # PepSySco
 
-先核实服务可用性和输入约定。仅将允许外发的记录提交到站点。服务离线时可读取已下载的结果表。
+Interpret peptide synthesis success predictions. A success prediction can be checked against completed synthesis records. Pending samples have no known outcome.
 
-## 操作
+## Before you start
 
-1. 根据服务输入说明确认长度、残基及输入格式，保留样品编号。
-2. 记录评分尺度与失败类别，按历史合成批次对照实际成败，另列纯度及产率数据。
+Use a public example or data cleared for external submission. If the service is unavailable, work from an existing export and record its date.
 
-## 交付
+Check the accepted length, alphabet and sequence format with a reference record.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 136](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://tools.iedb.org/pepsysco/)
+Match predictions to historical synthesis batches using stable IDs. Exclude samples without known outcomes from accuracy estimates.
+
+## Worked example
+
+Count success,failure,pending. **Expected result:** One success among two completed.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Exclude pending records from the measured denominator and show the pending count separately.
+
+Return score scale and batch-level outcomes. Keep measured purity and yield in their own fields.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 136](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://tools.iedb.org/pepsysco/)

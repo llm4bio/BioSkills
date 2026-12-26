@@ -1,19 +1,34 @@
 ---
 name: peptide-helm-gpt
-description: "使用 HELM-GPT 验证生成的 HELM 语法和属性记录。适用于结果分析任务。"
+description: "HELM-GPT — Check HELM-GPT outputs for complete notation and score coverage. Generated text can end midway through a polymer. Syntax is the first check before building a graph."
 ---
 
 # HELM-GPT
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Check HELM-GPT outputs for complete notation and score coverage. Generated text can end midway through a polymer. Syntax is the first check before building a graph.
 
-## 操作
+## Before you start
 
-1. 根据 generate.py 输出检查单体词表、长度截断及显式连接端点。
-2. 将 HELM 解析成功、原子图重建成功及有评分的数量分列，分开核对 KRAS 与通透性评分单位。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Inspect generate.py exports for truncated sections, unknown monomers and link endpoints.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 41](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/charlesxu90/helm-gpt)
+Track syntactically complete records, successful graph reconstructions and scored molecules separately.
+
+## Worked example
+
+Compare a complete AG chain with an incomplete string. **Expected result:** One parses.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+A missing closing brace prevents the parser from completing the chain. Separate syntax failures from scoring failures.
+
+Return failure stages and independent KRAS and permeability fields with units or score direction.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 41](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/charlesxu90/helm-gpt)

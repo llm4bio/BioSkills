@@ -1,19 +1,34 @@
 ---
 name: peptide-tox-nb
-description: "使用 Naïve Bayes 审核抗菌肽毒性朴素贝叶斯结果。适用于结果分析任务。"
+description: "Naïve Bayes — Review naive Bayes peptide toxicity evaluations. A false negative is a known positive that the model missed. Unknown labels have no place in that denominator."
 ---
 
 # Naïve Bayes
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Review naive Bayes peptide toxicity evaluations. A false negative is a known positive that the model missed. Unknown labels have no place in that denominator.
 
-## 操作
+## Before you start
 
-1. 核对毒性定义、阳性先验与理化特征缺失处理，区分未测记录。
-2. 按独立实验批次复算假阴性率，列出概率校准分箱与每箱有效例数。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Identify endpoint, class prior, missing-feature handling and unmeasured labels.
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+## Procedure
 
-[综述 · 表 1 · p.4，参考文献 100](https://doi.org/10.1016/j.drudis.2026.104612)
+Recompute false negatives within each independent assay batch. Bin predicted probabilities only when calibrated values exist.
+
+## Worked example
+
+One miss among four known positives and one unknown. **Expected result:** False-negative rate 0.25.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Divide the one missed positive by the four measured positives. Counting the unknown would underestimate the miss rate.
+
+Return false-negative fractions and sample counts per calibration bin.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 100](https://doi.org/10.1016/j.drudis.2026.104612)

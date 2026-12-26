@@ -1,22 +1,34 @@
 ---
 name: peptide-biln
-description: "使用 BILN 使用 BILN-converter 双向转换 HELM 与 Boehringer Ingelheim Line Notation。适用于上游命令任务。"
+description: "BILN — Convert BILN to HELM and back with BILN-converter. BILN uses dashes for a peptide backbone and explicit annotations for additional links."
 ---
 
 # BILN
 
-从上游发行版或源码环境运行，先核对帮助信息、输入路径和输出位置。在独立工作目录保留命令和错误日志。
+Convert BILN to HELM and back with BILN-converter. BILN uses dashes for a peptide backbone and explicit annotations for additional links.
 
-## 操作
+## Before you start
 
-1. 保留链分隔符、带括号的连接编号及附着点。逐字核对词典中的大小写和方括号内的单体名。
-2. 在上游目录运行 `python BILN.py --biln A-G-S`，反向用 `python BILN.py --helm 'PEPTIDE1{A.G.S}$$$$'`。批量依照仓库样例使用 `--table_biln` 或 `--table_helm`，保存行号。
-3. 按单体顺序、端基和成对连接核对回转结果。编号可被重排，比较实际边。未映射单体单列并保留原串。
+Use the upstream release linked below. Verify filenames and flags in the installed version and save its output in a fresh directory.
 
-## 交付
+Preserve case, chain boundaries, bracketed monomers, link IDs and attachment numbers.
 
-逐条保留输入、输出与转换状态，标出未解析单体、构型或连接。
+## Procedure
 
-示例请求：把 A-G-S 从 BILN 转成 HELM 后复核。
+In the upstream checkout run `python BILN.py --biln A-G-S`, then `python BILN.py --helm 'PEPTIDE1{A.G.S}$$$$V2.0'`. Use --table_biln or --table_helm for upstream sample files in separate working directories.
 
-[综述 · 表 1 · p.4，参考文献 43](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/rochoa85/BILN-converter)
+## Worked example
+
+Convert A-G-S to HELM and back. **Expected result:** A-G-S.
+
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+Expect PEPTIDE1{A.G.S}$$V2.0 in the forward direction. The three one-letter codes should survive the reverse conversion.
+
+Compare actual endpoints after renumbering. Return both strings, termini and any unmapped symbols.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 43](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/rochoa85/BILN-converter)

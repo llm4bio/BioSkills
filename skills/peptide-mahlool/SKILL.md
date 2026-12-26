@@ -1,19 +1,34 @@
 ---
 name: peptide-mahlool
-description: "使用 MahLooL 读取短肽溶解性分类。适用于在线工具任务。"
+description: "MahLooL — Read short-peptide solubility scores from MahLooL. A solubility class indicates which side of a model cutoff a sample falls on."
 ---
 
 # MahLooL
 
-先核实服务可用性和输入约定。仅将允许外发的记录提交到站点。服务离线时可读取已下载的结果表。
+Read short-peptide solubility scores from MahLooL. A solubility class indicates which side of a model cutoff a sample falls on.
 
-## 操作
+## Before you start
 
-1. 从 Peptide Dashboard 或仓库 examples 进入 solubility 模块，核对阳性类别和最大长度。
-2. 保存原始分值与阈值，按长度标注外推样本，区分分类输出和有浓度单位的实测值。
+Use a public example or data cleared for external submission. If the service is unavailable, work from an existing export and record its date.
 
-## 交付
+Choose solubility in Peptide Dashboard or its examples. Check the length limit and meaning of a positive label.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 118](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/ur-whitelab/peptide-dashboard)
+Preserve score and decision threshold. Flag samples outside the supported length range.
+
+## Worked example
+
+Apply an illustrative 0.5 cutoff to 0.6 and a missing score. **Expected result:** Positive and unknown.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+A class decision is meaningful only at the stated threshold. Keep missing values out of the fraction predicted soluble.
+
+Report predicted classes separately from concentrations measured in a solvent.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 118](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/ur-whitelab/peptide-dashboard)

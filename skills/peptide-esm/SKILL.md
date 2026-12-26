@@ -1,19 +1,34 @@
 ---
 name: peptide-esm
-description: "使用 ESM / ESM-2 提取 ESM 逐残基嵌入。适用于模型与权重任务。"
+description: "ESM / ESM-2 — Extract residue-level ESM or ESM-2 features. An embedding is a vector of numbers for each residue. Boundary tokens do not represent residues."
 ---
 
 # ESM / ESM-2
 
-从项目文档核对依赖、检查点、分词器或图处理版本及推理样例。缺少配套权重时报告缺项，保留可验证的输入检查。
+Extract residue-level ESM or ESM-2 features. An embedding is a vector of numbers for each residue. Boundary tokens do not represent residues.
 
-## 操作
+## Before you start
 
-1. 选定检查点与返回层，使用配套 alphabet 的 batch converter，逐条核对 token 长度。
-2. 在评估模式提取 representations，去除起止和填充位置，输出每条 L×D 矩阵及可选均值。
+Match code, pretrained weights, preprocessing and task head to the same release. Without weights, check the inputs and report inference as pending.
 
-## 交付
+Select checkpoint and layer. Use its alphabet batch converter and check token count per sequence.
 
-返回 ID 对应的矩阵、列或维度定义、预处理设置及缺失记录。
+## Procedure
 
-[综述 · 正文，参考文献 73](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/facebookresearch/esm)
+Run in evaluation mode. Remove beginning, end and padding tokens according to that alphabet.
+
+## Worked example
+
+Remove two boundary rows from a toy 5 by 4 tensor. **Expected result:** Three rows of width four.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The two boundary rows are excluded before pooling. The embedding width remains unchanged.
+
+Return a length-by-width matrix and optional masked mean. Verify one output row per residue.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 73](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/Biohub/esm-archive)

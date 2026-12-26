@@ -1,19 +1,34 @@
 ---
 name: peptide-momdtdsrl
-description: "使用 Goal directed sequence optimization / MomdTDSRL 检查目标导向强化学习的奖励记录。适用于结果分析任务。"
+description: "Goal directed sequence optimization / MomdTDSRL — Audit reward histories in goal-directed peptide sequence optimization. A combined reward is a weighted summary. Logging the terms lets you reproduce the total."
 ---
 
 # Goal directed sequence optimization / MomdTDSRL
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Audit reward histories in goal-directed peptide sequence optimization. A combined reward is a weighted summary. Logging the terms lets you reproduce the total.
 
-## 操作
+## Before you start
 
-1. 按论文 bbae444 还原目标名称、方向与归一化约定，导入已有训练日志。
-2. 对齐迭代轮次与独立运行，分别绘制分项和总奖励，报告缺失项、有效率及多样性变化。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Use paper bbae444 to define each objective, sign and scaling. Recover independent run IDs and epochs.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 111](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/p1acemker/MomdTDSRL)
+Compare logged totals to the documented combination of objective terms. Mark missing components.
+
+## Worked example
+
+Weight 0.8 and 0.4 equally. **Expected result:** Total 0.6.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Multiply each term by 0.5 before adding. For real logs, use the recorded weights and score transforms.
+
+Plot individual and overall rewards by epoch with validity and diversity counts.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 111](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/p1acemker/MomdTDSRL)

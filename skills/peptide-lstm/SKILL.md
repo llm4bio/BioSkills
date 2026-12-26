@@ -1,19 +1,34 @@
 ---
 name: peptide-lstm
-description: "使用 Long Short-Term Memory 区分抗菌和降压肽 LSTM 基准。适用于结果分析任务。"
+description: "Long Short-Term Memory — Distinguish the antibacterial and antihypertensive LSTM benchmarks. A recurrent model reads residues in order. Truncation discards part of a long input."
 ---
 
 # Long Short-Term Memory
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Distinguish the antibacterial and antihypertensive LSTM benchmarks. A recurrent model reads residues in order. Truncation discards part of a long input.
 
-## 操作
+## Before you start
 
-1. 依据原文 104 或 105 选定终点，记录字母表、填充方向和截断长度。
-2. 按有效长度核对预测与原始标签，分别报告分类误差或连续值残差，隔离截断样品。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Select reference 104 or 105 and recover alphabet, padding direction and maximum length.
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+## Procedure
 
-[综述 · 表 1 · p.4，参考文献 104, 105](https://doi.org/10.1016/j.drudis.2026.104612)
+Align predictions to original IDs and mark truncated records using effective lengths.
+
+## Worked example
+
+With a toy limit of three, check AG and AGST. **Expected result:** Only AGST is truncated.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The final T falls outside the toy input window. Mark this row before comparing length groups.
+
+Return classification errors or continuous residuals by length for each endpoint separately.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 104, 105](https://doi.org/10.1016/j.drudis.2026.104612)

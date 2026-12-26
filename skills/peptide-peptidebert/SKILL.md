@@ -1,19 +1,34 @@
 ---
 name: peptide-peptidebert
-description: "使用 PeptideBERT 核对溶血、溶解性或抗污三类预测。适用于模型与权重任务。"
+description: "PeptideBERT — Review hemolysis, solubility or nonfouling scores from PeptideBERT. One sequence can have different labels for different properties. Each task needs its own readout."
 ---
 
 # PeptideBERT
 
-从项目文档核对依赖、检查点、分词器或图处理版本及推理样例。缺少配套权重时报告缺项，保留可验证的输入检查。
+Review hemolysis, solubility or nonfouling scores from PeptideBERT. One sequence can have different labels for different properties. Each task needs its own readout.
 
-## 操作
+## Before you start
 
-1. 指定一个终点并核对对应检查点，检查 data/split_augment.py 对重复序列和数据增强的处理。
-2. 验证注意力掩码和标签编码，按任务分列原始分值、阈值及截断记录，独立评估每个分类头。
+Match code, pretrained weights, preprocessing and task head to the same release. Without weights, check the inputs and report inference as pending.
 
-## 交付
+Pick one endpoint and corresponding weights. Inspect data/split_augment.py for duplicate handling.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 106](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/ChakradharG/PeptideBERT)
+Check attention masks, class encoding and truncation. Keep augmented versions within their original split.
+
+## Worked example
+
+Select solubility from hemolysis 0.1 and solubility 0.8. **Expected result:** 0.8.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Select by field name. Averaging scores for different tasks would hide which property was predicted.
+
+Return one labeled score column per endpoint with thresholds and missing flags.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 106](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/ChakradharG/PeptideBERT)

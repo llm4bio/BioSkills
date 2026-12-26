@@ -1,19 +1,34 @@
 ---
 name: peptide-profet
-description: "使用 ProFET 提取蛋白序列衍生特征并检查短肽适用性。适用于软件接口任务。"
+description: "ProFET — Check sequence-derived ProFET features for short peptides. Many protein features count local windows. Short peptides may have no valid windows."
 ---
 
 # ProFET
 
-先核对上游版本、依赖与示例入口。用发行版示例确认返回字段，再映射实际数据。
+Check sequence-derived ProFET features for short peptides. Many protein features count local windows. Short peptides may have no valid windows.
 
-## 操作
+## Before you start
 
-1. 用上游 FASTA 样例确认特征提取入口，保留序列 ID 与长度。
-2. 分组核查组成、局部窗口和理化特征，标记短于窗口的记录，输出列词典和缺失率。
+Check the upstream release, dependency file and example inputs before processing your own records. Preserve version and sample IDs.
 
-## 交付
+Run the upstream FASTA example and preserve record IDs and lengths.
 
-返回 ID 对应的矩阵、列或维度定义、预处理设置及缺失记录。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 66](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/ddofer/ProFET)
+Group composition, local-window and physicochemical columns. Identify windows longer than each record.
+
+## Worked example
+
+Count windows of length four in AGS. **Expected result:** Zero windows.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+A window can start only if all of its residues fit. Use a missing-value flag for features that require a longer sequence.
+
+Return feature definitions and missing fractions. Mark unavailable windows explicitly.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 66](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/ddofer/ProFET)

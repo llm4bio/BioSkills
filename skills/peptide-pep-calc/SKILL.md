@@ -1,19 +1,34 @@
 ---
 name: peptide-pep-calc
-description: "使用 Pep-Calc.com 核对肽及类肽的质谱峰归属。适用于在线工具任务。"
+description: "Pep-Calc.com — Assign mass spectrum peaks for peptides and peptoids. Mass spectrometers report mass divided by charge. An error in parts per million scales with the reference mass."
 ---
 
 # Pep-Calc.com
 
-先核实服务可用性和输入约定。仅将允许外发的记录提交到站点。服务离线时可读取已下载的结果表。
+Assign mass spectrum peaks for peptides and peptoids. Mass spectrometers report mass divided by charge. An error in parts per million scales with the reference mass.
 
-## 操作
+## Before you start
 
-1. 输入序列并核对末端、修饰、线性或闭环类型，明确质量采用平均值还是单同位素值。
-2. 逐个记录电荷态和加合物，以 10⁶ × (实测−理论)/理论 计算 ppm 误差，保留多解峰及未指派峰。
+Use a public example or data cleared for external submission. If the service is unavailable, work from an existing export and record its date.
 
-## 交付
+Check terminal groups, modifications, ring status and isotope convention in the calculator.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 119](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www.pep-calc.com/)
+For each peak identify the adduct and charge state. Compute ppm error as one million times observed minus theoretical m/z, divided by theoretical m/z.
+
+## Worked example
+
+Compare observed 500.001 to theoretical 500.000. **Expected result:** Positive 2 ppm.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Use 1,000,000 × (500.001 − 500.000) / 500.000. A positive sign places the observed peak above the prediction.
+
+Return alternative assignments and unmatched peaks. Use signed errors and state the tolerance.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 119](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://www.pep-calc.com/)

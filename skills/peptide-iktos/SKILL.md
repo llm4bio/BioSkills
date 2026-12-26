@@ -1,19 +1,34 @@
 ---
 name: peptide-iktos
-description: "使用 Iktos PepTools 核查多层肽图指纹及预测输入。适用于授权平台任务。"
+description: "Iktos PepTools — Compare levels of peptide graph fingerprints from Iktos PepTools. Splitting each residue into backbone and side chain changes the graph and fingerprint interpretation."
 ---
 
 # Iktos PepTools
 
-使用有权限的项目及其实际开放的功能。只有导出文件时记录文件版本、字段和可复核范围。
+Compare levels of peptide graph fingerprints from Iktos PepTools. Splitting each residue into backbone and side chain changes the graph and fingerprint interpretation.
 
-## 操作
+## Before you start
 
-1. 锁定 PLN 解析器和词典，注明采用单体图、骨架与侧链分离图或药效团图。
-2. 逐层核对节点及边、ECFP 半径和位数，同配置下比较相似度，记录平台版本及不可导出的参数。
+Use an authorized workspace or a project export. With an export alone, limit conclusions to the fields it contains.
 
-## 交付
+Identify the PLN parser, monomer dictionary and representation level used for each export.
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+## Procedure
 
-[综述 · 表 1 · p.7，参考文献 64](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://iktos.ai/)
+Compare monomer, backbone-sidechain and pharmacophore nodes. Verify radius and bit length before comparing fingerprints.
+
+## Worked example
+
+Compare three single nodes with two nodes per residue. **Expected result:** 3 versus 6 nodes.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+With two nodes per residue the count doubles. Equal fingerprint length alone cannot make the representations equivalent.
+
+Group similarities by compatible graph settings. Label inaccessible proprietary parameters.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.7, ref. 64](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://iktos.ai/)

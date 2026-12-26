@@ -1,19 +1,34 @@
 ---
 name: peptide-chemberta
-description: "使用 ChemBERTa 提取 ChemBERTa 化学语言特征。适用于模型与权重任务。"
+description: "ChemBERTa — Check ChemBERTa tokenization and peptide coverage. Tokens are chunks of a chemical string. The model may truncate the end when the token budget is exceeded."
 ---
 
 # ChemBERTa
 
-从项目文档核对依赖、检查点、分词器或图处理版本及推理样例。缺少配套权重时报告缺项，保留可验证的输入检查。
+Check ChemBERTa tokenization and peptide coverage. Tokens are chunks of a chemical string. The model may truncate the end when the token budget is exceeded.
 
-## 操作
+## Before you start
 
-1. 绑定检查点与分词器，核对最大 token 数及长肽截断。
-2. 记录所取层与池化掩码，比较同图多种 SMILES 的向量漂移并报告丢失片段。
+Match code, pretrained weights, preprocessing and task head to the same release. Without weights, check the inputs and report inference as pending.
 
-## 交付
+Pair model and tokenizer revisions. Check the maximum token length including special tokens.
 
-返回 ID 对应的矩阵、列或维度定义、预处理设置及缺失记录。
+## Procedure
 
-[综述 · 正文，参考文献 81](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/seyonechithrananda/bert-loves-chemistry)
+Compare alternate SMILES for one graph under identical layer and pooling settings.
+
+## Worked example
+
+Fit nine content tokens and two special tokens into eight positions. **Expected result:** Three dropped tokens.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Only six positions remain after reserving two special tokens. The last three content tokens are lost.
+
+Return token counts, truncated fragments and any measured embedding drift.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 81](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/seyonechithrananda/bert-loves-chemistry)

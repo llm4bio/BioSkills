@@ -1,19 +1,34 @@
 ---
 name: peptide-antibp2
-description: "使用 AntiBP2 审查抗菌肽 SVM 分类报告。适用于结果分析任务。"
+description: "AntiBP2 — Audit published AntiBP2 SVM classification results. A support vector machine returns a margin relative to a decision boundary. Training overlap can inflate results."
 ---
 
 # AntiBP2
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Audit published AntiBP2 SVM classification results. A support vector machine returns a margin relative to a decision boundary. Training overlap can inflate results.
 
-## 操作
+## Before you start
 
-1. 按原文区分全长与端部特征，记录阳性定义、序列长度和负集来源。
-2. 分组核对测试集与训练集的同源重叠，按长度列出混淆矩阵，保留原始 margin 与判定阈值。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Identify terminal versus full-length features, class definitions and negative-set provenance in reference 95.
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+## Procedure
 
-[综述 · 表 1 · p.4，参考文献 95](https://doi.org/10.1016/j.drudis.2026.104612)
+Check train-test overlap by sequence family. Stratify the supplied labels and predictions by length.
+
+## Worked example
+
+Check train AGS,GAS and test AGS,TTT. **Expected result:** One overlapping sequence.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+An identical sequence appearing in both splits is a direct leak. Removing exact duplicates still leaves related sequences to inspect.
+
+Report confusion counts with the original threshold. Preserve margins separately from probabilities.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 95](https://doi.org/10.1016/j.drudis.2026.104612)

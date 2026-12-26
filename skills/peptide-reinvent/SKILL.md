@@ -1,19 +1,34 @@
 ---
 name: peptide-reinvent
-description: "使用 REINVENT 追溯 PepINVENT 与 REINVENT 的实现差异。适用于结果分析任务。"
+description: "REINVENT — Trace differences between REINVENT and PepINVENT runs. A tokenizer defines the units a model reads. Different input conventions can invalidate cross-run comparisons."
 ---
 
 # REINVENT
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Trace differences between REINVENT and PepINVENT runs. A tokenizer defines the units a model reads. Different input conventions can invalidate cross-run comparisons.
 
-## 操作
+## Before you start
 
-1. 从运行日志确定小分子基线版本、词表与评分组件，核实是否使用肽片段 tokenizer。
-2. 按输入格式、闭环支持、奖励项与失败记录整理对照表，标明版本不匹配项。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Record exact release, input vocabulary and scoring modules from the run logs. The linked REINVENT4 repository is a versioned implementation.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 正文，参考文献 127](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/MolecularAI/REINVENT4)
+Check whether the tokenizer supports peptide fragments and how closure and invalid outputs are handled.
+
+## Worked example
+
+Compare toy token vocabularies C,N,O and C,N,mask. **Expected result:** Two distinct tokens across sets.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The first set alone contains O, and the second alone contains mask. Check both differences before interpreting a model input.
+
+Compare formats, supported structures, scoring components and failed records by release.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.14, ref. 127](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/MolecularAI/REINVENT4)

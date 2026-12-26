@@ -1,19 +1,34 @@
 ---
 name: peptide-prott5
-description: "使用 ProtT5 / Prot-T5-XL 提取 ProtT5 编码器表示。适用于模型与权重任务。"
+description: "ProtT5 / Prot-T5-XL — Extract ProtT5 encoder representations. The end-of-sequence marker can be present in the attention mask. Remove it before pooling residues."
 ---
 
 # ProtT5 / Prot-T5-XL
 
-从项目文档核对依赖、检查点、分词器或图处理版本及推理样例。缺少配套权重时报告缺项，保留可验证的输入检查。
+Extract ProtT5 encoder representations. The end-of-sequence marker can be present in the attention mask. Remove it before pooling residues.
 
-## 操作
+## Before you start
 
-1. 固定模型大小、预训练语料及精度，按词表空格分词，记录未知符号。
-2. 仅取 encoder 隐状态，剔除 EOS 和补齐位置，保存逐位矩阵和池化维度。
+Match code, pretrained weights, preprocessing and task head to the same release. Without weights, check the inputs and report inference as pending.
 
-## 交付
+Fix model size, pretraining corpus and precision. Space residue tokens and log unknowns.
 
-返回 ID 对应的矩阵、列或维度定义、预处理设置及缺失记录。
+## Procedure
 
-[综述 · 正文，参考文献 74, 75](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://huggingface.co/Rostlab/prot_t5_xl_uniref50)
+Read encoder hidden states only. Remove the end token and padding using the tokenizer metadata.
+
+## Worked example
+
+Take two residues from AG,EOS,PAD. **Expected result:** Two retained positions.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+An attention mask may still include EOS. Use both the mask and the original residue count.
+
+Return per-residue features and pooled width with sequence IDs.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 74, 75](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://huggingface.co/Rostlab/prot_t5_xl_uniref50)

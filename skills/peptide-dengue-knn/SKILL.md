@@ -1,19 +1,34 @@
 ---
 name: peptide-dengue-knn
-description: "使用 k-NN 核查登革病毒相关肽的 k-NN 与 RF 文献基准。适用于结果分析任务。"
+description: "k-NN — Audit the published dengue peptide k-NN and random forest comparison. A paired benchmark requires the same observations for both classifiers."
 ---
 
 # k-NN
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Audit the published dengue peptide k-NN and random forest comparison. A paired benchmark requires the same observations for both classifiers.
 
-## 操作
+## Before you start
 
-1. 确认预印本版本并对齐三类描述符、测试编号与正类定义。
-2. 检查标准化是否仅拟合训练数据，比较两个模型在同一测试集的混淆矩阵，标明重复近邻。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Identify the preprint revision, three descriptor sets and positive class.
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+## Procedure
 
-[综述 · 表 1 · p.4，参考文献 99](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://doi.org/10.21203/rs.3.rs-1652354/v1)
+Check that scaling used training data only. Match test IDs across classifiers and flag repeated neighbors.
+
+## Worked example
+
+Match IDs 1,2,3 to 2,3,4. **Expected result:** Only 2 and 3 are paired.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Dropping unpaired records changes the denominator. Report that each method lost one observation.
+
+Report paired confusion counts and excluded IDs on a common denominator.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 99](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://doi.org/10.21203/rs.3.rs-1652354/v1)

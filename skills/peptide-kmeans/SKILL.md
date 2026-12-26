@@ -1,28 +1,51 @@
 ---
 name: peptide-kmeans
-description: "使用 K-means clustering 按连续描述符聚类肽家族。适用于随附脚本任务。"
+description: "K-means clustering — Cluster peptide descriptors and identify observed representatives. K-means groups similar rows around average points. A representative is an observed row close to its assigned center."
 ---
 
 # K-means clustering
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Cluster peptide descriptors and identify observed representatives. K-means groups similar rows around average points. A representative is an observed row close to its assigned center.
 
-## 本地示例
+## Before you start
 
-准备 features.csv，首行为表头，第一列是唯一 ID，后面至少两列有限数值，至少三行样本。末尾参数如有，代表簇数。
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Remove identifiers and labels from numeric features. Check units and constant columns.
+
+## Run locally
+
+Save the following synthetic descriptor table as `features.csv`. Use unique IDs, at least three rows and two or more finite numeric columns.
+
+```csv
+id,mass,tpsa
+a,100,20
+b,110,22
+c,300,56
+d,310,52
+```
 
 ```bash
 python -m pip install numpy scikit-learn
 python scripts/run.py features.csv 2
 ```
 
-## 操作
+## Procedure
 
-1. 准备有限数值矩阵，剔除 ID 和实验标签，核对各列量纲。
-2. 标准化后多次初始化，检查不同随机种子下的成员稳定性，返回簇大小及距中心最近的真实样本。
+Supply cluster count followed by an optional seed. Standardize columns, run ten initializations and compare memberships across seeds.
 
-## 交付
+## Worked example
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+Cluster the four sample rows into two groups. **Expected result:** Two groups of two.
 
-[综述 · 表 1 · p.4，参考文献 101](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html)
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+The light pair and heavy pair should group together. Cluster numbers can swap while membership stays the same.
+
+Return sizes, labels and the nearest member of each cluster to its own centroid.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 101](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html)

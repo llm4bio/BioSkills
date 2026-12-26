@@ -1,19 +1,34 @@
 ---
 name: peptide-avp-rf
-description: "使用 Random Forest 核查 Chang 抗病毒肽随机森林评估。适用于结果分析任务。"
+description: "Random Forest — Review antiviral peptide random forest benchmarks. Sensitivity measures recovered positives. Specificity measures correctly rejected negatives."
 ---
 
 # Random Forest
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Review antiviral peptide random forest benchmarks. Sensitivity measures recovered positives. Specificity measures correctly rejected negatives.
 
-## 操作
+## Before you start
 
-1. 提取高活性判定标准、理化描述符版本和独立测试集编号。
-2. 按实验终点拆分预测表，检查重复序列跨集合情况，分别报告灵敏度与特异度及分母。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Extract the Chang and Yang endpoint definition, descriptor version and independent test IDs.
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+## Procedure
 
-[综述 · 表 1 · p.4，参考文献 96](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://doi.org/10.1371/journal.pone.0070166)
+Separate assay endpoints and check duplicate sequences across splits.
+
+## Worked example
+
+For calls 1,0,0,0 against labels 1,1,0,0 compute both rates. **Expected result:** 0.5 and 1.0.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+One of two positives was recovered. Both negatives were correctly rejected.
+
+Recompute sensitivity and specificity with denominators. Mark a missing class as undefined.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 96](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://doi.org/10.1371/journal.pone.0070166)

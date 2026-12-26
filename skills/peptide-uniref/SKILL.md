@@ -1,19 +1,34 @@
 ---
 name: peptide-uniref
-description: "使用 UniRef 核对预训练语料中的同源簇。适用于数据库任务。"
+description: "UniRef — Check UniRef cluster membership and sequence provenance. A cluster may contain many proteins. A short peptide can be shared by more than one parent."
 ---
 
 # UniRef
 
-记录数据库版本、查询日期、检索条件及稳定标识，保留原始返回记录。
+Check UniRef cluster membership and sequence provenance. A cluster may contain many proteins. A short peptide can be shared by more than one parent.
 
-## 操作
+## Before you start
 
-1. 指定 UniRef100、90 或 50 与发布版本，以蛋白 accession 搜索成员关系。
-2. 导出簇 ID、代表序列和成员映射，标记短片段无法唯一归属的情况。
+Record the release, search terms, access date and stable identifiers. Preserve raw matches so that ambiguous records can be revisited.
 
-## 交付
+Specify a release and UniRef100, UniRef90 or UniRef50. Query by protein accession.
 
-提供可复查的来源表，区分精确匹配和推断关联。
+## Procedure
 
-[综述 · 正文，参考文献 76](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www.uniprot.org/uniref)
+Separate the representative sequence from member accessions. Check whether short fragments map to multiple parents.
+
+## Worked example
+
+Locate AG in parents MAG and AGS. **Expected result:** Two potential parents.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Both parent sequences contain the query. Retain both accessions until another field resolves the match.
+
+Return cluster IDs, release and unresolved mappings.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 76](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://www.uniprot.org/uniref)

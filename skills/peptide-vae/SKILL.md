@@ -1,19 +1,34 @@
 ---
 name: peptide-vae
-description: "使用 Variational Autoencoder 审核 Dean 与 Walper 的 VAE 生成数据。适用于结果分析任务。"
+description: "Variational Autoencoder — Audit peptide variational autoencoder output tables. A reconstruction attempts to reproduce its input. New samples require a separate evaluation."
 ---
 
 # Variational Autoencoder
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Audit peptide variational autoencoder output tables. A reconstruction attempts to reproduce its input. New samples require a separate evaluation.
 
-## 操作
+## Before you start
 
-1. 区分重构与先验采样，取原始条数、去重规则及训练集快照。
-2. 分别核算逐序列重构准确率、有效率、唯一率及训练集重叠，列明每项分母。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Separate reconstruction from prior samples and identify the training snapshot.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.4，参考文献 107](https://doi.org/10.1016/j.drudis.2026.104612)
+Match reconstructions to source records. Count valid, unique and previously observed sequences.
+
+## Worked example
+
+Reconstruct AG,GS as AG,GG. **Expected result:** One exact match in two.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+AG is recovered exactly. One incorrect residue is enough for the second sequence to fail an exact-match test.
+
+Give exact reconstruction accuracy and the denominator for every rate.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 107](https://doi.org/10.1016/j.drudis.2026.104612)

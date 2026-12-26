@@ -1,19 +1,34 @@
 ---
 name: peptide-pepland
-description: "使用 PepLand 提取含非天然单体的异构图嵌入。适用于模型与权重任务。"
+description: "PepLand — Extract heterogeneous graph embeddings for noncanonical peptides. An atom-to-fragment map connects fine chemical details to larger building blocks."
 ---
 
 # PepLand
 
-从项目文档核对依赖、检查点、分词器或图处理版本及推理样例。缺少配套权重时报告缺项，保留可验证的输入检查。
+Extract heterogeneous graph embeddings for noncanonical peptides. An atom-to-fragment map connects fine chemical details to larger building blocks.
 
-## 操作
+## Before you start
 
-1. 先用 python inference.py 复现示例，核对 PepLandFeatureExtractor 的预训练权重与片段规则。
-2. 对照 pep2fragments.py 的切分结果检查非天然残基与闭环，输出按 ID 索引的向量、池化方式及失败结构。
+Match code, pretrained weights, preprocessing and task head to the same release. Without weights, check the inputs and report inference as pending.
 
-## 交付
+Run the upstream inference.py example and check PepLandFeatureExtractor weights.
 
-返回 ID 对应的矩阵、列或维度定义、预处理设置及缺失记录。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 82](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/zhangruochi/pepland)
+Inspect pep2fragments.py output for unusual monomers, fragment membership and closures.
+
+## Worked example
+
+Check four atoms assigned to fragments 0,0,1,1. **Expected result:** Two atoms per fragment.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Every atom should appear once in this toy partition. Check that the group sizes sum to four.
+
+Deliver ID-indexed vectors with pooling method and rejected graphs.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 82](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/zhangruochi/pepland)

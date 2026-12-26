@@ -1,19 +1,34 @@
 ---
 name: peptide-pepinvent
-description: "使用 PepINVENT 检查 CHUCKLES 掩码补全的固定片段与成环约束。适用于软件接口任务。"
+description: "PepINVENT — Check fixed fragments and closures in PepINVENT completions. Masked positions may change during completion. Fixed positions should stay identical."
 ---
 
 # PepINVENT
 
-先核对上游版本、依赖与示例入口。用发行版示例确认返回字段，再映射实际数据。
+Check fixed fragments and closures in PepINVENT completions. Masked positions may change during completion. Fixed positions should stay identical.
 
-## 操作
+## Before you start
 
-1. 对照 data/query_peptide_preparation 和 input_to_sampling.py 的配置样例，保存掩码及固定区域原子映射。
-2. 对完成记录重建整图，逐位核对固定片段、D/L 手性及闭环原子，导出不合格原因和唯一结构数。
+Check the upstream release, dependency file and example inputs before processing your own records. Preserve version and sample IDs.
 
-## 交付
+Inspect data/query_peptide_preparation and data/experiment_configurations/config_sampling.json. Record masked sites and fixed fragment mappings.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.7，参考文献 18](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/MolecularAI/PepINVENT)
+Rebuild complete output graphs before comparing unmasked fragments, stereochemistry and ring endpoints.
+
+## Worked example
+
+Test A?S against AGS and AGT. **Expected result:** First preserves the fixed residues.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The middle residue is free in this example. Changing the last S to T violates the fixed region.
+
+Return unique graph counts and per-record violations. Preserve unresolved masks.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.7, ref. 18](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/MolecularAI/PepINVENT)

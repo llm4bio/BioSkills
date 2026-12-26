@@ -12,6 +12,9 @@ def parse(value):
     return molecule
 
 
+if len(sys.argv) < 2:
+    raise SystemExit("Provide at least one SMILES argument")
+
 for value in sys.argv[1:]:
     molecule = parse(value)
     print(json.dumps({

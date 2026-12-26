@@ -1,19 +1,34 @@
 ---
 name: peptide-pepsea
-description: "使用 PepSeA 对含非天然单体的 HELM 记录多序列比对。适用于软件接口任务。"
+description: "PepSeA — Align modified HELM peptides with PepSeA. A gap reserves a column for an insertion. It is not an extra residue."
 ---
 
 # PepSeA
 
-先核对上游版本、依赖与示例入口。用发行版示例确认返回字段，再映射实际数据。
+Align modified HELM peptides with PepSeA. A gap reserves a column for an insertion. It is not an extra residue.
 
-## 操作
+## Before you start
 
-1. 按仓库部署本地 FastAPI，从其接口文档读取请求结构。为 HELM 序列准备唯一 ID 和匹配单体库。
-2. 固定替换矩阵与 gap 参数，比对后移除 gap 回查单体顺序，输出原位点到列的映射和独立的交联边表。
+Check the upstream release, dependency file and example inputs before processing your own records. Preserve version and sample IDs.
 
-## 交付
+Install MAFFT and set its path in local.env. Install upstream requirements in a compatible environment and run `uvicorn alignment.api:api --env-file local.env`.
 
-保留原始编号、比对或检索参数及样品映射，单列无法对应的记录。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 42](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/Merck/PepSeA)
+Read the local API schema. Supply unique IDs and matching HELM libraries. Fix gap penalties and substitution matrix across runs.
+
+## Worked example
+
+Map residues in AG-S to one-based columns. **Expected result:** 1,2,4.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The gap at column three shifts residue three to column four. Keep a mapping for every sequence.
+
+Remove gaps to recover original monomers. Report the one-based residue-to-column mapping and keep crosslink edges separately.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 42](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/Merck/PepSeA)

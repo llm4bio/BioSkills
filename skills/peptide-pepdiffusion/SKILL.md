@@ -1,19 +1,34 @@
 ---
 name: peptide-pepdiffusion
-description: "使用 PepDiffusion 复核潜空间扩散结果的可追溯性。适用于结果分析任务。"
+description: "PepDiffusion — Trace PepDiffusion latent records through decoding. A decoder maps internal numeric representations back to sequences. A missing sequence is a failed decode."
 ---
 
 # PepDiffusion
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Trace PepDiffusion latent records through decoding. A decoder maps internal numeric representations back to sequences. A missing sequence is a failed decode.
 
-## 操作
+## Before you start
 
-1. 核对 main.py 日志中的 VAE 与 diffusion 权重组合，分开标记潜变量与解码序列。
-2. 按批次统计解码失败、重复和训练集重合，核对 combine_mem.py 合并前后的样本总数。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Identify the paired VAE and diffusion checkpoints in main.py logs. Keep latent IDs and decoded sequences linked.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 134](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/Wangyj2023/PepDiffusion)
+Reconcile counts before and after combine_mem.py. Count failed decodes before removing duplicates.
+
+## Worked example
+
+Check AG,missing,AG,GS. **Expected result:** Three valid decodes and two unique.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Keep the missing row in the decoding denominator. Deduplicate only after computing the success fraction.
+
+Return per-batch totals, duplicate counts and training overlap.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 134](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/Wangyj2023/PepDiffusion)

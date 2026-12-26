@@ -1,19 +1,34 @@
 ---
 name: peptide-peptideclm
-description: "使用 PeptideCLM 使用肽化学语言模型评估膜通透性。适用于模型与权重任务。"
+description: "PeptideCLM — Check cyclic peptide permeability predictions with PeptideCLM. PAMPA measures passive membrane permeability. The input is a chemical string and its spelling can vary."
 ---
 
 # PeptideCLM
 
-从项目文档核对依赖、检查点、分词器或图处理版本及推理样例。缺少配套权重时报告缺项，保留可验证的输入检查。
+Check cyclic peptide permeability predictions with PeptideCLM. PAMPA measures passive membrane permeability. The input is a chemical string and its spelling can vary.
 
-## 操作
+## Before you start
 
-1. 使用上游 notebook 配套的 SMILES tokenizer 和通透性分类头，记录未知 token 与截断。
-2. 按训练时的 SMILES 规则编码，对同一结构的不同写法检查预测漂移，返回模型分值及标签方向。
+Match code, pretrained weights, preprocessing and task head to the same release. Without weights, check the inputs and report inference as pending.
 
-## 交付
+Pair the original SmilesPE tokenizer with a checkpoint fine-tuned on the appropriate PAMPA endpoint. Verify head type and target transformation.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 28](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/AaronFeller/PeptideCLM)
+Check token lengths, truncation and variation between equivalent SMILES. A base checkpoint alone lacks a trained permeability readout.
+
+## Worked example
+
+Compare NCC(=O)O with O=C(O)CN. **Expected result:** Equivalent atom graph.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Both strings describe glycine from different ends. Confirm graph equality before investigating differences in predicted values.
+
+Report score units or label mapping, checkpoint revision and any out-of-domain chemistry.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 28](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/AaronFeller/PeptideCLM)

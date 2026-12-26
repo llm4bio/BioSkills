@@ -1,22 +1,34 @@
 ---
 name: peptide-map4
-description: "使用 MAP4 计算 MAP4 MinHashed atom-pair 指纹并比较肽分子。适用于上游命令任务。"
+description: "MAP4 — Compare MAP4 MinHash signatures for peptide structures. MinHash compares ordered slots in compact signatures. Repeated values in different slots do not count."
 ---
 
 # MAP4
 
-从上游发行版或源码环境运行，先核对帮助信息、输入路径和输出位置。在独立工作目录保留命令和错误日志。
+Compare MAP4 MinHash signatures for peptide structures. MinHash compares ordered slots in compact signatures. Repeated values in different slots do not count.
 
-## 操作
+## Before you start
 
-1. 准备已解析的 SMILES 及独立的 ID 表。先确认版本是原始 MinHash 签名还是折叠位向量，固定半径、维度、哈希实现与种子。
-2. 使用上游 v1.0 的 `environment.yml` 和 `test.py` 确认示例，再在该源码目录运行 `python map4.py -i peptides.smi -o fingerprints`。记录过滤行，先用同分子的两种写法检测一致性。
-3. 对同配置的 MinHash 签名统计相同下标取值相等的比例。折叠位向量另用位集 Tanimoto。需要区分异构体时对照手性感知的 MAP4C。
+Use the upstream release linked below. Verify filenames and flags in the installed version and save its output in a fresh directory.
 
-## 交付
+Use the upstream v1.0 environment and test.py. Record radius, dimensions, seed, hash implementation and any filtered IDs.
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+## Procedure
 
-示例请求：核对两批 MAP4 签名的维度和可比性。
+Run `python map4.py -i peptides.smi -o fingerprints` from the source directory. Check two equivalent SMILES first.
 
-[综述 · 表 1 · p.4，参考文献 58](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/reymond-group/map4)
+## Worked example
+
+Compare signatures [3,1,9,7] and [3,1,7,9]. **Expected result:** Half the slots agree.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The first and second slots agree. Dividing two matches by four gives 0.5 even though the overall sets of values are identical.
+
+Compare aligned signature positions by equality. Use bit Tanimoto only for folded bit vectors. Check stereoisomers separately with MAP4C.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 58](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/reymond-group/map4)

@@ -1,26 +1,41 @@
 ---
 name: peptide-maccs
-description: "使用 MACCS 计算 MACCS 结构键。适用于随附脚本任务。"
+description: "MACCS — Compare peptide substructure keys with MACCS. A key tests for a predefined structural pattern. Mirror images can activate exactly the same keys."
 ---
 
 # MACCS
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Compare peptide substructure keys with MACCS. A key tests for a predefined structural pattern. Mirror images can activate exactly the same keys.
 
-## 本地示例
+## Before you start
+
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Use the RDKit 167-position representation with reserved position zero. Record aromaticity handling.
+
+## Run locally
 
 ```bash
 python -m pip install rdkit
 python scripts/run.py 'NCC(=O)N[C@@H](C)C(=O)O' 'NCC(=O)N[C@H](C)C(=O)O'
 ```
 
-## 操作
+## Procedure
 
-1. 使用 RDKit 的 167 位表示，记录保留位及芳香性模型。
-2. 比较置位数量和交集，检查大分子结构键饱和导致的相似度偏高。
+Compare occupied positions and their overlap on two complete graphs. Test a stereoisomer pair.
 
-## 交付
+## Worked example
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+Compare the example Gly-Ala stereoisomers. **Expected result:** Tanimoto equals 1.
 
-[综述 · 正文，参考文献 47](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/rdkit/rdkit)
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+Both structures activate the same keys. A separate isomeric SMILES comparison still distinguishes them.
+
+Return occupied counts and similarities. Large molecules may saturate the available keys.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.9, ref. 47](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/rdkit/rdkit)

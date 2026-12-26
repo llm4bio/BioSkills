@@ -1,19 +1,34 @@
 ---
 name: peptide-stapep
-description: "使用 StaPep 核对烃订书肽结构与通透性模型输入。适用于软件接口任务。"
+description: "StaPep — Check stapled peptide topology for StaPep permeability analysis. A staple bridges two side chains. Its position spacing is the difference between the residue indices."
 ---
 
 # StaPep
 
-先核对上游版本、依赖与示例入口。用发行版示例确认返回字段，再映射实际数据。
+Check stapled peptide topology for StaPep permeability analysis. A staple bridges two side chains. Its position spacing is the difference between the residue indices.
 
-## 操作
+## Before you start
 
-1. 按上游 Structure 示例核对订书单体、位置间隔、端基和立体化学，保留参数文件。
-2. 检查轨迹与拓扑原子顺序并按模型字段聚合特征，输出通透性评分、轨迹时间窗及超出训练域的标记。
+Check the upstream release, dependency file and example inputs before processing your own records. Preserve version and sample IDs.
 
-## 交付
+Use the upstream Structure example to identify staple residue codes, spacing, termini and stereochemistry.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 70](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/dahuilangda/stapep_package)
+Match trajectory atom order to topology and aggregate features over the documented time window.
+
+## Worked example
+
+Check staple endpoints at positions 2 and 6. **Expected result:** Spacing of four.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Subtract the positions, 6 minus 2. There are three residues strictly between the endpoints.
+
+Report coverage of staple parameters, extrapolation flags and any available permeability score.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 70](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/dahuilangda/stapep_package)

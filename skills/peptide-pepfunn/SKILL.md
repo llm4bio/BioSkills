@@ -1,26 +1,41 @@
 ---
 name: peptide-pepfunn
-description: "使用 PepFuNN 分析天然肽电荷及合成和溶解性规则。适用于随附脚本任务。"
+description: "PepFuNN — Compute natural peptide charge and empirical PepFuNN rule counts. Rule counts identify possible handling problems. Net charge depends on pH."
 ---
 
 # PepFuNN
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Compute natural peptide charge and empirical PepFuNN rule counts. Rule counts identify possible handling problems. Net charge depends on pH.
 
-## 本地示例
+## Before you start
+
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Use the pepfunn namespace for this script. Check [PepFun2](https://github.com/rochoa85/PepFun2) separately for legacy inputs.
+
+## Run locally
 
 ```bash
 python -m pip install pepfunn==1.0.0
 python scripts/run.py AGS
 ```
 
-## 操作
+## Procedure
 
-1. 先核对新版 pepfunn 与旧版 [PepFun2](https://github.com/rochoa85/PepFun2) 的命名空间，脚本接收标准线性肽。
-2. 用 Sequence 获取净电荷与触发规则数，注明默认 pH 和经验规则，复杂肽另用上游 BILN 图指纹模块检查连接。
+Pass an uppercase standard linear sequence to Sequence. Record actual pH and net charge. For complex molecules inspect the upstream BILN monomer graph separately.
 
-## 交付
+## Worked example
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+Check AGS at the default pH. **Expected result:** pH 7 and absolute charge below 0.1.
 
-[综述 · 表 1 · p.5，参考文献 19, 131, 132](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/novonordisk-research/pepfunn)
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+An absolute net charge near zero can hide opposing charges. A rule count of one identifies one heuristic flag.
+
+Return solubility and synthesis rule violations as heuristic counts, with measured outcomes in separate fields.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 19, 131, 132](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/novonordisk-research/pepfunn)

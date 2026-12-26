@@ -1,19 +1,34 @@
 ---
 name: peptide-blast
-description: "使用 BLAST 检索短肽的局部同源匹配。适用于上游命令任务。"
+description: "BLAST — Find local alignments for short peptide queries. Local alignment can cover only part of the query. Identity alone can make a short hit look stronger than it is."
 ---
 
 # BLAST
 
-从上游发行版或源码环境运行，先核对帮助信息、输入路径和输出位置。在独立工作目录保留命令和错误日志。
+Find local alignments for short peptide queries. Local alignment can cover only part of the query. Identity alone can make a short hit look stronger than it is.
 
-## 操作
+## Before you start
 
-1. 准备标准 FASTA 及本地蛋白库，记录建库时间和过滤设置。
-2. 短肽可用 `blastp -task blastp-short -query query.fa -db proteins -outfmt "6 qseqid sseqid pident length qlen evalue bitscore"`，同时报告覆盖度和短序列偶然命中。
+Use the upstream release linked below. Verify filenames and flags in the installed version and save its output in a fresh directory.
 
-## 交付
+Use a standard FASTA file and a versioned local protein database. Record filtering settings.
 
-保留原始编号、比对或检索参数及样品映射，单列无法对应的记录。
+## Procedure
 
-[综述 · 正文，参考文献 86](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://blast.ncbi.nlm.nih.gov/)
+Run `blastp -task blastp-short -query query.fa -db proteins -outfmt "6 qseqid sseqid pident qstart qend qlen evalue bitscore"`.
+
+## Worked example
+
+Calculate coverage for query positions 2 through 5 of 8. **Expected result:** Half the query.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Inclusive coordinates span four residues. Even perfect identity in that segment covers only half the query.
+
+Calculate query coverage as (qend - qstart + 1) / qlen per hit segment. Report identity and E-value alongside coverage.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 86](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://blast.ncbi.nlm.nih.gov/)

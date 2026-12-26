@@ -1,19 +1,34 @@
 ---
 name: peptide-pdaug
-description: "使用 PDAUG 在 Galaxy 中建立肽描述符分析流程。适用于图形界面任务。"
+description: "PDAUG — Review peptide descriptor workflows in Galaxy PDAUG. Galaxy connects tools through datasets. A shuffled table can attach descriptors to the wrong sample."
 ---
 
 # PDAUG
 
-确认本地或授权实例的工具版本，先用示例确认导入和导出格式。
+Review peptide descriptor workflows in Galaxy PDAUG. Galaxy connects tools through datasets. A shuffled table can attach descriptors to the wrong sample.
 
-## 操作
+## Before you start
 
-1. 检查 Galaxy 已安装的 PDAUG 组件，将输入标为 FASTA，保留 History 和工具版本。
-2. 先运行组成与理化特征组件，核对样本键后连接可视化节点，导出 workflow、数据表及失败任务日志。
+Open a compatible installation or authorized instance. Record the version, chosen options and exported fields.
 
-## 交付
+Check installed tools and input FASTA type. Record Galaxy history and tool revisions.
 
-返回 ID 对应的矩阵、列或维度定义、预处理设置及缺失记录。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 69](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/jaidevjoshi83/pdaug)
+Run composition and physicochemical modules, then verify sample keys before connecting visualization nodes.
+
+## Worked example
+
+Join ordered IDs A,B to values B:2,A:1. **Expected result:** Values 1,2.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The input table order is reversed. Joining by ID recovers the expected order and prevents a silent label swap.
+
+Export workflow, feature table and failed job details.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 69](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/jaidevjoshi83/pdaug)

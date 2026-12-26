@@ -1,19 +1,34 @@
 ---
 name: peptide-menten
-description: "使用 Menten Platform 审查大环肽设计平台导出物。适用于授权平台任务。"
+description: "Menten Platform — Inspect macrocycle design exports from Menten Platform. Conformers are different three-dimensional arrangements of the same molecule. Count molecules and conformers separately."
 ---
 
 # Menten Platform
 
-使用有权限的项目及其实际开放的功能。只有导出文件时记录文件版本、字段和可复核范围。
+Inspect macrocycle design exports from Menten Platform. Conformers are different three-dimensional arrangements of the same molecule. Count molecules and conformers separately.
 
-## 操作
+## Before you start
 
-1. 取得项目结构文件、构象 ID、打分定义与环化约束，核实可用导出功能。
-2. 逐一核查闭环几何、构象重复与立体异构，按分子汇总构象分布并保存原始平台评分。
+Use an authorized workspace or a project export. With an export alone, limit conclusions to the fields it contains.
 
-## 交付
+Collect structure files, conformer IDs, scoring definitions and closure constraints from the project.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.7，参考文献 128](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www.menten.ai/)
+Group by molecular identity and distinguish stereoisomers. Check closure geometry and duplicate conformers.
+
+## Worked example
+
+Group scores 1.2 and 1.5 for molecule A. **Expected result:** One molecule, score range 0.3.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The range is maximum minus minimum. Report both conformations under the same molecule identifier.
+
+Report conformer counts and score ranges per molecule with original platform fields.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.7, ref. 128](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://www.menten.ai/)

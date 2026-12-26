@@ -1,19 +1,34 @@
 ---
 name: peptide-pandoragan
-description: "使用 PandoraGAN 检查抗病毒肽 GAN 的多样性报告。适用于结果分析任务。"
+description: "PandoraGAN — Measure diversity in existing PandoraGAN outputs. A generator can produce many copies of one sequence. Its dominant share measures repetition."
 ---
 
 # PandoraGAN
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Measure diversity in existing PandoraGAN outputs. A generator can produce many copies of one sequence. Its dominant share measures repetition.
 
-## 操作
+## Before you start
 
-1. 读取已有样本和训练数据，区分原始生成集与筛选后集合。
-2. 按长度报告唯一序列数、训练集交集及高频重复占比，检查生成模式塌缩。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Obtain the training snapshot, raw generated set and filtered set as separate tables.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 109](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/thoughtworks/antiviral-peptide-predictions-using-gan)
+Count unique sequences and the most frequent repeat within each length group.
+
+## Worked example
+
+Count the leading record in AG,AG,AG,GS. **Expected result:** 75 percent.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Three of four rows are AG. Reporting only two unique sequences would hide how often AG was generated.
+
+Report training overlap and repeated fractions. A few dominant sequences can indicate limited diversity.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 109](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/thoughtworks/antiviral-peptide-predictions-using-gan)

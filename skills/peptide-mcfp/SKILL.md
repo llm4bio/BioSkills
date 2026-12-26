@@ -1,22 +1,34 @@
 ---
 name: peptide-mcfp
-description: "使用 MCFP 复核 NORINE 单体组成指纹的字典覆盖和键顺序。适用于方法复现任务。"
+description: "MCFP — Audit monomer composition fingerprints against NORINE. Composition summarizes which building blocks occur. It can lose their order."
 ---
 
 # MCFP
 
-从原方法提取参数和数据划分。缺少定义时列出缺口，将替代实现标记为近似。
+Audit monomer composition fingerprints against NORINE. Composition summarizes which building blocks occur. It can lose their order.
 
-## 操作
+## Before you start
 
-1. 取得 Abdo 等人所用的 526 键有序表及填值规则，记录版本。把输入的异名、D/L 构型、修饰和重复单体映射到原键。
-2. 先用含重复单体的对照检查出现标志或计数定义。按固定键序生成向量，未知项按 ID 报告。仅有自建词典时标为自定义组成向量。
-3. 交付键索引、向量、未覆盖率和同组成异序对照。同组成的线性与环状样本可能重合，需要连接信息时配合 MSFP。
+Retrieve the cited definitions before reproducing the full method. Record deviations, especially missing dictionaries or model parameters.
 
-## 交付
+Obtain the ordered 526 keys and value conventions from Abdo et al. Map aliases, chirality and modifications to those keys.
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+## Procedure
 
-示例请求：检查两批 MCFP 的词表和未识别单体。
+Use a repeated residue to distinguish presence from counts. Track unknown symbols by input ID and mark custom vocabularies explicitly.
 
-[综述 · 表 1 · p.4，参考文献 61, 62](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www.univ-lille.fr/norine/)
+## Worked example
+
+Compare AAG with AGA using counts. **Expected result:** Same counts.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Both strings contain two alanines and one glycine. The count vector cannot recover where the glycine sits.
+
+Compare order permutations. Report key coverage and identical compositions that hide different topologies.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 61, 62](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://norine.univ-lille.fr/norine/)

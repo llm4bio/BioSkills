@@ -1,19 +1,34 @@
 ---
 name: peptide-sugar-splice
-description: "使用 NextMove Sugar & Splice 在 HELM、PLN 和原子结构之间转换。适用于授权平台任务。"
+description: "NextMove Sugar & Splice — Review licensed interconversion of HELM, PLN and atomic representations. A format conversion is useful only if chemical modifications survive it."
 ---
 
 # NextMove Sugar & Splice
 
-使用有权限的项目及其实际开放的功能。只有导出文件时记录文件版本、字段和可复核范围。
+Review licensed interconversion of HELM, PLN and atomic representations. A format conversion is useful only if chemical modifications survive it.
 
-## 操作
+## Before you start
 
-1. 核对版本的输入输出格式、单体字典与自定义片段，先转换一条含已知端基的样品。
-2. 按目标格式导出并反向读取，逐一核对端基、分支、桥联与立体中心，报告无法回转的连接。
+Use an authorized workspace or a project export. With an export alone, limit conclusions to the fields it contains.
 
-## 交付
+Check available formats and custom fragment dictionaries in the installed release.
 
-逐条保留输入、输出与转换状态，标出未解析单体、构型或连接。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 45](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www.nextmovesoftware.com/sugarnsplice.html)
+Convert a known capped peptide and import the export back. Compare terminal groups, branches, bridges and stereocenters.
+
+## Worked example
+
+Compare free glycine and N-acetylglycine as an export control. **Expected result:** 42.01056 Da difference.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The acetylated form gains C2H2O relative to free glycine. Equal masses here would warrant checking whether the cap was lost.
+
+List missing links and ambiguous monomer matches alongside both representations.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 45](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://www.nextmovesoftware.com/sugarnsplice.html)

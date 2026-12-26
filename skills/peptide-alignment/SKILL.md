@@ -1,26 +1,41 @@
 ---
 name: peptide-alignment
-description: "使用 Needleman–Wunsch / Levenshtein 计算全局比对及单位编辑距离。适用于随附脚本任务。"
+description: "Needleman–Wunsch / Levenshtein — Compute a global alignment and Levenshtein edit distance. Edit distance counts the minimum number of single-residue changes. A gap represents an insertion or deletion."
 ---
 
 # Needleman–Wunsch / Levenshtein
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Compute a global alignment and Levenshtein edit distance. Edit distance counts the minimum number of single-residue changes. A gap represents an insertion or deletion.
 
-## 本地示例
+## Before you start
+
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Use uppercase standard residues. Treat each insertion, deletion and substitution as one edit.
+
+## Run locally
 
 ```bash
 python -m pip install biopython
 python scripts/run.py AGS AGTS
 ```
 
-## 操作
+## Procedure
 
-1. 仅接受标准残基，指定全局模式与插入、删除、替换成本各 1。
-2. 报告一组最优对齐和编辑数，出现并列时保留歧义，修饰单体应按完整 token 处理。
+Align globally with zero match score and unit penalties for each unmatched residue including terminal gaps.
 
-## 交付
+## Worked example
 
-保留原始编号、比对或检索参数及样品映射，单列无法对应的记录。
+Compare AGS with AGTS. **Expected result:** One insertion.
 
-[综述 · 正文，参考文献 85, 90](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://biopython.org/)
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+Insert T between G and S. The optimal alignment places a gap in the shorter sequence.
+
+Return one optimal alignment and edit count. Flag ties and tokenize modified monomers separately.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 85, 90](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://biopython.org/)

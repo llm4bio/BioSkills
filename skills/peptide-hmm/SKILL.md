@@ -1,19 +1,34 @@
 ---
 name: peptide-hmm
-description: "使用 Profile HMM 由多序列比对建立家族 profile。适用于上游命令任务。"
+description: "Profile HMM — Build a profile hidden Markov model from a peptide alignment. A profile summarizes position-specific conservation in aligned sequences. Its match states describe consensus columns."
 ---
 
 # Profile HMM
 
-从上游发行版或源码环境运行，先核对帮助信息、输入路径和输出位置。在独立工作目录保留命令和错误日志。
+Build a profile hidden Markov model from a peptide alignment. A profile summarizes position-specific conservation in aligned sequences. Its match states describe consensus columns.
 
-## 操作
+## Before you start
 
-1. 检查 Stockholm 输入中的缺口及重复权重，使用 hmmbuild family.hmm aligned.sto。
-2. 执行 hmmsearch --tblout hits.tsv family.hmm query.fa，核对命中区间、覆盖率及偏倚修正。
+Use the upstream release linked below. Verify filenames and flags in the installed version and save its output in a fresh directory.
 
-## 交付
+Check gaps and sequence weighting in Stockholm input. Build with `hmmbuild family.hmm aligned.sto`.
 
-保留原始编号、比对或检索参数及样品映射，单列无法对应的记录。
+## Procedure
 
-[综述 · 正文，参考文献 87](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://hmmer.org/)
+Search using `hmmsearch --tblout hits.tsv --domtblout domains.tsv family.hmm query.fa`. Inspect independent domain coordinates.
+
+## Worked example
+
+Build a local PyHMMER profile from AGST and AGTT. **Expected result:** Four match states.
+
+This example uses the PyHMMER library for the profile construction step.
+
+## How to interpret the result
+
+Both inputs fill four columns. One substitution changes the residue distribution in column three.
+
+Report coverage, score, E-value and bias. Distinguish domain and full-sequence statistics.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 87](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://hmmer.org/)

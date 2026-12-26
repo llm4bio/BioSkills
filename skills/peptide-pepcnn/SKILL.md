@@ -1,19 +1,34 @@
 ---
 name: peptide-pepcnn
-description: "使用 PepCNN / Pep-CNN 辨别治疗肽分类与蛋白结合残基预测。适用于结果分析任务。"
+description: "PepCNN / Pep-CNN — Resolve the PepCNN repository and Pep-CNN paper mismatch. A residue task gives one score per protein position. A peptide classifier gives one per peptide."
 ---
 
 # PepCNN / Pep-CNN
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Resolve the PepCNN repository and Pep-CNN paper mismatch. A residue task gives one score per protein position. A peptide classifier gives one per peptide.
 
-## 操作
+## Before you start
 
-1. 表中链接 abelavit/PepCNN 使用蛋白序列、PSSM 和半球暴露信息，逐残基预测肽结合位点。文献 103 是 Zhang 与 Li 的治疗肽分类论文，卷 221 文章号 104490。
-2. 先按任务选择来源，前者对齐链号与残基编号，后者核实论文实现后按整肽 ID 统计。输出来源、预测粒度及无法核实的权重。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Reference 103 by Zhang and Li classifies therapeutic peptides. The linked abelavit repository predicts peptide-binding residues in proteins using exposure, PSSM and sequence features.
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 103](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/abelavit/PepCNN)
+For the repository align chain IDs and residue numbers. For the paper verify an independent matching implementation before using whole-peptide labels.
+
+## Worked example
+
+Check whether three residue scores fit a one-peptide target. **Expected result:** Granularity mismatch.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+A single peptide label cannot be joined directly to a vector of protein residue scores. Resolve the paper and prediction unit first.
+
+Report source, unit of prediction and any unavailable weights. Keep residue and peptide metrics separate.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 103](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/abelavit/PepCNN)

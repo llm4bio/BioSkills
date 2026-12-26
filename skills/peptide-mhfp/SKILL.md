@@ -1,19 +1,36 @@
 ---
 name: peptide-mhfp
-description: "使用 MHFP (文中 MHPF) 计算 MinHash 分子指纹。适用于方法复现任务。"
+description: "MHFP (review spelling MHPF) — Compare MinHash molecular fingerprints. Equal MinHash slots estimate the overlap between sets of molecular fragments."
 ---
 
-# MHFP (文中 MHPF)
+# MHFP (review spelling MHPF)
 
-从原方法提取参数和数据划分。缺少定义时列出缺口，将替代实现标记为近似。
+Compare MinHash molecular fingerprints. Equal MinHash slots estimate the overlap between sets of molecular fragments.
 
-## 操作
+## Before you start
 
-1. 核实实现采用的子结构片段、最小半径及环选项，区分文中拼写与软件名。
-2. 用 MHFPEncoder 生成同种子同维度签名，统计逐位置相等比例，检查同图自相似性。
+Retrieve the cited definitions before reproducing the full method. Record deviations, especially missing dictionaries or model parameters.
 
-## 交付
+The review spells this MHPF. Use the upstream MHFPEncoder and record radius, ring options, seed and signature length.
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+## Procedure
 
-[综述 · 正文 p.10](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/reymond-group/mhfp)
+For mhfp 1.9.6 use an isolated NumPy 1.26 environment if NumPy 2 raises a uint32 overflow. Encode the same structure twice as a control.
+
+## Worked example
+
+Encode glycine twice using the same encoder. **Expected result:** 2048 equal positions.
+
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+For a reproducible control in Python, import MHFPEncoder from mhfp.encoder, instantiate it once and compare two calls to encode on NCC(=O)O.
+
+Compare matching positions divided by signature length. Preserve permutation order.
+
+The NumPy 2 failure reproduced locally. The same example completed with NumPy 1.26.4.
+
+## Sources
+
+[Erckes et al., 2026 — Text p.9](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/reymond-group/mhfp)

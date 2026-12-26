@@ -1,19 +1,34 @@
 ---
 name: peptide-pdga
-description: "使用 PDGA 分析遗传算法的拓扑与 MXFP 距离。适用于软件接口任务。"
+description: "PDGA — Review topology and distance in peptide genetic algorithm results. A generation is one iteration of a genetic algorithm. Duplicate structures can exaggerate population diversity."
 ---
 
 # PDGA
 
-先核对上游版本、依赖与示例入口。用发行版示例确认返回字段，再映射实际数据。
+Review topology and distance in peptide genetic algorithm results. A generation is one iteration of a genetic algorithm. Duplicate structures can exaggerate population diversity.
 
-## 操作
+## Before you start
 
-1. 查阅 run_PDGA.py 参数顺序，记录参考分子、topology、种群与随机状态，先用上游样例检查编码。
-2. 按代提取 MXFP 距离、重复率与拓扑类别，按规范结构去重并核对距离方向，保留每代来源。
+Check the upstream release, dependency file and example inputs before processing your own records. Preserve version and sample IDs.
 
-## 交付
+Inspect run_PDGA.py for reference structure, population, topology and generation settings.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 84](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/reymond-group/PeptideDesignGA)
+Track the MXFP distance direction and remove duplicate molecular graphs within each generation.
+
+## Worked example
+
+Deduplicate glycine written in two ways within one generation. **Expected result:** One unique graph.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Canonicalizing the two spellings prevents double counting. Keep original row IDs for later tracing.
+
+Return unique structures, topology frequencies and distance distributions by generation.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 84](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/reymond-group/PeptideDesignGA)

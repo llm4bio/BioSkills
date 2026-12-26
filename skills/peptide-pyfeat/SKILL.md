@@ -1,19 +1,34 @@
 ---
 name: peptide-pyfeat
-description: "使用 PyFeat 从 FASTA 生成蛋白序列特征矩阵。适用于上游命令任务。"
+description: "PyFeat — Extract protein features from FASTA with PyFeat. A k-tuple is a run of k successive residues. Feature tables count these patterns in a fixed order."
 ---
 
 # PyFeat
 
-从上游发行版或源码环境运行，先核对帮助信息、输入路径和输出位置。在独立工作目录保留命令和错误日志。
+Extract protein features from FASTA with PyFeat. A k-tuple is a run of k successive residues. Feature tables count these patterns in a fixed order.
 
-## 操作
+## Before you start
 
-1. 运行 python main.py --help，明确选择 --sequenceType=Protein，逐行核对 --fasta 与 --label。
-2. 按上游 Protein 示例设定 --kTuple 和 --kGap，保存实际启用的特征族，检查短序列的零向量及训练测试列序。
+Use the upstream release linked below. Verify filenames and flags in the installed version and save its output in a fresh directory.
 
-## 交付
+From Codes run `python main.py --help`. Select --sequenceType=Protein and match --fasta records to --label rows.
 
-返回 ID 对应的矩阵、列或维度定义、预处理设置及缺失记录。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 67](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/mrzResearchArena/PyFeat)
+Use the upstream protein example to set --kTuple and --kGap. Verify selected features and zero vectors on short inputs.
+
+## Worked example
+
+Enumerate overlapping pairs in AGS. **Expected result:** AG and GS.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The central G belongs to both pairs. Counting nonoverlapping pairs would discard GS.
+
+Export the feature matrix with identical column order for training and evaluation.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 67](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/RafsanjaniHub/PyFeat)

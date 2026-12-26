@@ -1,19 +1,34 @@
 ---
 name: peptide-molformer
-description: "使用 MoLFormer 编码肽 SMILES 的 MoLFormer 表示。适用于模型与权重任务。"
+description: "MoLFormer — Inspect MoLFormer representations of peptide SMILES. Removing stereochemistry before encoding can collapse two different molecules to one input."
 ---
 
 # MoLFormer
 
-从项目文档核对依赖、检查点、分词器或图处理版本及推理样例。缺少配套权重时报告缺项，保留可验证的输入检查。
+Inspect MoLFormer representations of peptide SMILES. Removing stereochemistry before encoding can collapse two different molecules to one input.
 
-## 操作
+## Before you start
 
-1. 检查模型卡的规范化及立体信息处理，对 D/L 对照检查分词结果。
-2. 固定池化方式，输出有效 token 数与向量，对相同编码的异构体标注表示碰撞。
+Match code, pretrained weights, preprocessing and task head to the same release. Without weights, check the inputs and report inference as pending.
 
-## 交付
+Check the checkpoint normalization and stereo policy before tokenization.
 
-返回 ID 对应的矩阵、列或维度定义、预处理设置及缺失记录。
+## Procedure
 
-[综述 · 正文，参考文献 80](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/IBM/molformer)
+Compare a D/L pair after preprocessing. Fix pooling method and inspect token count.
+
+## Worked example
+
+Compare the Gly-Ala pair after dropping stereo. **Expected result:** Same nonisomeric string.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+If both inputs become identical before tokenization, that representation cannot distinguish their configurations.
+
+Report embedding shape and any stereochemical distinctions lost before inference.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 80](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/IBM-Labs/molformer)

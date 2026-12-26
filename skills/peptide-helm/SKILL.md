@@ -1,29 +1,42 @@
 ---
 name: peptide-helm
-description: "使用 HELM 检查 HELM 聚合物、R 基连接和自定义单体库，解析标准肽子集。适用于随附脚本任务。"
+description: "HELM — Validate HELM polymers and convert a standard single peptide to SMILES. HELM stores named polymer chains plus extra links. The simplest chain uses dots between residues."
 ---
 
 # HELM
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Validate HELM polymers and convert a standard single peptide to SMILES. HELM stores named polymer chains plus extra links. The simplest chain uses dots between residues.
 
-## 本地示例
+## Before you start
+
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Record HELM version, polymer IDs, one-based monomer positions, R groups and library version. Quote dollar signs in the shell.
+
+## Run locally
 
 ```bash
 python -m pip install rdkit
 python scripts/run.py 'PEPTIDE1{A.G.S}$$$$'
+python scripts/run.py 'PEPTIDE1{A.G.S}$$$$V2.0'
 ```
 
-## 操作
+## Procedure
 
-1. 保存 HELM 版本和单体库版本。按聚合物 ID、从 1 开始的局部位置、R 组解析显式连接，区分组信息和注释。命令行用单引号保护美元符。
-2. 普通单链可用随附 RDKit 子集检查。复杂构建用 Pistoia HELM Toolkit 加载对应单体定义，检查 R 组是否已被主链使用、跨链边是否匹配、离去基是否正确。
-3. 回报原 HELM、字典标识、显式边及解析状态。只在原子图和连接均核对后转 SMILES。子集解析失败时给出未支持的单体或语法。
+The script accepts PEPTIDE1 with standard residues, four empty section delimiters and an optional V2.0 suffix. For custom monomers or explicit edges use the Pistoia HELM Toolkit with the original library.
 
-## 交付
+## Worked example
 
-逐条保留输入、输出与转换状态，标出未解析单体、构型或连接。
+Compare standard AGS with versioned HELM from BILN. **Expected result:** Same isomeric SMILES.
 
-示例请求：验证 PEPTIDE1{A.G.S}$$$$ 并说明修饰肽的解析边界。
+This example was checked locally. Record the software version if your result differs.
 
-[综述 · 表 1 · p.4，参考文献 39, 40](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/PistoiaHELM)
+## How to interpret the result
+
+The chain A.G.S contains alanine, glycine and serine. The V2.0 suffix describes the format version and leaves those three monomers unchanged.
+
+Check attachment availability, leaving groups and cross-chain links before declaring structural equivalence. Retain unsupported input verbatim.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 39, 40](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/PistoiaHELM)

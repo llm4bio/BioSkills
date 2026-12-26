@@ -1,19 +1,34 @@
 ---
 name: peptide-gandalf
-description: "使用 GANDALF 评估肿瘤靶向肽 GAN 的生成记录。适用于结果分析任务。"
+description: "GANDALF — Review GANDALF cancer-targeting peptide generation records. Generated sequences can repeat training examples. Check novelty before interpreting a batch."
 ---
 
 # GANDALF
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Review GANDALF cancer-targeting peptide generation records. Generated sequences can repeat training examples. Check novelty before interpreting a batch.
 
-## 操作
+## Before you start
 
-1. 按 Rossetto 等人的文献 108 核对条件标签、训练样本和对照组。
-2. 按生成批次对齐序列长度，统计重复率和训练集最近邻，单列具备靶向实验数据的条目。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Recover condition labels, reference data and control groups from reference 108.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 108](https://doi.org/10.1016/j.drudis.2026.104612)
+Match length distributions and check training-set overlap in each batch.
+
+## Worked example
+
+Compare AG,AG,GS with training AG. **Expected result:** One unique unseen sequence.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+After removing the duplicate AG and matching against training, only GS remains. Novelty alone conveys no targeting evidence.
+
+Separate repeated sequences from unique records and identify which have experimental targeting data.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 108](https://doi.org/10.1016/j.drudis.2026.104612)

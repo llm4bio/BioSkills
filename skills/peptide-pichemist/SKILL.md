@@ -1,19 +1,34 @@
 ---
 name: peptide-pichemist
-description: "使用 pIChemiSt 预测修饰肽等电点并核对 pKa 来源。适用于上游命令任务。"
+description: "pIChemiSt — Estimate the isoelectric point of a peptide from ionizable groups. Ionizable groups gain or lose charge as pH changes. Their balance sets the isoelectric point."
 ---
 
 # pIChemiSt
 
-从上游发行版或源码环境运行，先核对帮助信息、输入路径和输出位置。在独立工作目录保留命令和错误日志。
+Estimate the isoelectric point of a peptide from ionizable groups. Ionizable groups gain or lose charge as pH changes. Their balance sets the isoelectric point.
 
-## 操作
+## Before you start
 
-1. 安装上游 pIChemiSt 后先用 pichemist -h 核对版本。示例运行 `pichemist -if fasta_stdin -i AGS --method pkamatcher`。
-2. 修饰肽切换为 smiles_stdin，检查端基电离设置和片段 pKa 来源，利用 --plot_ph_q_curve 检查净电荷过零区间。
+Use the upstream release linked below. Verify filenames and flags in the installed version and save its output in a fresh directory.
 
-## 交付
+Install the upstream pIChemiSt package and check pichemist -h. The isoelectric point is the pH where net charge crosses zero.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 27](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/AstraZeneca/peptide-tools)
+Run `pichemist -if fasta_stdin -i AGS --method pkamatcher`. For modified peptides use smiles_stdin and verify terminal ionization.
+
+## Worked example
+
+Run AGS with pKaMatcher in pIChemiSt 2.1.1. **Expected result:** Mean pI about 5.94.
+
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+Read the pI mean field. Different pKa models or terminal caps can shift the zero crossing.
+
+Inspect --plot_ph_q_curve and fragment pKa assignments. Report pI with method and fragment coverage.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 27](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/AstraZeneca/peptide-tools)

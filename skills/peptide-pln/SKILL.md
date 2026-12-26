@@ -1,22 +1,36 @@
 ---
 name: peptide-pln
-description: "使用 PLN 解析 Peptide Line Notation 中的单体、端基和成环标记。适用于方法复现任务。"
+description: "PLN — Parse Protein Line Notation monomers, termini and ring annotations. PLN names building blocks in order. Attachment labels add connections outside the backbone."
 ---
 
 # PLN
 
-从原方法提取参数和数据划分。缺少定义时列出缺口，将替代实现标记为近似。
+Parse Protein Line Notation monomers, termini and ring annotations. PLN names building blocks in order. Attachment labels add connections outside the backbone.
 
-## 操作
+## Before you start
 
-1. 先取得实际 PLN 方言、版本和缩写表。以 `Ala-Gly-Ser` 为线性对照，识别单字母或三字母模式。明确 N/C 端标记后再给单体编号。
-2. 把每个括号中的连接编号映射到链、位点和官能团。检查每个二元连接有两个端点并区分头尾、侧链和二硫键，保留多重标记。
-3. 交付单体表、连接边表、端基与歧义清单。缺少片段结构或连接原子时保留待定项，待词典确认后用回转结构核对。
+Retrieve the cited definitions before reproducing the full method. Record deviations, especially missing dictionaries or model parameters.
 
-## 交付
+Identify the BioChemfusion PLN version, symbol dictionary and one- or three-letter dialect. Use Ala-Gly-Ser as a linear control.
 
-逐条保留输入、输出与转换状态，标出未解析单体、构型或连接。
+## Procedure
 
-示例请求：核对一批 PLN 的二硫键与内酰胺桥位置。
+Map each connection label to chain, residue and functional group. Resolve the two endpoints of each binary link before assigning lactam or disulfide chemistry.
 
-[综述 · 表 1 · p.4，参考文献 34–36](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www.biochemfusion.com/doc/Biochemfusion_PLN_1.4_spec.pdf)
+## Worked example
+
+Index Ala-Gly-Ser from one. **Expected result:** Gly is at position 2.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Read the three groups between dashes as one token each. Number from the first residue after resolving end caps.
+
+Return the monomer and edge tables. Preserve ambiguous attachment atoms until the dictionary resolves them.
+
+The specification host had a certificate error during review. A local copy of the specification can also be used.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 34–36](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://www.biochemfusion.com/doc/Biochemfusion_PLN_1.4_spec.pdf)

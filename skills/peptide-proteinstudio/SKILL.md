@@ -1,19 +1,34 @@
 ---
 name: peptide-proteinstudio
-description: "使用 ProteinStudio (ProteinQure) 核对非天然肽模拟结果。适用于授权平台任务。"
+description: "ProteinStudio (ProteinQure) — Review simulations of noncanonical peptides in ProteinStudio. A simulation needs parameters for each atom type in its topology. A missing type blocks interpretation."
 ---
 
 # ProteinStudio (ProteinQure)
 
-使用有权限的项目及其实际开放的功能。只有导出文件时记录文件版本、字段和可复核范围。
+Review simulations of noncanonical peptides in ProteinStudio. A simulation needs parameters for each atom type in its topology. A missing type blocks interpretation.
 
-## 操作
+## Before you start
 
-1. 从项目导出单体及参数映射、原始结构、模拟条件与各重复编号。
-2. 核对每个非标残基的原子名和参数覆盖，分开汇总各重复的构象统计及模拟不确定性。
+Use an authorized workspace or a project export. With an export alone, limit conclusions to the fields it contains.
 
-## 交付
+Collect original structures, parameter mappings, simulation settings and independent run IDs.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.7，参考文献 129](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www.proteinqure.com/)
+Match atom names and parameter coverage for every nonstandard residue. Check consistency across runs.
+
+## Worked example
+
+Compare required N,CA,C,O to supplied N,CA,C. **Expected result:** O is missing.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+O appears only in the required list. Resolve aliases and terminal naming before declaring a missing force-field parameter.
+
+Report missing parameters and conformational statistics per replicate, including uncertainty.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.7, ref. 129](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://www.proteinqure.com/)

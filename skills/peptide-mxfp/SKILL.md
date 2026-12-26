@@ -1,19 +1,34 @@
 ---
 name: peptide-mxfp
-description: "使用 MXFP 分析大分子扩展原子对距离。适用于方法复现任务。"
+description: "MXFP — Interpret macromolecule extended atom-pair fingerprint distances. Channels group related chemical features. A large channel difference can explain a large total distance."
 ---
 
 # MXFP
 
-从原方法提取参数和数据划分。缺少定义时列出缺口，将替代实现标记为近似。
+Interpret macromolecule extended atom-pair fingerprint distances. Channels group related chemical features. A large channel difference can explain a large total distance.
 
-## 操作
+## Before you start
 
-1. 读取 PDGA 使用的 MXFP 定义，区分药效团通道和距离分箱。
-2. 固定同一归一化规则，按通道拆分绝对差值，保留总距离和贡献最大的通道。
+Retrieve the cited definitions before reproducing the full method. Record deviations, especially missing dictionaries or model parameters.
 
-## 交付
+Recover channel definitions and distance bins from the PDGA implementation used to create the export.
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+## Procedure
 
-[综述 · 正文，参考文献 84](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/reymond-group/PeptideDesignGA)
+Apply the original normalization and separate per-channel absolute differences before aggregation.
+
+## Worked example
+
+Compute absolute changes for [1,4] versus [2,1]. **Expected result:** Differences 1 and 3.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The second channel contributes three units versus one from the first before any weighting.
+
+Return original distance, largest contributing channels and any incompatible settings.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.14, ref. 84](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/reymond-group/PeptideDesignGA)

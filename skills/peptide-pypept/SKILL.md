@@ -1,28 +1,41 @@
 ---
 name: peptide-pypept
-description: "使用 pyPept 把 BILN 转成原子图和异构 SMILES。适用于随附脚本任务。"
+description: "pyPept — Build isomeric SMILES from BILN with pyPept. This turns a list of monomers into an atom-level molecule for drawing or descriptor calculation."
 ---
 
 # pyPept
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Build isomeric SMILES from BILN with pyPept. This turns a list of monomers into an atom-level molecule for drawing or descriptor calculation.
 
-## 本地示例
+## Before you start
 
-脚本在当前进程关闭 pandas 的字符串类型推断，兼容 pyPept 1.0.0 读取单体库。
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Match abbreviations and attachment groups to the installed monomer library. Start with A-G-S.
+
+## Run locally
 
 ```bash
 python -m pip install pyPept==1.0.0 pandas rdkit
 python scripts/run.py A-G-S
 ```
 
-## 操作
+## Procedure
 
-1. 按上游单体库核对缩写与 R 组，先运行 A-G-S 作为线性对照。
-2. 用 Sequence 解析后构建 Molecule，核对输出中的手性及连接数，三维需求再用上游构象模块并标记模型来源。
+Construct Sequence then Molecule. The script disables pandas string inference within the process for pyPept 1.0.0.
 
-## 交付
+## Worked example
 
-逐条保留输入、输出与转换状态，标出未解析单体、构型或连接。
+Convert A-G-S and cross-check with RDKit FASTA parsing. **Expected result:** Same isomeric graph.
 
-[综述 · 表 1 · p.5，参考文献 44](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/Boehringer-Ingelheim/pyPept)
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+Read A-G-S as alanine followed by glycine and serine. An independent check can use Chem.MolFromSequence on AGS.
+
+Verify chirality, termini and bond counts against an independent structure. Label any generated conformer with its source.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 44](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/Boehringer-Ingelheim/pyPept)

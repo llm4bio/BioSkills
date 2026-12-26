@@ -1,19 +1,36 @@
 ---
 name: peptide-bbppred
-description: "使用 BBPpred 解读血脑屏障肽分类结果。适用于在线工具任务。"
+description: "BBPpred — Interpret blood-brain barrier peptide classifications. A classifier estimates a class for crossing the blood-brain barrier. Its cutoff depends on the model."
 ---
 
 # BBPpred
 
-先核实服务可用性和输入约定。仅将允许外发的记录提交到站点。服务离线时可读取已下载的结果表。
+Interpret blood-brain barrier peptide classifications. A classifier estimates a class for crossing the blood-brain barrier. Its cutoff depends on the model.
 
-## 操作
+## Before you start
 
-1. 核实服务的序列长度、字母表与正类含义，用站点样例检查返回列。
-2. 按 ID 保存逻辑回归得分与标签，将缺失或超范围样本列出，脑组织暴露量另需实验数据。
+Use a public example or data cleared for external submission. If the service is unavailable, work from an existing export and record its date.
 
-## 交付
+Check the server alphabet, length limits and positive class using its example. Use an existing export if access fails.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.4，参考文献 98](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://BBPpred.xialab.info)
+Join logistic scores to IDs, preserve missing predictions and apply only the documented threshold.
+
+## Worked example
+
+Apply a toy threshold of 0.6 to 0.8, missing and 0.4. **Expected result:** Positive, unknown, negative.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Only the first score clears the toy cutoff. Preserve the unscored row to keep the original sample order.
+
+Report predicted labels separately from measured brain exposure.
+
+The site did not complete a secure connection during review. A saved export can still be interpreted.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 98](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://BBPpred.xialab.info)

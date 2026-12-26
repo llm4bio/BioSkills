@@ -1,19 +1,34 @@
 ---
 name: peptide-peptune
-description: "使用 PepTune 检查离散扩散的多目标候选表。适用于结果分析任务。"
+description: "PepTune — Check multi-objective results from PepTune. A Pareto front contains options that involve a trade-off. No single alternative improves every objective simultaneously."
 ---
 
 # PepTune
 
-使用论文附表、用户提供的预测表或已有运行记录。只有汇总值时限定在可复算的统计量，并列出缺失字段。
+Check multi-objective results from PepTune. A Pareto front contains options that involve a trade-off. No single alternative improves every objective simultaneously.
 
-## 操作
+## Before you start
 
-1. 核对模型卡、tokenizer、目标方向和缺失值，解析修饰肽 SMILES 并保留立体信息。
-2. 同结构多次采样保留来源，在同尺度目标表上复核 Pareto 支配关系，列出不可比较条目。
+Start with exported results or paper tables. Retain the original row IDs. If only summaries exist, state which metrics can be recomputed.
 
-## 交付
+Read model card, tokenizer and direction of every objective. Retain stereochemistry in decoded structures.
 
-保存每批来源、有效条数和去重依据。模型评分与实验结果分别标注。
+## Procedure
 
-[综述 · 表 1 · p.7，参考文献 29](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://huggingface.co/ChatterjeeLab/PepTune)
+Compare complete rows only. One row dominates another when it is at least as good in all objectives and better in one.
+
+## Worked example
+
+Maximize both columns of (2,1),(1,2),(1,1). **Expected result:** First two rows survive.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The first two rows each win on one axis. Either improves on the third without sacrificing the other axis.
+
+Return the nondominated set with sampling provenance and list incomparable rows separately.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.7, ref. 29](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://huggingface.co/ChatterjeeLab/PepTune)

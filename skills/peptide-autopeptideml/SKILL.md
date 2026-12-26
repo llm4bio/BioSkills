@@ -1,19 +1,34 @@
 ---
 name: peptide-autopeptideml
-description: "使用 AutoPeptideML 训练和检验自定义肽性质分类基线。适用于软件接口任务。"
+description: "AutoPeptideML — Audit custom peptide classification with AutoPeptideML. A held-out test estimates how a model generalizes to unseen peptide families."
 ---
 
 # AutoPeptideML
 
-先核对上游版本、依赖与示例入口。用发行版示例确认返回字段，再映射实际数据。
+Audit custom peptide classification with AutoPeptideML. A held-out test estimates how a model generalizes to unseen peptide families.
 
-## 操作
+## Before you start
 
-1. 用上游 examples 中的 notebook 导入已标注序列，先固定测试集与同源分组。
-2. 仅在训练部分选择表示及模型，导出划分、参数和独立集 PR-AUC，列出重叠序列和类别分布。
+Check the upstream release, dependency file and example inputs before processing your own records. Preserve version and sample IDs.
 
-## 交付
+Load labeled records following the upstream examples and reserve a family-separated test set.
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+## Procedure
 
-[综述 · 表 1 · p.5，参考文献 23](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/IBM/AutoPeptideML)
+Select representations and models using training data only. Check sequence and cluster overlap.
+
+## Worked example
+
+Compute average precision for labels 1,0,1 and scores 0.9,0.5,0.2. **Expected result:** 0.8333.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The two positives occur at ranks one and three. Average their precisions of 1 and 2/3.
+
+Report split IDs, class balance, settings and independent precision-recall performance.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 23](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/IBM/AutoPeptideML)

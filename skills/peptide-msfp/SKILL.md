@@ -1,22 +1,34 @@
 ---
 name: peptide-msfp
-description: "使用 MSFP 检查单体结构指纹的拓扑编码与连接覆盖。适用于方法复现任务。"
+description: "MSFP — Check structural extensions to monomer fingerprints. Topology records how the building blocks connect. Closing a chain adds an edge without changing its composition."
 ---
 
 # MSFP
 
-从原方法提取参数和数据划分。缺少定义时列出缺口，将替代实现标记为近似。
+Check structural extensions to monomer fingerprints. Topology records how the building blocks connect. Closing a chain adds an edge without changing its composition.
 
-## 操作
+## Before you start
 
-1. 依据 Abdo 等 2020 年的 MSFP 定义固定单体表和结构特征规则。取规范的单体图，保留链、边类型、支化点和闭环边。
-2. 逐项映射到原方法的结构键，保留键与图中证据的对应关系。比较简单环肽更换起点和移除闭环边两组对照。
-3. 输出键序、未知单体、指纹及相对 MCFP 的增量信息。缺少原结构键时给出图差异表及缺失定义，标记复现范围。
+Retrieve the cited definitions before reproducing the full method. Record deviations, especially missing dictionaries or model parameters.
 
-## 交付
+Use the 2020 Abdo definitions and a monomer graph including branches, edge types and ring closures.
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+## Procedure
 
-示例请求：核对同一组成的线性肽和环肽在 MSFP 中的差异。
+Map each key to supporting graph features. Compare a rotated cycle with the original and a ring-opened control.
 
-[综述 · 表 1 · p.4，参考文献 63](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www.univ-lille.fr/norine/)
+## Worked example
+
+Compare a three-node path and cycle. **Expected result:** One extra edge.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Three nodes form a path with two edges. Adding the third edge closes the cycle.
+
+List topology-sensitive changes and unknowns. With missing keys, limit output to graph differences.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 63](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://norine.univ-lille.fr/norine/)

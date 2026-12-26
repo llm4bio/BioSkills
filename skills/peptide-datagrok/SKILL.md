@@ -1,19 +1,34 @@
 ---
 name: peptide-datagrok
-description: "使用 Datagrok 建立肽序列与活性联动视图。适用于授权平台任务。"
+description: "Datagrok — Link alignment positions to activity in Datagrok. A censored measurement such as greater than 10 is a bound. A numeric average needs an explicit treatment of bounds."
 ---
 
 # Datagrok
 
-使用有权限的项目及其实际开放的功能。只有导出文件时记录文件版本、字段和可复核范围。
+Link alignment positions to activity in Datagrok. A censored measurement such as greater than 10 is a bound. A numeric average needs an explicit treatment of bounds.
 
-## 操作
+## Before you start
 
-1. 在 Bio 功能中确认序列列类型、HELM 字典及 PepSeA 服务状态。
-2. 从 MSA 联动表格和散点图，以同一筛选集导出每列的单体频数、有效活性数与样品明细。
+Use an authorized workspace or a project export. With an export alone, limit conclusions to the fields it contains.
 
-## 交付
+Verify the Bio package, sequence semantic type, HELM dictionary and PepSeA connection.
 
-保留原始编号、比对或检索参数及样品映射，单列无法对应的记录。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 122](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://datagrok.ai/)
+Select an alignment column and link the table and scatter plot. Apply identical filters to each view.
+
+## Worked example
+
+Separate 5, >10 and missing. **Expected result:** One exact value.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Keep the greater-than observation in a bound column. The exact-value count is one, while the number of observed measurements is two.
+
+Report monomer counts, observed numeric activities and separate censored or missing values.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 122](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://datagrok.ai/)

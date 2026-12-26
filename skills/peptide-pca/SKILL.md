@@ -1,28 +1,51 @@
 ---
 name: peptide-pca
-description: "使用 PCA 降维肽描述符矩阵。适用于随附脚本任务。"
+description: "PCA — Reduce peptide descriptors to two principal components. A principal component is a weighted combination of descriptors. The first captures the most variance."
 ---
 
 # PCA
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Reduce peptide descriptors to two principal components. A principal component is a weighted combination of descriptors. The first captures the most variance.
 
-## 本地示例
+## Before you start
 
-准备 features.csv，首行为表头，第一列是唯一 ID，后面至少两列有限数值，至少三行样本。末尾参数如有，代表运行参数。
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Select finite numeric descriptors. Check constant columns and outliers before fitting.
+
+## Run locally
+
+Save the following synthetic descriptor table as `features.csv`. Use unique IDs, at least three rows and two or more finite numeric columns.
+
+```csv
+id,mass,tpsa
+a,100,20
+b,110,22
+c,300,56
+d,310,52
+```
 
 ```bash
 python -m pip install numpy scikit-learn
 python scripts/run.py features.csv
 ```
 
-## 操作
+## Procedure
 
-1. 仅选择数值描述符，核查方差和异常值，保留样本顺序。
-2. 中心化并按列标准化后输出前两主成分、解释方差及载荷，比较重复分析时允许轴反号。
+Center and standardize each column. Keep row order and retain both component directions.
 
-## 交付
+## Worked example
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+Project the two example features onto two axes. **Expected result:** Explained fractions sum to one.
 
-[综述 · 正文 p.12](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+The example has two varying features, so two axes retain the full variance. With more features the retained fraction can be smaller.
+
+Return coordinates, axes and explained variance fractions. Signs can flip between equivalent fits.
+
+## Sources
+
+[Erckes et al., 2026 — Text p.12](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)

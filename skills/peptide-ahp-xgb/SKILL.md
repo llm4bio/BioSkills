@@ -1,19 +1,34 @@
 ---
 name: peptide-ahp-xgb
-description: "使用 XGBoost 复核食源降压肽分类。适用于方法复现任务。"
+description: "XGBoost — Review food-derived antihypertensive peptide XGBoost evaluation. Fragments from one protein may be nearly identical. Grouping them prevents an overly easy test."
 ---
 
 # XGBoost
 
-从原方法提取参数和数据划分。缺少定义时列出缺口，将替代实现标记为近似。
+Review food-derived antihypertensive peptide XGBoost evaluation. Fragments from one protein may be nearly identical. Grouping them prevents an overly easy test.
 
-## 操作
+## Before you start
 
-1. 整理食源蛋白来源、切片关系及活性单位，同一母蛋白的片段归组。
-2. 按原文特征构建训练矩阵，在训练折内选特征及早停轮数，输出留出集 PR 曲线和来源分层误差。
+Retrieve the cited definitions before reproducing the full method. Record deviations, especially missing dictionaries or model parameters.
 
-## 交付
+Record source proteins, fragment coordinates, assay units and label definitions.
 
-附上样本划分、实际使用的特征及结果表。区分原文指标与本次复算值。
+## Procedure
 
-[综述 · 表 1 · p.4，参考文献 97](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://doi.org/10.3390/foods10030550)
+Group fragments by parent protein. Fit feature selection and early stopping within training folds only.
+
+## Worked example
+
+Split parent IDs P,P,Q,Q by group. **Expected result:** No shared parent.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Both P records must travel together. Randomly splitting individual fragments can leak information across folds.
+
+Return the held-out precision-recall curve and errors by source. Document any departure from reference 97.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.4, ref. 97](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://doi.org/10.3390/foods10030550)

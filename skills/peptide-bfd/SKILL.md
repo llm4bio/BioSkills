@@ -1,19 +1,34 @@
 ---
 name: peptide-bfd
-description: "使用 BFD 核查蛋白语言模型 BFD 数据来源。适用于数据库任务。"
+description: "BFD — Review BFD protein pretraining data provenance. A dataset name can refer to several releases. A checksum compares the actual file content."
 ---
 
 # BFD
 
-记录数据库版本、查询日期、检索条件及稳定标识，保留原始返回记录。
+Review BFD protein pretraining data provenance. A dataset name can refer to several releases. A checksum compares the actual file content.
 
-## 操作
+## Before you start
 
-1. 从模型说明确定 BFD 版本、完整或精简子集与快照日期。
-2. 对照本地清单和校验值，报告可核实的簇数及语料重叠证据，保留未知状态。
+Record the release, search terms, access date and stable identifiers. Preserve raw matches so that ambiguous records can be revisited.
 
-## 交付
+Identify full versus reduced BFD and the snapshot cited by a model.
 
-提供可复查的来源表，区分精确匹配和推断关联。
+## Procedure
 
-[综述 · 正文，参考文献 77](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://bfd.mmseqs.com/)
+Compare local manifests, checksums and cluster counts with that snapshot. Check overlap only against accessible records.
+
+## Worked example
+
+Compare local fixture bytes AGS and AGT. **Expected result:** Different checksums.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Different digests show that the bytes differ. Check formatting and release metadata before attributing a biological difference.
+
+Return verifiable coverage and distinguish missing evidence from confirmed absence.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.11, ref. 77](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://bfd.mmseqs.com/)

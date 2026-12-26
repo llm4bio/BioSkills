@@ -1,19 +1,34 @@
 ---
 name: peptide-pubchem-fp
-description: "使用 PubChem Fingerprint 读取 PubChem 结构键。适用于方法复现任务。"
+description: "PubChem Fingerprint — Read the 881-bit PubChem structural fingerprint. The fingerprint includes a length header and padding. Counting the header as structure data shifts all keys."
 ---
 
 # PubChem Fingerprint
 
-从原方法提取参数和数据划分。缺少定义时列出缺口，将替代实现标记为近似。
+Read the 881-bit PubChem structural fingerprint. The fingerprint includes a length header and padding. Counting the header as structure data shifts all keys.
 
-## 操作
+## Before you start
 
-1. 核对 CID 与立体化学后获取 Fingerprint2D，按 Base64 解码并读取前四字节大端长度。
-2. 确认 881 位有效载荷，去掉末尾填充位，再按位比较并记录 CID 和获取日期。
+Retrieve the cited definitions before reproducing the full method. Record deviations, especially missing dictionaries or model parameters.
 
-## 交付
+Match CID to the intended stereo form and request Fingerprint2D. Retain the original Base64 string.
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+## Procedure
 
-[综述 · 正文，参考文献 48](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://pubchem.ncbi.nlm.nih.gov/)
+Decode Base64. Interpret the first four bytes as a big-endian bit length. Require 881 bits and 111 payload bytes.
+
+## Worked example
+
+Decode a synthetic 881-bit header and 111-byte payload. **Expected result:** 881 useful bits and seven padding bits.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+The payload contains 888 bits. The first 881 carry features, and the last seven are unused.
+
+Read the payload most significant bit first and discard the final seven padding bits. Record CID and retrieval date.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.9, ref. 48](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://pubchem.ncbi.nlm.nih.gov/)

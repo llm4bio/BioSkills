@@ -1,19 +1,36 @@
 ---
 name: peptide-happenn
-description: "使用 HAPPENN 解读溶血倾向评分。适用于在线工具任务。"
+description: "HAPPENN — Interpret HAPPENN hemolysis scores. Hemolysis is the disruption of red blood cells. Assay concentration units affect comparisons."
 ---
 
 # HAPPENN
 
-先核实服务可用性和输入约定。仅将允许外发的记录提交到站点。服务离线时可读取已下载的结果表。
+Interpret HAPPENN hemolysis scores. Hemolysis is the disruption of red blood cells. Assay concentration units affect comparisons.
 
-## 操作
+## Before you start
 
-1. 核对输入限长和天然残基集合，先用示例确认得分方向。
-2. 按原始记录返回得分、阈值和缺测原因，另列实验红细胞物种、浓度、时间与 HC50 单位。
+Use a public example or data cleared for external submission. If the service is unavailable, work from an existing export and record its date.
 
-## 交付
+Check the supported alphabet, maximum length and score direction using the server example or an export.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 125](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://research.timmons.eu/happenn)
+Map scores back to IDs. For red blood cell experiments record species, exposure time and concentration.
+
+## Worked example
+
+Convert 0.02 mM HC50 to micromolar. **Expected result:** 20 micromolar.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+One millimolar equals 1,000 micromolar. Normalize concentration units before comparing measurements.
+
+Keep predicted risk distinct from HC50, the concentration causing 50% hemolysis.
+
+The site certificate could not be verified during the local review. Use a saved table if needed.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 125](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://research.timmons.eu/happenn)

@@ -1,19 +1,34 @@
 ---
 name: peptide-camsol
-description: "使用 CamSol / CamSol-PTM 评估 pH 与翻译后修饰对相对溶解性的影响。适用于在线工具任务。"
+description: "CamSol / CamSol-PTM — Compare CamSol solubility profiles across pH or modifications. A solubility profile describes relative behavior as pH changes. Compare the same pH points."
 ---
 
 # CamSol / CamSol-PTM
 
-先核实服务可用性和输入约定。仅将允许外发的记录提交到站点。服务离线时可读取已下载的结果表。
+Compare CamSol solubility profiles across pH or modifications. A solubility profile describes relative behavior as pH changes. Compare the same pH points.
 
-## 操作
+## Before you start
 
-1. 按请求选择 pH 模式或 PTM 版本，核对可接受的修饰及位点编号。
-2. 在相同 pH 网格比较母体和修饰体，分开报告逐位点与全局分数，标明结构校正和未支持的修饰。
+Use a public example or data cleared for external submission. If the service is unavailable, work from an existing export and record its date.
 
-## 交付
+Choose the pH or PTM interface and verify supported modifications and position numbering. The host may require registration.
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+## Procedure
 
-[综述 · 表 1 · p.6，参考文献 20, 116, 135](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://www-cohsoftware.ch.cam.ac.uk/index.php/camsolph)
+Compare parent and modified forms on an identical pH grid. Keep residue scores and global scores separate.
+
+## Worked example
+
+At pH 7 subtract a parent score of 0.2 from 0.5. **Expected result:** Increase of 0.3.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Subtract parent from modified at the same pH. The sign indicates direction on the score scale.
+
+Return paired changes with structural corrections and unsupported sites labeled. Scores are relative.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.6, ref. 20, 116, 135](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://www-cohsoftware.ch.cam.ac.uk/index.php/camsolph)

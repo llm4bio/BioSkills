@@ -1,19 +1,34 @@
 ---
 name: peptide-2dp
-description: "使用 2DP 比较二维药效团距离表示。适用于方法复现任务。"
+description: "2DP — Compare topological distances between pharmacophore features. A pharmacophore is a chemically meaningful site. Topological distance counts bonds between chosen sites."
 ---
 
 # 2DP
 
-从原方法提取参数和数据划分。缺少定义时列出缺口，将替代实现标记为近似。
+Compare topological distances between pharmacophore features. A pharmacophore is a chemically meaningful site. Topological distance counts bonds between chosen sites.
 
-## 操作
+## Before you start
 
-1. 从原文选定药效团类型、距离定义和分箱，保留原子类型归属。
-2. 累加各类型对的距离分布，用手算短链对照核对最短路径，记录分箱与归一化方式。
+Retrieve the cited definitions before reproducing the full method. Record deviations, especially missing dictionaries or model parameters.
 
-## 交付
+Obtain feature definitions, distance bins and normalization from the chosen 2DP implementation.
 
-记录表示版本、参数、输入 ID 及可比较范围。保留失败记录和分母。
+## Procedure
 
-[综述 · 正文，参考文献 50–52](https://doi.org/10.1016/j.drudis.2026.104612)
+Map donor, acceptor and other sites to atom indices. Check a short graph by counting bonds along its shortest paths.
+
+## Worked example
+
+Count bonds from the amino N to carbonyl O of glycine. **Expected result:** Three bonds.
+
+This is a small local check of one step. Full results require the original data or tool.
+
+## How to interpret the result
+
+Follow N to the alpha carbon, then the carbonyl carbon and oxygen. The double bond counts as one graph edge.
+
+Report feature-pair histograms with bins and normalization. Label any simplified control as a partial calculation.
+
+## Sources
+
+[Erckes et al., 2026 — Text, p.9, ref. 50–52](https://doi.org/10.1016/j.drudis.2026.104612)

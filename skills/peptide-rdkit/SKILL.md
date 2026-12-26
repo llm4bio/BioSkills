@@ -1,26 +1,41 @@
 ---
 name: peptide-rdkit
-description: "使用 RDKit 计算肽的分子式、精确质量、TPSA 和氢键计数。适用于随附脚本任务。"
+description: "RDKit — Compute formula, exact mass, average mass, TPSA and hydrogen bond counts. Formula gives atom counts. Exact mass uses specific isotopes while average mass reflects isotope abundances."
 ---
 
 # RDKit
 
-在此 Skill 目录的独立 Python 环境运行。先用示例检查依赖，再换成实际输入。
+Compute formula, exact mass, average mass, TPSA and hydrogen bond counts. Formula gives atom counts. Exact mass uses specific isotopes while average mass reflects isotope abundances.
 
-## 本地示例
+## Before you start
+
+Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
+
+Inspect supplied SMILES for explicit charge, counterions, capping and ring closures.
+
+## Run locally
 
 ```bash
 python -m pip install rdkit
 python scripts/run.py 'NCC(=O)O'
 ```
 
-## 操作
+## Procedure
 
-1. 输入带立体信息的 SMILES，确认是否包含盐、封端、闭环键及显式电荷。
-2. 以完整分子计算描述符，对照分子式核查失水数，分别列出单同位素质量与平均分子量。
+Compute descriptors on the whole supplied graph. Check condensation losses against the formula.
 
-## 交付
+## Worked example
 
-按样品 ID 给出数值、单位或分值方向、计算条件与失败原因。保留实验值的原始限定符。
+Compute free glycine formula and exact mass. **Expected result:** C2H5NO2 and 75.03203 Da.
 
-[综述 · 表 1 · p.5，参考文献 30](https://doi.org/10.1016/j.drudis.2026.104612) · [工具或方法来源](https://github.com/rdkit/rdkit)
+This example was checked locally. Record the software version if your result differs.
+
+## How to interpret the result
+
+For this neutral molecule the average mass is about 75.067 Da. The exact-mass field is the one to compare with an isotope-specific calculation.
+
+Label monoisotopic and average masses in Da and TPSA in square angstroms. Keep ion m/z separate.
+
+## Sources
+
+[Erckes et al., 2026 — Table 1, p.5, ref. 30](https://doi.org/10.1016/j.drudis.2026.104612) · [Tool or method](https://github.com/rdkit/rdkit)
