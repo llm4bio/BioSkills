@@ -98,6 +98,18 @@ Python 3.12, RDKit 2025.09.6. MHFP 1.9.6 was isolated with NumPy 1.26.4. BILN em
 |[REINVENT](skills/peptide-reinvent/SKILL.md)|Partial|Compare toy token vocabularies C,N,O and C,N,mask|Two distinct tokens across sets|`["O","mask"]`|Pass|
 |[FEGS](skills/peptide-fegs/SKILL.md)|Partial|Check the width and pair count for AGS|578 columns and two pairs|`[578,2]`|Pass|
 
+## Additional regression checks
+
+All 19 checks below ran through the local script entry points. The 18 example commands in the 16 script guides also ran successfully with the test environment already installed.
+
+|Skill|Checks|Observed behavior|
+|---|---:|---|
+|Cyclicpeptide|8|Rejected a second condensed chain, a triply used label, a missing graph separator, a dangling stereo prefix, an unclosed cycle and a trailing dash. Both `cyclo[Ala-Gly-Ser]` and `Cys(23)-Gly-Cys(23)` returned edge 0–2.|
+|pyPept|3|Rejected mismatched link IDs and attachment group zero. RDKit confirmed one ring and an S–S bond in the linked Cys-Gly-Cys structure.|
+|SELFIES|4|Rejected a text prefix, consecutive dots and an empty decoded component. Preserved both components of `[C].[O]`.|
+|MAP4C|1|Rejected the bondless inputs `C` and `O` before similarity scoring.|
+|K-means, t-SNE and PCA|3|Each rejected duplicate feature names differing only by surrounding spaces.|
+
 ## Invalid input controls
 
 All 16 scripts returned nonzero status on their corresponding invalid input. These checks exercise error handling in addition to the examples above.

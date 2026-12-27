@@ -6,10 +6,12 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
 
 with open(sys.argv[1], encoding="utf-8-sig", newline="") as stream:
-    header, *rows = csv.reader(stream)
+    reader = csv.reader(stream)
+    header = [field.strip() for field in next(reader, [])]
+    rows = list(reader)
 if any(len(row) != len(header) for row in rows):
     raise ValueError("Rows must match the header width")
-if len(set(header)) != len(header) or any(not field.strip() for field in header):
+if len(header) < 3 or len(set(header)) != len(header) or not all(header):
     raise ValueError("Expected unique, nonempty column names")
 ids = [row[0].strip() for row in rows]
 values = np.asarray([row[1:] for row in rows], dtype=float)

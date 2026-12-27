@@ -11,7 +11,7 @@ Compare stereoisomeric peptides with the chiral MAP fingerprint. A chiral finger
 
 Use an isolated Python environment. Run the example inside this skill directory. Replace the sample values only after checking the control.
 
-Supply two isomeric SMILES and identify unspecified stereocenters and double bonds. The implementation is called mapchiral or MAPC.
+Supply two isomeric SMILES and identify unspecified stereocenters and double bonds. The implementation is called mapchiral or MAPC. Each input needs at least one bond. With disconnected single atoms, the underlying encoder can return identical signatures for different elements.
 
 ## Run locally
 

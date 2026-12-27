@@ -15,7 +15,7 @@ Use identical samples across runs. Supply a positive perplexity below the sample
 
 ## Run locally
 
-Save the following synthetic descriptor table as `features.csv`. Use unique IDs, at least three rows and two or more finite numeric columns.
+Save the following synthetic descriptor table as `features.csv`. Use unique IDs, at least three rows and two or more finite numeric columns. Column names must be unique after trimming surrounding spaces.
 
 ```csv
 id,mass,tpsa

@@ -25,7 +25,11 @@ python scripts/run.py 'Ala,Gly,Ser @0,2'
 
 ## Procedure
 
-Call SequenceTransformer.read_sequence. Check implicit backbone order separately from extra edges. Confirm attachment chemistry from the source structure.
+Use one chain per condensed input. A dot between chains can cause the underlying parser to discard everything after the first component, so the script rejects that input. Preserve the complete source in a format such as HELM for multichain work.
+
+For a head-to-tail cycle write `cyclo[Ala-Gly-Ser]`. For a labeled connection write `Cys(23)-Gly-Cys(23)`. Each numeric label must occur twice. Labels are normalized internally and the result reports zero-based endpoints. In graph notation leave a space before the first `@`.
+
+Check implicit backbone order separately from extra edges. Both examples return `[[0, 2]]`. Confirm the atoms involved from the source structure before distinguishing a disulfide from a backbone closure.
 
 ## Worked example
 

@@ -22,7 +22,9 @@ python scripts/run.py smiles 'NCC(=O)N[C@@H](C)C(=O)O'
 
 ## Procedure
 
-Use selfies.encoder and selfies.decoder. Validate the reconstructed molecule with canonical isomeric SMILES.
+Use selfies.encoder and selfies.decoder. Validate the reconstructed molecule with canonical isomeric SMILES. In the reverse direction, supply complete bracketed tokens. Each dot must separate two components that both decode to molecules.
+
+Run `python scripts/run.py selfies '[C].[O]'` to check component handling. Expect `C.O`. Leading text, consecutive dots and empty components are rejected before reporting graph equality.
 
 ## Worked example
 

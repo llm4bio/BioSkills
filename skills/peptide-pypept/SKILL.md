@@ -24,6 +24,8 @@ python scripts/run.py A-G-S
 
 Construct Sequence then Molecule. The script disables pandas string inference within the process for pyPept 1.0.0.
 
+For a crosslink, the first number in each pair identifies the bond and the second selects a one-based attachment group. Try `python scripts/run.py 'C(1,3)-G-C(1,3)'`. The result should contain one ring and a sulfur–sulfur bond. A mismatched link number or attachment group zero indicates an input error.
+
 ## Worked example
 
 Convert A-G-S and cross-check with RDKit FASTA parsing. **Expected result:** Same isomeric graph.

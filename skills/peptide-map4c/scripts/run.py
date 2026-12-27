@@ -1,6 +1,7 @@
 import json
 import sys
 from rdkit import Chem
+from mapchiral import mapchiral
 
 
 def parse(value):
@@ -9,10 +10,10 @@ def parse(value):
     molecule = Chem.MolFromSmiles(value)
     if molecule is None:
         raise ValueError("Invalid SMILES")
+    if molecule.GetNumBonds() == 0:
+        raise ValueError("MAP4C requires a bonded structure for a meaningful comparison")
     return molecule
 
-
-from mapchiral import mapchiral
 
 left, right = [mapchiral.encode(parse(value), max_radius=2, n_permutations=2048)
                for value in sys.argv[1:]]
