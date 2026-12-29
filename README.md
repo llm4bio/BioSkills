@@ -1,8 +1,44 @@
-# PeptideSkills
+# LLM4BioSkills
 
-**English** · [简体中文](README.zh-CN.md) · [MIT License](LICENSE)
+**English** · [简体中文](README.zh-CN.md) · [Browse skills](https://llm4bio.github.io/skills/) · [Sources and licenses](THIRD_PARTY_NOTICES.md)
 
-86 English-language agent skills for peptide cheminformatics. Each folder has a standalone guide with prerequisites, a procedure, a worked example and advice on interpreting results. Sixteen folders include runnable Python scripts.
+Search agent skills for bioinformatics, protein science and drug discovery. Open a card to see its purpose, whether it covers a task directly or as a secondary use, the original source and the applicable license. The directory starts with **1,397 research entries** across 16 areas. The [general tools](https://llm4bio.github.io/skills/?group=tools) view adds 501 entries from the same collections.
+
+[Structure prediction](https://llm4bio.github.io/skills/?tag=fold) · [Complex prediction](https://llm4bio.github.io/skills/?tag=cofold) · [Structure similarity search](https://llm4bio.github.io/skills/?tag=search) · [Multiple alignment (MSA)](https://llm4bio.github.io/skills/?tag=msa) · [Antibody design](https://llm4bio.github.io/skills/?tag=ab) · [Peptide design](https://llm4bio.github.io/skills/?tag=pep) · [Enzyme design](https://llm4bio.github.io/skills/?tag=enz) · [Binder design](https://llm4bio.github.io/skills/?tag=bind)
+
+## Browse by research area
+
+[Protein sequences](https://llm4bio.github.io/skills/?group=proteins) (76) · [Structural biology](https://llm4bio.github.io/skills/?group=structure) (138) · [Protein design](https://llm4bio.github.io/skills/?group=design) (143) · [Peptide chemistry](https://llm4bio.github.io/skills/?group=peptides) (86)
+
+[Sequencing & genomes](https://llm4bio.github.io/skills/?group=genomics) (86) · [Genetics & evolution](https://llm4bio.github.io/skills/?group=genetics) (82) · [RNA & epigenomics](https://llm4bio.github.io/skills/?group=transcriptomics) (63) · [Single cell & spatial](https://llm4bio.github.io/skills/?group=cells) (30)
+
+[Proteomics & metabolites](https://llm4bio.github.io/skills/?group=omics) (34) · [Microbiology & ecology](https://llm4bio.github.io/skills/?group=ecology) (17) · [Systems biology](https://llm4bio.github.io/skills/?group=systems) (81) · [Drug discovery](https://llm4bio.github.io/skills/?group=discovery) (281)
+
+[Simulation & chemistry](https://llm4bio.github.io/skills/?group=chemistry) (117) · [Clinical research](https://llm4bio.github.io/skills/?group=clinical) (121) · [Imaging & neuroscience](https://llm4bio.github.io/skills/?group=imaging) (19) · [Research methods](https://llm4bio.github.io/skills/?group=methods) (298)
+
+A record can belong to several areas. Selecting a task includes secondary uses by default. Turn on **Primary only** to narrow the results. For example, the peptide design filter includes guides that interpret model outputs. The [peptide chemistry collection](https://llm4bio.github.io/skills/?group=peptides) also covers representations, properties and analysis.
+
+## What the repository contains
+
+| Location | Contents | License and access |
+| --- | --- | --- |
+| [skills/](skills/) | 86 original English peptide guides, including 16 with Python scripts | [MIT](LICENSE) for LLM4Bio originals |
+| [third_party/](third_party/) | 1,220 upstream entries, including 1,197 skills, 6 support guides, 15 workflows and 2 methods | Original terms by project, directory and file |
+| [directory.json](directory.json) | 1,898 records in total, including 592 references without a local guide | Source and license fields accompany each record |
+| [catalog.json](catalog.json) | The 86 peptide guides, grouped by question, tool and test scope | Original peptide catalog |
+| [TEST_RESULTS.md](TEST_RESULTS.md) | Historical local cases for those 86 guides | See the scope of each case |
+
+The working tree contains **1,289 `SKILL.md` files** including the six support guides. The 17 workflow and method documents have their own filenames. The default research view contains 1,382 skills, 13 workflows and 2 methods. Counts refer to source records. Different publishers may use the same skill name.
+
+In [directory.json](directory.json), `source` selects an entry in `sources`. Combine its project and revision with `path` to locate the upstream version. A `file` field points to a copy here. A missing `file` means the record is a reference. A `relatedURL` identifies an analogous public resource. The `related` list marks secondary task tags. The site uses this same JSON file.
+
+## Using third-party skills
+
+Choose a record in the directory, open the pinned upstream guide and check its license, requirements and dependencies. For a self-contained skill, copy its entire directory with its scripts, references and notices. Compare names before copying two versions into the same agent workspace. Shared libraries, datasets, model weights and hosted services may require the upstream installation. Follow the project's own setup instructions in that case. The example below uses an original peptide guide.
+
+## Peptide guides
+
+Each original folder provides prerequisites, a procedure, a worked example and advice on interpreting results.
 
 ## Start with a question
 
@@ -18,18 +54,18 @@
 
 ## Install one skill
 
-Clone PeptideSkills and save its location.
+Clone LLM4BioSkills and save its location.
 
 ```bash
-git clone https://github.com/llm4bio/PeptideSkills.git
-peptide_skills_dir="$PWD/PeptideSkills"
+git clone https://github.com/llm4bio/LLM4BioSkills.git
+skills_dir="$PWD/LLM4BioSkills"
 ```
 
 In the same terminal, switch to your target project directory and copy the entire folder for the skill you need. This example installs the RDKit skill.
 
 ```bash
 mkdir -p .agents/skills
-cp -R "$peptide_skills_dir/skills/peptide-rdkit" .agents/skills/
+cp -R "$skills_dir/skills/peptide-rdkit" .agents/skills/
 ```
 
 Reload your agent project and try: “Use $peptide-rdkit to calculate the formula and exact mass of NCC(=O)O.” The agent can read the instructions and run the bundled script once the Python dependencies are available.
@@ -47,11 +83,11 @@ python3 -m venv .venv
 
 This example uses free glycine. Expect C2H5NO2 and an exact mass near 75.03203 Da. A spectrum reports mass divided by charge, so check the ion and adduct before comparing it with this neutral mass.
 
-## What was tested
+## What was tested in the peptide collection
 
 [Local case results](TEST_RESULTS.md) list an input, expected result, observed value and scope for each skill. The checks include 16 bundled entry points, 3 upstream programs or packages, 1 profile built with PyHMMER and 66 partial examples. Partial examples exercise a specific calculation or data check. Full model inference, paid platforms and live prediction services remain unverified.
 
-## Coverage
+## Peptide review coverage
 
 [Erckes et al., Drug Discovery Today (2026)](https://doi.org/10.1016/j.drudis.2026.104612) lists 66 entries in Table 1. The natural product fingerprint workflow appears twice, giving 65 distinct entries. Another 21 skills cover methods and resources from the text. CamSol and CamSol-PTM share an entry, as do the ProtT5 variants. See the [PepCNN source mismatch](skills/peptide-pepcnn/SKILL.md) before selecting a classifier.
 
@@ -185,6 +221,8 @@ Use [catalog.json](catalog.json) for programmatic lookup. The folder layout draw
 
 ## License
 
-PeptideSkills is open source under the [MIT License](LICENSE). You may use, modify and redistribute the original skill guides, scripts and catalog, including for commercial purposes. Include the copyright and permission notices in all copies or substantial portions of the work.
+The [MIT license](LICENSE) covers original LLM4Bio guides, scripts, taxonomy and original catalog contributions. Keep its copyright and permission notice when redistributing copies or substantial portions.
 
-Third-party software, datasets and model weights are subject to their own license terms.
+Third-party authors retain their rights. Their files, descriptions and adaptations follow the relevant upstream terms. Preserve the applicable license texts, notices and attribution. NVIDIA documentation, software and imported helpers have distinct terms. Some entries have non-commercial or proprietary terms, and others have no explicit grant. A listing gives the source and conveys no additional rights. Software packages, datasets, model weights, trademarks and hosted APIs can have separate licenses, fees or account requirements.
+
+See the [source register and redistribution notes](THIRD_PARTY_NOTICES.md) for pinned revisions, exceptions and the material included from each project.

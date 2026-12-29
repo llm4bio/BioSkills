@@ -1,12 +1,46 @@
-# PeptideSkills
+# LLM4BioSkills
 
-[English](README.md) · **简体中文** · [MIT 许可证](LICENSE)
+[English](README.md) · **简体中文** · [浏览全部技能](https://llm4bio.github.io/skills/) · [来源与许可明细](THIRD_PARTY_NOTICES.md)
 
-PeptideSkills 收录了 **86 个面向多肽化学信息学的 AI 智能体技能**。你可以用它们检查序列文件、转换分子表示、计算理化性质，也可以复核模型预测和多肽设计结果。
+按研究问题查找生物信息学、蛋白质科学和药物研发相关的智能体技能。网页默认显示 **1,397 条科研记录**，覆盖 16 个研究方向。另可查看来自同批项目的 [501 条通用工具记录](https://llm4bio.github.io/skills/?group=tools)。点击卡片可以查看功能、主要任务、相关用途、来源和许可。
 
-每个技能都有一份独立的英文 `SKILL.md`，说明需要准备什么、怎样操作、如何用示例核对结果。**其中 16 个技能附带 Python 脚本**，装好依赖后即可在本地运行。下方目录标明了每个技能的使用方式，点击名称即可打开对应指南。
+[蛋白结构预测](https://llm4bio.github.io/skills/?tag=fold) · [复合物结构预测](https://llm4bio.github.io/skills/?tag=cofold) · [结构相似性搜索](https://llm4bio.github.io/skills/?tag=search) · [MSA 多序列比对](https://llm4bio.github.io/skills/?tag=msa) · [抗体设计](https://llm4bio.github.io/skills/?tag=ab) · [多肽设计](https://llm4bio.github.io/skills/?tag=pep) · [酶设计](https://llm4bio.github.io/skills/?tag=enz) · [Binder 设计](https://llm4bio.github.io/skills/?tag=bind)
 
-[安装一个技能](#安装一个技能) · [运行第一个示例](#运行第一个示例) · [测试范围](#测试范围) · [全部技能](#全部技能)
+## 按研究场景浏览
+
+[蛋白质与序列](https://llm4bio.github.io/skills/?group=proteins) (76) · [结构生物学](https://llm4bio.github.io/skills/?group=structure) (138) · [蛋白设计](https://llm4bio.github.io/skills/?group=design) (143) · [多肽化学信息学](https://llm4bio.github.io/skills/?group=peptides) (86)
+
+[测序与基因组](https://llm4bio.github.io/skills/?group=genomics) (86) · [遗传与群体进化](https://llm4bio.github.io/skills/?group=genetics) (82) · [转录与表观组](https://llm4bio.github.io/skills/?group=transcriptomics) (63) · [单细胞与空间组](https://llm4bio.github.io/skills/?group=cells) (30)
+
+[蛋白组与代谢组](https://llm4bio.github.io/skills/?group=omics) (34) · [微生物与生态](https://llm4bio.github.io/skills/?group=ecology) (17) · [系统与功能生物学](https://llm4bio.github.io/skills/?group=systems) (81) · [药物发现与药化](https://llm4bio.github.io/skills/?group=discovery) (281)
+
+[分子模拟与计算化学](https://llm4bio.github.io/skills/?group=chemistry) (117) · [疾病与临床转化](https://llm4bio.github.io/skills/?group=clinical) (121) · [成像与神经科学](https://llm4bio.github.io/skills/?group=imaging) (19) · [数据与研究方法](https://llm4bio.github.io/skills/?group=methods) (298)
+
+一条记录可以对应多个场景，各类数量有重叠。选择具体任务时，默认包含辅助用途。勾选“仅主要用途”可缩小范围。例如，“多肽设计”也收录设计结果分析指南。[多肽化学信息学](https://llm4bio.github.io/skills/?group=peptides) 还包括分子表示、性质计算、序列比对等任务。
+
+## 仓库内容
+
+| 位置 | 内容 | 授权与访问 |
+| --- | --- | --- |
+| [skills/](skills/) | 86 个原创英文多肽指南，其中 16 个附带 Python 脚本 | LLM4Bio 原创部分采用 [MIT](LICENSE) |
+| [third_party/](third_party/) | 收录 1,220 份上游条目，包含 1,197 个技能、6 个辅助指南、15 个工作流和 2 份方法文档 | 按项目、子目录及文件核对上游许可 |
+| [directory.json](directory.json) | 全站共 1,898 条记录，其中 592 条仅提供索引 | 逐条标注来源和许可 |
+| [catalog.json](catalog.json) | 原有 86 个多肽技能的用途、工具和测试范围 | 原创多肽目录 |
+| [TEST_RESULTS.md](TEST_RESULTS.md) | 原有多肽技能的本地测试记录 | 仅覆盖这 86 个指南中的指定案例 |
+
+仓库内有 **1,289 份 `SKILL.md`**，其中包括 6 个辅助指南。17 份工作流和方法文档另有文件名。默认科研视图包含 1,382 个技能、13 个工作流和 2 份方法文档。计数以来源条目为单位，同名技能可以有不同实现。
+
+网页使用 [directory.json](directory.json)。`source` 对应 `sources` 中的来源，项目名、提交号和 `path` 指向上游文件。`file` 表示本仓库中的文件位置，缺少该字段表示仅收录索引。`relatedURL` 指向同类公开资源，`related` 标记辅助用途。
+
+## 如何使用第三方技能
+
+在网页选择技能后，先看上游说明、许可证、所需软件和数据。独立技能可以复制整个目录，同时保留脚本、参考资料、版权及许可文件。安装同名技能前请核对来源和目标目录。需要共享代码、模型权重、数据库或在线服务的技能，按上游项目的说明配置环境。下面用本仓库的原创多肽指南演示安装与运行。
+
+## 原创多肽指南
+
+每个技能都有一份英文 `SKILL.md`，说明准备工作、操作步骤、示例和结果解读。
+
+[安装一个技能](#安装一个技能) · [运行第一个示例](#运行第一个示例) · [测试范围](#测试范围) · [多肽指南目录](#多肽指南目录)
 
 ## 按问题选择技能
 
@@ -25,15 +59,15 @@ PeptideSkills 收录了 **86 个面向多肽化学信息学的 AI 智能体技�
 以 RDKit 为例。先在终端中克隆仓库，将仓库路径保存在变量中。
 
 ```bash
-git clone https://github.com/llm4bio/PeptideSkills.git
-peptide_skills_dir="$PWD/PeptideSkills"
+git clone https://github.com/llm4bio/LLM4BioSkills.git
+skills_dir="$PWD/LLM4BioSkills"
 ```
 
 在同一个终端中，切换到你要使用该技能的项目根目录。把整个技能文件夹复制到 `.agents/skills/` 下，这样智能体就能同时读取指南和脚本。
 
 ```bash
 mkdir -p .agents/skills
-cp -R "$peptide_skills_dir/skills/peptide-rdkit" .agents/skills/
+cp -R "$skills_dir/skills/peptide-rdkit" .agents/skills/
 ```
 
 在智能体使用的 Python 环境中执行 `python -m pip install rdkit`。重新加载项目后，可以这样提问。
@@ -45,7 +79,7 @@ cp -R "$peptide_skills_dir/skills/peptide-rdkit" .agents/skills/
 如果只想试跑脚本，完成上面的克隆和路径设置后，就可以在同一终端中执行以下命令。这里以游离甘氨酸的 SMILES `NCC(=O)O` 为输入，在独立的 Python 环境中计算分子性质。
 
 ```bash
-cd "$peptide_skills_dir/skills/peptide-rdkit"
+cd "$skills_dir/skills/peptide-rdkit"
 python3 -m venv .venv
 .venv/bin/python -m pip install rdkit
 .venv/bin/python scripts/run.py 'NCC(=O)O'
@@ -63,7 +97,7 @@ python3 -m venv .venv
 
 ## 测试范围
 
-[本地测试记录](TEST_RESULTS.md) 列出了每个技能的输入、预期结果、实测结果和检查范围。表中的四类标记说明每个例子实际运行到了哪一步。
+[本地测试记录](TEST_RESULTS.md) 列出了这 86 个多肽技能各自的输入、预期结果、实测结果和检查范围。表中的四类标记说明每个例子实际运行到了哪一步。
 
 | 标记 | 技能数 | 实际检查内容 |
 | --- | ---: | --- |
@@ -74,7 +108,7 @@ python3 -m venv .venv
 
 完整模型推理、需授权的平台和实时在线预测服务尚未经过端到端验证。
 
-## 全部技能
+## 多肽指南目录
 
 [多肽表示与格式转换](#多肽表示与格式转换)（11） · [分子指纹与相似性](#分子指纹与相似性)（13） · [机器学习与模型评估](#机器学习与模型评估)（13） · [理化性质与可开发性](#理化性质与可开发性)（14）
 
@@ -210,8 +244,10 @@ python3 -m venv .venv
 | [UniRef](skills/peptide-uniref/SKILL.md) | 核查序列所属的 UniRef 聚类及其来源 | 数据库 | 正文，第 11 页 |
 | [BFD](skills/peptide-bfd/SKILL.md) | 追溯用于蛋白质模型预训练的 BFD 数据来源 | 数据库 | 正文，第 11 页 |
 
-## 开源许可
+## 许可与再分发
 
-PeptideSkills 采用 [MIT 许可证](LICENSE) 开源。你可以自由使用、修改和再分发本项目的原创技能指南、脚本和目录，也可以将它们用于商业项目。复制本项目的全部或实质性部分时，须保留版权声明和许可声明。
+LLM4Bio 的原创指南、脚本、分类体系和目录原创部分采用 [MIT 许可证](LICENSE)。在复制或分发其全部或实质性部分时，须保留版权声明与许可声明。
 
-第三方软件、数据集及模型权重适用各自的授权条款。
+第三方文件、说明文字和改编内容适用各自的上游条款。再分发时需保留对应许可证、署名及声明。以 NVIDIA 为例，文档可按 CC BY 4.0 使用，代码默认采用 Apache-2.0，部分导入的辅助代码采用 BSD-3-Clause。VenusFactory2 的项目许可含非商业限制。部分条目使用专有条款，部分未找到明确授权。目录收录本身不授予额外权利。软件包、数据、模型权重、商标及在线服务可能另有许可、费用或账号要求。
+
+[第三方声明](THIRD_PARTY_NOTICES.md) 按来源列出具体版本、收录数量、许可证和例外情况。
