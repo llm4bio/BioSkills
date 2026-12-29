@@ -1,4 +1,4 @@
-# LLM4BioSkills
+# BioSkills
 
 [English](README.md) · **简体中文** · [搜索全部条目](https://llm4bio.github.io/skills/?group=all) · [多肽指南](PEPTIDES.zh-CN.md) · [来源与许可](THIRD_PARTY_NOTICES.md)
 

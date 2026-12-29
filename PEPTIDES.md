@@ -18,11 +18,11 @@ Each original folder provides prerequisites, a procedure, a worked example and a
 
 ## Install one skill
 
-Clone LLM4BioSkills and save its location.
+Clone BioSkills and save its location.
 
 ```bash
-git clone https://github.com/llm4bio/LLM4BioSkills.git
-skills_dir="$PWD/LLM4BioSkills"
+git clone https://github.com/llm4bio/BioSkills.git
+skills_dir="$PWD/BioSkills"
 ```
 
 In the same terminal, switch to your target project directory and copy the entire folder for the skill you need. This example installs the RDKit skill.

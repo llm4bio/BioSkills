@@ -2,7 +2,7 @@
 
 [Directory](https://llm4bio.github.io/skills/) · [English README](README.md) · [中文说明](README.zh-CN.md#许可与再分发) · [Entry metadata](directory.json)
 
-LLM4BioSkills is a collection. The [root MIT license](LICENSE) applies to original LLM4Bio work. Each third-party contribution keeps its own terms and copyright. This includes excerpts, descriptions, translations and adaptations where applicable. Upstream authors and contributors are credited by source below and in the individual files. Source names identify the original projects. They imply no endorsement.
+BioSkills is a collection. The [root MIT license](LICENSE) applies to original LLM4Bio work. Each third-party contribution keeps its own terms and copyright. This includes excerpts, descriptions, translations and adaptations where applicable. Upstream authors and contributors are credited by source below and in the individual files. Source names identify the original projects. They imply no endorsement.
 
 ## Reading the source register
 
@@ -97,4 +97,4 @@ The [project license](third_party/jinzhezenggroup/computational-chemistry-agent-
 
 Check the entry's source path and corresponding notices before copying a folder. For MIT copies, keep the copyright and permission notice. For Apache-2.0 material, include the license and applicable attribution notices. A source-specific or proprietary restriction may require separate permission. Refer to the linked license text for the full conditions.
 
-To report an attribution or license correction, [open an issue](https://github.com/llm4bio/LLM4BioSkills/issues) with the entry name, source path, revision and supporting license text.
+To report an attribution or license correction, [open an issue](https://github.com/llm4bio/BioSkills/issues) with the entry name, source path, revision and supporting license text.

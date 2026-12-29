@@ -23,8 +23,8 @@
 以 RDKit 为例。先在终端中克隆仓库，将仓库路径保存在变量中。
 
 ```bash
-git clone https://github.com/llm4bio/LLM4BioSkills.git
-skills_dir="$PWD/LLM4BioSkills"
+git clone https://github.com/llm4bio/BioSkills.git
+skills_dir="$PWD/BioSkills"
 ```
 
 在同一个终端中，切换到你要使用该技能的项目根目录。把整个技能文件夹复制到 `.agents/skills/` 下，这样智能体就能同时读取指南和脚本。
