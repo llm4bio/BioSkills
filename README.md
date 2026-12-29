@@ -1,5 +1,7 @@
 # PeptideSkills
 
+**English** · [简体中文](README.zh-CN.md)
+
 86 English-language agent skills for peptide cheminformatics. Each folder has a standalone guide with prerequisites, a procedure, a worked example and advice on interpreting results. Sixteen folders include runnable Python scripts.
 
 ## Start with a question
