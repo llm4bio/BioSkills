@@ -16,11 +16,18 @@
 
 ## Install one skill
 
-Clone this repository with an account that can read it. From your target project directory, copy the entire folder for the skill you need. Replace the example path with your checkout.
+Clone PeptideSkills and save its location.
+
+```bash
+git clone https://github.com/llm4bio/PeptideSkills.git
+peptide_skills_dir="$PWD/PeptideSkills"
+```
+
+In the same terminal, switch to your target project directory and copy the entire folder for the skill you need. This example installs the RDKit skill.
 
 ```bash
 mkdir -p .agents/skills
-cp -R /path/to/PeptideSkills/skills/peptide-rdkit .agents/skills/
+cp -R "$peptide_skills_dir/skills/peptide-rdkit" .agents/skills/
 ```
 
 Reload your agent project and try: “Use $peptide-rdkit to calculate the formula and exact mass of NCC(=O)O.” The agent can read the instructions and run the bundled script once the Python dependencies are available.
