@@ -1,6 +1,6 @@
 # PeptideSkills
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md) · [MIT License](LICENSE)
 
 86 English-language agent skills for peptide cheminformatics. Each folder has a standalone guide with prerequisites, a procedure, a worked example and advice on interpreting results. Sixteen folders include runnable Python scripts.
 
@@ -55,7 +55,7 @@ This example uses free glycine. Expect C2H5NO2 and an exact mass near 75.03203 D
 
 [Erckes et al., Drug Discovery Today (2026)](https://doi.org/10.1016/j.drudis.2026.104612) lists 66 entries in Table 1. The natural product fingerprint workflow appears twice, giving 65 distinct entries. Another 21 skills cover methods and resources from the text. CamSol and CamSol-PTM share an entry, as do the ProtT5 variants. See the [PepCNN source mismatch](skills/peptide-pepcnn/SKILL.md) before selecting a classifier.
 
-Use [catalog.json](catalog.json) for programmatic lookup. The folder layout draws on [AtomisticSkills](https://github.com/learningmatter-mit/AtomisticSkills) and [AcademicForge](https://github.com/HughYau/AcademicForge). Software, datasets and model weights follow their upstream terms.
+Use [catalog.json](catalog.json) for programmatic lookup. The folder layout draws on [AtomisticSkills](https://github.com/learningmatter-mit/AtomisticSkills) and [AcademicForge](https://github.com/HughYau/AcademicForge).
 
 ## Representations (11)
 
@@ -182,3 +182,9 @@ Use [catalog.json](catalog.json) for programmatic lookup. The folder layout draw
 |[NORINE](skills/peptide-norine/SKILL.md)|Look up nonribosomal peptides in NORINE|Database|Text, p.10|
 |[UniRef](skills/peptide-uniref/SKILL.md)|Check UniRef cluster membership and sequence provenance|Database|Text, p.11|
 |[BFD](skills/peptide-bfd/SKILL.md)|Review BFD protein pretraining data provenance|Database|Text, p.11|
+
+## License
+
+PeptideSkills is open source under the [MIT License](LICENSE). You may use, modify and redistribute the original skill guides, scripts and catalog, including for commercial purposes. Include the copyright and permission notices in all copies or substantial portions of the work.
+
+Third-party software, datasets and model weights are subject to their own license terms.

@@ -1,6 +1,6 @@
 # PeptideSkills
 
-[English](README.md) · **简体中文**
+[English](README.md) · **简体中文** · [MIT 许可证](LICENSE)
 
 PeptideSkills 收录了 **86 个面向多肽化学信息学的 AI 智能体技能**。你可以用它们检查序列文件、转换分子表示、计算理化性质，也可以复核模型预测和多肽设计结果。
 
@@ -82,7 +82,7 @@ python3 -m venv .venv
 
 目录依据 [Erckes 等发表于 *Drug Discovery Today* 的综述（2026）](https://doi.org/10.1016/j.drudis.2026.104612) 整理。综述表 1 的 66 条记录中，天然产物指纹计算出现两次，去重后为 65 项。另有 21 项来自正文。CamSol 与 CamSol-PTM 合并为一项，ProtT5 的不同版本也合并为一项。
 
-需要按名称、类别或测试范围筛选时，可以读取 [catalog.json](catalog.json)。目录结构参考了 [AtomisticSkills](https://github.com/learningmatter-mit/AtomisticSkills) 和 [AcademicForge](https://github.com/HughYau/AcademicForge)。第三方软件、数据集及模型权重适用各自的授权条款。
+需要按名称、类别或测试范围筛选时，可以读取 [catalog.json](catalog.json)。目录结构参考了 [AtomisticSkills](https://github.com/learningmatter-mit/AtomisticSkills) 和 [AcademicForge](https://github.com/HughYau/AcademicForge)。
 
 ## 多肽表示与格式转换
 
@@ -209,3 +209,9 @@ python3 -m venv .venv
 | [NORINE](skills/peptide-norine/SKILL.md) | 查询非核糖体肽的结构和单体记录 | 数据库 | 正文，第 10 页 |
 | [UniRef](skills/peptide-uniref/SKILL.md) | 核查序列所属的 UniRef 聚类及其来源 | 数据库 | 正文，第 11 页 |
 | [BFD](skills/peptide-bfd/SKILL.md) | 追溯用于蛋白质模型预训练的 BFD 数据来源 | 数据库 | 正文，第 11 页 |
+
+## 开源许可
+
+PeptideSkills 采用 [MIT 许可证](LICENSE) 开源。你可以自由使用、修改和再分发本项目的原创技能指南、脚本和目录，也可以将它们用于商业项目。复制本项目的全部或实质性部分时，须保留版权声明和许可声明。
+
+第三方软件、数据集及模型权重适用各自的授权条款。
