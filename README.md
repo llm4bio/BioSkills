@@ -246,7 +246,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=structure)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=structure) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=structure&rank=stars)
 
 <a name="area-design"></a>
 
@@ -417,7 +417,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=design)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=design) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=design&rank=stars)
 
 <a name="area-proteins"></a>
 
@@ -542,7 +542,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=proteins)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=proteins) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=proteins&rank=stars)
 
 <a name="area-peptides"></a>
 
@@ -698,7 +698,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=peptides)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=peptides) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=peptides&rank=stars)
 
 <a name="area-genomics"></a>
 
@@ -845,7 +845,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=genomics)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=genomics) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=genomics&rank=stars)
 
 <a name="area-genetics"></a>
 
@@ -984,7 +984,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=genetics)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=genetics) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=genetics&rank=stars)
 
 <a name="area-transcriptomics"></a>
 
@@ -1105,7 +1105,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 [3D genome & Hi-C](https://llm4bio.github.io/skills/?tag=chrom3d) · 1 entries filed under other tasks.
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=transcriptomics)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=transcriptomics) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=transcriptomics&rank=stars)
 
 <a name="area-cells"></a>
 
@@ -1178,7 +1178,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=cells)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=cells) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=cells&rank=stars)
 
 <a name="area-omics"></a>
 
@@ -1262,7 +1262,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=omics)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=omics) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=omics&rank=stars)
 
 <a name="area-ecology"></a>
 
@@ -1324,7 +1324,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=ecology)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=ecology) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=ecology&rank=stars)
 
 <a name="area-systems"></a>
 
@@ -1449,7 +1449,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=systems)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=systems) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=systems&rank=stars)
 
 <a name="area-discovery"></a>
 
@@ -1787,7 +1787,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=discovery)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=discovery) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=discovery&rank=stars)
 
 <a name="area-chemistry"></a>
 
@@ -1952,7 +1952,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=chemistry)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=chemistry) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=chemistry&rank=stars)
 
 <a name="area-clinical"></a>
 
@@ -2098,7 +2098,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=clinical)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=clinical) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=clinical&rank=stars)
 
 <a name="area-imaging"></a>
 
@@ -2155,7 +2155,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=imaging)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=imaging) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=imaging&rank=stars)
 
 <a name="area-methods"></a>
 
@@ -2487,7 +2487,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=methods)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=methods) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=methods&rank=stars)
 
 <a name="area-tools"></a>
 
@@ -3050,7 +3050,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
-[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=tools)
+[Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=tools) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=tools&rank=stars)
 
 ## Using a skill
 

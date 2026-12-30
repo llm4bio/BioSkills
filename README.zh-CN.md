@@ -246,7 +246,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=structure)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=structure) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=structure&rank=stars)
 
 <a name="area-design"></a>
 
@@ -417,7 +417,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=design)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=design) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=design&rank=stars)
 
 <a name="area-proteins"></a>
 
@@ -542,7 +542,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=proteins)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=proteins) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=proteins&rank=stars)
 
 <a name="area-peptides"></a>
 
@@ -698,7 +698,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=peptides)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=peptides) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=peptides&rank=stars)
 
 <a name="area-genomics"></a>
 
@@ -845,7 +845,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=genomics)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=genomics) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=genomics&rank=stars)
 
 <a name="area-genetics"></a>
 
@@ -984,7 +984,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=genetics)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=genetics) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=genetics&rank=stars)
 
 <a name="area-transcriptomics"></a>
 
@@ -1105,7 +1105,7 @@
 
 [三维基因组与 Hi-C](https://llm4bio.github.io/skills/?tag=chrom3d) · 1 条相关记录归在其他主要任务下。
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=transcriptomics)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=transcriptomics) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=transcriptomics&rank=stars)
 
 <a name="area-cells"></a>
 
@@ -1178,7 +1178,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=cells)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=cells) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=cells&rank=stars)
 
 <a name="area-omics"></a>
 
@@ -1262,7 +1262,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=omics)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=omics) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=omics&rank=stars)
 
 <a name="area-ecology"></a>
 
@@ -1324,7 +1324,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=ecology)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=ecology) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=ecology&rank=stars)
 
 <a name="area-systems"></a>
 
@@ -1449,7 +1449,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=systems)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=systems) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=systems&rank=stars)
 
 <a name="area-discovery"></a>
 
@@ -1787,7 +1787,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=discovery)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=discovery) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=discovery&rank=stars)
 
 <a name="area-chemistry"></a>
 
@@ -1952,7 +1952,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=chemistry)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=chemistry) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=chemistry&rank=stars)
 
 <a name="area-clinical"></a>
 
@@ -2098,7 +2098,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=clinical)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=clinical) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=clinical&rank=stars)
 
 <a name="area-imaging"></a>
 
@@ -2155,7 +2155,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=imaging)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=imaging) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=imaging&rank=stars)
 
 <a name="area-methods"></a>
 
@@ -2487,7 +2487,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=methods)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=methods) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=methods&rank=stars)
 
 <a name="area-tools"></a>
 
@@ -3050,7 +3050,7 @@
 
 </details>
 
-[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=tools)
+[返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=tools) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=tools&rank=stars)
 
 ## 使用方法
 
