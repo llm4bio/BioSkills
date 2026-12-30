@@ -4,6 +4,10 @@
 
 **1,398 research entries** across 16 areas of bioinformatics, protein science and drug discovery, plus **501 general tools**. Browse all 1,899 entries below by task.
 
+[GitHub star rankings by area](https://llm4bio.github.io/skills/?group=all&rank=stars) · [Protein design](https://llm4bio.github.io/skills/?group=design&rank=stars) · [Binder design](https://llm4bio.github.io/skills/?tag=bind&rank=stars) · [Peptide chemistry](https://llm4bio.github.io/skills/?group=peptides&rank=stars)
+
+Choose an area or task to rank the original tool repositories by GitHub stars. Each repository appears once per view. Expand its entry count to see the related guides. [Data and update script](https://github.com/llm4bio/llm4bio.github.io#github-star-rankings)
+
 Open a name to read the guide. This repository contains **1,421 `SKILL.md` files** and 17 workflow or method documents. **↗** marks 461 index entries with a link to the upstream file, provider or source notes.
 
 ## Find a protein skill

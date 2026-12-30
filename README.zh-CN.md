@@ -4,6 +4,10 @@
 
 按研究任务查找生物信息学、蛋白质科学和药物研发技能。下方列出 **1,398 条科研记录**，涵盖 16 个研究方向，另有 **501 条通用工具记录**，共 1,899 条。
 
+[GitHub Star 分类排行榜](https://llm4bio.github.io/skills/?group=all&rank=stars) · [蛋白设计](https://llm4bio.github.io/skills/?group=design&rank=stars) · [Binder 设计](https://llm4bio.github.io/skills/?tag=bind&rank=stars) · [多肽化学信息学](https://llm4bio.github.io/skills/?group=peptides&rank=stars)
+
+选择研究方向或具体任务，即可按工具原仓库的 GitHub Star 数查看排行。每个仓库在同一榜单只计一次，点击记录数可查看关联指南。[数据与更新脚本](https://github.com/llm4bio/llm4bio.github.io#github-star-rankings)
+
 点击名称查看原文。仓库包含 **1,421 个 `SKILL.md` 文件**和 17 份工作流或方法文档。带 **↗** 的 461 条为仅索引记录，点击可查看上游文件、提供方页面或来源说明。
 
 ## 蛋白研究常用任务
