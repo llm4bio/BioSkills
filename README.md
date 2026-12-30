@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Search all entries](https://llm4bio.github.io/skills/?group=all) · [Peptide guide](PEPTIDES.md) · [Sources and licenses](THIRD_PARTY_NOTICES.md)
 
-**1,398 research entries** across 16 areas of bioinformatics, protein science and drug discovery, plus **501 general tools**. Browse all 1,899 entries below by task.
+**1,397 research entries** across 16 areas of bioinformatics, protein science and drug discovery, plus **502 general tools**. Browse all 1,899 entries below by task.
 
 [GitHub star rankings by area](https://llm4bio.github.io/skills/?group=all&rank=stars) · [Protein design](https://llm4bio.github.io/skills/?group=design&rank=stars) · [Binder design](https://llm4bio.github.io/skills/?tag=bind&rank=stars) · [Peptide chemistry](https://llm4bio.github.io/skills/?group=peptides&rank=stars)
 
@@ -14,24 +14,24 @@ Open a name to read the guide. This repository contains **1,421 `SKILL.md` files
 
 | Structure and sequence | All matches | Design | All matches |
 | --- | ---: | --- | ---: |
-| [Structure prediction](#task-fold) | [34](https://llm4bio.github.io/skills/?tag=fold) | [Antibody design](#task-ab) | [16](https://llm4bio.github.io/skills/?tag=ab) |
-| [Complex prediction](#task-cofold) | [21](https://llm4bio.github.io/skills/?tag=cofold) | [Peptide design](#task-pep) | [32](https://llm4bio.github.io/skills/?tag=pep) |
-| [Structure similarity search](#task-search) | [5](https://llm4bio.github.io/skills/?tag=search) | [Enzyme design](#task-enz) | [10](https://llm4bio.github.io/skills/?tag=enz) |
-| [Multiple alignment (MSA)](#task-msa) | [16](https://llm4bio.github.io/skills/?tag=msa) | [Binder design](#task-bind) | [55](https://llm4bio.github.io/skills/?tag=bind) |
+| [Single-chain structure prediction](#task-fold) | [30](https://llm4bio.github.io/skills/?tag=fold) | [Antibody design](#task-ab) | [14](https://llm4bio.github.io/skills/?tag=ab) |
+| [Complex structure prediction](#task-cofold) | [26](https://llm4bio.github.io/skills/?tag=cofold) | [Peptide design](#task-pep) | [32](https://llm4bio.github.io/skills/?tag=pep) |
+| [Structure similarity search](#task-search) | [5](https://llm4bio.github.io/skills/?tag=search) | [Enzyme design](#task-enz) | [7](https://llm4bio.github.io/skills/?tag=enz) |
+| [Multiple alignment (MSA)](#task-msa) | [16](https://llm4bio.github.io/skills/?tag=msa) | [Binder design](#task-bind) | [51](https://llm4bio.github.io/skills/?tag=bind) |
 
 Task names jump to the tables below. Counts open the searchable directory with related uses included. For example, peptide design also finds tools for interpreting design outputs.
 
 ## Browse by area
 
-[Structural biology](#area-structure) (121) · [Protein design](#area-design) (93) · [Protein sequences](#area-proteins) (61) · [Peptide chemistry](#area-peptides) (86)
+[Structural biology](#area-structure) (120) · [Protein design](#area-design) (98) · [Protein sequences](#area-proteins) (54) · [Peptide chemistry](#area-peptides) (86)
 
-[Sequencing & genomes](#area-genomics) (69) · [Genetics & evolution](#area-genetics) (69) · [RNA & epigenomics](#area-transcriptomics) (57) · [Single cell & spatial](#area-cells) (29)
+[Sequencing & genomes](#area-genomics) (72) · [Genetics & evolution](#area-genetics) (69) · [RNA & epigenomics](#area-transcriptomics) (55) · [Single cell & spatial](#area-cells) (29)
 
-[Proteomics & metabolites](#area-omics) (30) · [Microbiology & ecology](#area-ecology) (16) · [Systems biology](#area-systems) (55) · [Drug discovery](#area-discovery) (244)
+[Proteomics & metabolites](#area-omics) (29) · [Microbiology & ecology](#area-ecology) (16) · [Systems biology](#area-systems) (57) · [Drug discovery](#area-discovery) (243)
 
-[Simulation & chemistry](#area-chemistry) (111) · [Clinical research](#area-clinical) (76) · [Imaging & neuroscience](#area-imaging) (19) · [Research methods](#area-methods) (262)
+[Simulation & chemistry](#area-chemistry) (103) · [Clinical research](#area-clinical) (77) · [Imaging & neuroscience](#area-imaging) (19) · [Research methods](#area-methods) (270)
 
-[General tools](#area-tools) (501) · [How to use a skill](#using-a-skill) · [License](#license) · [Directory data](directory.json)
+[General tools](#area-tools) (502) · [How to use a skill](#using-a-skill) · [License](#license) · [Directory data](directory.json)
 
 Each record appears once under a primary task. Expand a task to see the names, functions, sources and licenses. Entries with the same name can have different publishers or software contexts.
 
@@ -42,21 +42,23 @@ Each record appears once under a primary task. Expand a task to see the names, f
 <a name="task-fold"></a>
 
 <details open>
-<summary><strong>Structure prediction</strong> (12)</summary>
+<summary><strong>Single-chain structure prediction</strong> (14)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[alphafold](third_party/adaptyvbio/protein-design-skills/skills/alphafold/SKILL.md)|Predict protein structures and complexes using AlphaFold and review model confidence.|Proteinbase|MIT|
+|[alphafold](third_party/adaptyvbio/protein-design-skills/skills/alphafold/SKILL.md)|Predict single-chain folds with AlphaFold 2 and protein complexes with AlphaFold-Multimer. Review model and interface confidence.|Proteinbase|MIT|
+|[boltz-predict](third_party/matsunagalab/mdclaw/skills/boltz-predict/SKILL.md)|Predict protein monomers, multimers or ligand complexes with Boltz-2. Optionally estimate affinity for protein–ligand pairs.|MDClaw|MIT|
+|[boltz2-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/boltz2-nim/SKILL.md)|Predict single proteins or molecular complexes with Boltz-2 NIM and estimate protein–ligand affinity.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[colabfold-alternative](third_party/devxia/pie-protein-design-skills/skills/colabfold-alternative/SKILL.md)|Compare predicted folds of candidate sequences with ColabFold.|PIE Protein Design|MIT|
-|[esmfold-validation](third_party/devxia/pie-protein-design-skills/skills/esmfold-validation/SKILL.md)|Examine single-sequence structure predictions with ESMFold.|PIE Protein Design|MIT|
-|[esmfold2](third_party/Mistletoe-git/protein-binder-design-skills/skills/esmfold2/SKILL.md)|Review ESMFold2 coordinates and confidence for a receptor and known partner.|Protein Binder Design|MIT|
+|[esmfold-validation](third_party/devxia/pie-protein-design-skills/skills/esmfold-validation/SKILL.md)|Predict a single protein structure from its amino acid sequence with ESMFold.|PIE Protein Design|MIT|
 |[modeller-predict](third_party/matsunagalab/mdclaw/skills/modeller-predict/SKILL.md)|Build comparative protein models from templates with MODELLER.|MDClaw|MIT|
 |[molclaw-esmfold](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-esmfold/SKILL.md)|Predict a protein structure from one sequence with ESMFold.|MolClaw|MIT|
 |[omegafold-validation](third_party/devxia/pie-protein-design-skills/skills/omegafold-validation/SKILL.md)|Check the consistency of protein folds predicted by OmegaFold.|PIE Protein Design|MIT|
-|[openfold-validation](third_party/devxia/pie-protein-design-skills/skills/openfold-validation/SKILL.md)|Use OpenFold3 to compare protein models with independent predictions.|PIE Protein Design|MIT|
+|[openfold-validation](third_party/devxia/pie-protein-design-skills/skills/openfold-validation/SKILL.md)|Predict protein monomers and complexes with OpenFold3 and compare models.|PIE Protein Design|MIT|
 |[openfold2-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/openfold2-nim/SKILL.md)|Predict a protein monomer structure and inspect per-residue confidence with OpenFold2.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[protein_structure_pipeline](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/protein_structure_pipeline/SKILL.md) ↗|Review protein structure predictions and model quality.|VenusFactory2|VenusFactory NC|
-|[structure-validation](third_party/devxia/pie-protein-design-skills/skills/structure-validation/SKILL.md)|Assess agreement between a designed structure and a predicted fold.|PIE Protein Design|MIT|
+|[struct-predictor](third_party/ClawBio/ClawBio/skills/struct-predictor/SKILL.md)|Predict single proteins or multichain complexes with Boltz-2 or OpenFold3 and summarize pLDDT and PAE.|ClawBio|MIT|
+|[structure-validation](third_party/devxia/pie-protein-design-skills/skills/structure-validation/SKILL.md)|Compare predicted folds and complexes with their reference structures and inspect confidence with AlphaFold 3.|PIE Protein Design|MIT|
 |[tooluniverse-protein-structure-prediction](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-structure-prediction/SKILL.md)|Compare sequence-based structure predictions with experimental models and variant annotations.|ToolUniverse|Apache-2.0|
 
 </details>
@@ -64,33 +66,31 @@ Each record appears once under a primary task. Expand a task to see the names, f
 <a name="task-cofold"></a>
 
 <details>
-<summary><strong>Complex prediction</strong> (16)</summary>
+<summary><strong>Complex structure prediction</strong> (14)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[boltz](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/boltz/SKILL.md)|Predict protein, nucleic acid and ligand complexes and inspect confidence and affinity scores.|K-Dense · Drug Discovery|MIT|
-|[boltz-predict](third_party/matsunagalab/mdclaw/skills/boltz-predict/SKILL.md)|Model monomers, multimers or ligand-bound structures for molecular simulation.|MDClaw|MIT|
-|[boltz-structure-and-binding](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-structure-and-binding/SKILL.md)|Review complex structures, binding poses and confidence estimates in Boltz.|Boltz API CLI|MIT|
-|[boltz-validation](third_party/devxia/pie-protein-design-skills/skills/boltz-validation/SKILL.md)|Check predicted folds of candidate sequences with Boltz-1.|PIE Protein Design|MIT|
-|[boltz2-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/boltz2-nim/SKILL.md)|Predict biomolecular complexes and estimate protein–ligand binding affinity with NVIDIA Boltz-2 NIM.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[boltz2-validation](third_party/devxia/pie-protein-design-skills/skills/boltz2-validation/SKILL.md)|Assess predicted complex structures and ligand poses with Boltz-2.|PIE Protein Design|MIT|
-|[chai](third_party/adaptyvbio/protein-design-skills/skills/chai/SKILL.md)|Structure prediction using Chai-1, a foundation model for molecular structure.|Proteinbase|MIT|
+|[boltz](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/boltz/SKILL.md)|Predict complexes with Boltz-2 and interpret structural confidence, binding probability and predicted small-molecule affinity.|K-Dense · Drug Discovery|MIT|
+|[boltz-structure-and-binding](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-structure-and-binding/SKILL.md)|Predict a fold, complex structure or ligand pose for a specified molecular system with Boltz. Interpret its binding scores.|Boltz API CLI|MIT|
+|[boltz-validation](third_party/devxia/pie-protein-design-skills/skills/boltz-validation/SKILL.md)|Use Boltz-1 to predict protein folds and complexes containing proteins, nucleic acids or small molecules.|PIE Protein Design|MIT|
+|[boltz2-validation](third_party/devxia/pie-protein-design-skills/skills/boltz2-validation/SKILL.md)|Predict complexes and estimate protein–ligand binding affinity with Boltz-2.|PIE Protein Design|MIT|
+|[chai](third_party/adaptyvbio/protein-design-skills/skills/chai/SKILL.md)|Model protein–protein and protein–ligand complexes with Chai-1 and examine predicted interfaces.|Proteinbase|MIT|
 |[chai1-validation](third_party/devxia/pie-protein-design-skills/skills/chai1-validation/SKILL.md)|Compare protein and complex structures predicted by Chai-1.|PIE Protein Design|MIT|
+|[esmfold2](third_party/Mistletoe-git/protein-binder-design-skills/skills/esmfold2/SKILL.md)|Predict a complex from two known protein sequences with ESMFold2 and inspect coordinates and confidence.|Protein Binder Design|MIT|
 |[molclaw-chai1-predict](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-chai1-predict/SKILL.md)|Predict biomolecular structures with Chai-1.|MolClaw|MIT|
-|[opendde](third_party/Mistletoe-git/protein-binder-design-skills/skills/opendde/SKILL.md)|Check OpenDDE cofolding inputs and outputs for a receptor and known partner.|Protein Binder Design|MIT|
-|[openfold3-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/openfold3-nim/SKILL.md)|Predict structures of protein, nucleic acid and ligand complexes with OpenFold3 NIM.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[proteinbase-boltz](third_party/adaptyvbio/protein-design-skills/skills/boltz/SKILL.md)|Predict biomolecular structures and complexes with Boltz-1 or Boltz-2.|Proteinbase|MIT|
-|[protenix](third_party/adaptyvbio/protein-design-skills/skills/protenix/SKILL.md)|Structure prediction with Protenix, an open AlphaFold3 reproduction.|Proteinbase|MIT|
+|[opendde](third_party/Mistletoe-git/protein-binder-design-skills/skills/opendde/SKILL.md)|Model a complex from a known receptor and partner with OpenDDE and inspect the predicted interface.|Protein Binder Design|MIT|
+|[openfold3-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/openfold3-nim/SKILL.md)|Predict a single protein or a complex containing proteins, nucleic acids or ligands with OpenFold3 NIM.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[proteinbase-boltz](third_party/adaptyvbio/protein-design-skills/skills/boltz/SKILL.md)|Predict complexes with Boltz-1 or Boltz-2. The Boltz-2 affinity head also estimates small-molecule binding.|Proteinbase|MIT|
+|[protenix](third_party/adaptyvbio/protein-design-skills/skills/protenix/SKILL.md)|Predict complex structures with Protenix, including protein partners and protein–ligand systems.|Proteinbase|MIT|
 |[protenix-validation](third_party/devxia/pie-protein-design-skills/skills/protenix-validation/SKILL.md)|Compare predicted sequence folds and complex conformations with Protenix.|PIE Protein Design|MIT|
 |[rosettafold-all-atom](third_party/devxia/pie-protein-design-skills/skills/rosettafold-all-atom/SKILL.md)|Predict structures of mixed biomolecular systems with RoseTTAFold All-Atom.|PIE Protein Design|MIT|
-|[struct-predictor](third_party/ClawBio/ClawBio/skills/struct-predictor/SKILL.md)|Protein structure prediction with Boltz-2 (default) or OpenFold3.|ClawBio|MIT|
 
 </details>
 
 <a name="task-search"></a>
 
 <details>
-<summary><strong>Structure similarity search</strong> (5)</summary>
+<summary><strong>Structure similarity search</strong> (4)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -98,21 +98,21 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[foldseek](third_party/adaptyvbio/protein-design-skills/skills/foldseek/SKILL.md)|Structure similarity search with Foldseek.|Proteinbase|MIT|
 |[foldseek-structural-search](third_party/google-deepmind/science-skills/skills/foldseek_structural_search/SKILL.md)|Search PDB, AlphaFold DB or CATH for proteins with similar 3D structures.|DeepMind Science|Apache-2.0|
 |[foldseek_structural_similarity](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/foldseek_structural_similarity/SKILL.md) ↗|Find structural neighbors by comparing a query fold with the PDB.|VenusFactory2|VenusFactory NC|
-|[pdb](third_party/adaptyvbio/protein-design-skills/skills/pdb/SKILL.md)|Fetch and analyze protein structures from RCSB PDB.|Proteinbase|MIT|
 
 </details>
 
 <details>
-<summary><strong>Structure databases</strong> (12)</summary>
+<summary><strong>Structure databases</strong> (13)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[alphafold-database-fetch-and-analyze](third_party/google-deepmind/science-skills/skills/alphafold_database_fetch_and_analyze/SKILL.md)|Retrieve and analyze AlphaFold predicted structures for a protein.|DeepMind Science|Apache-2.0|
 |[alphafold-db](third_party/ssinder/bioinformatics-agent-skills/skills/alphafold-db/SKILL.md)|Retrieve predicted structures and confidence scores by UniProt accession.|Bioinformatics Agent|MIT|
-|[alphafold-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/alphafold-skill/SKILL.md) ↗|Find structure models and annotations in alphafold.|Life Sciences Research|Unspecified|
-|[alphafold-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/alphafold-skill/SKILL.md) ↗|Find structure models and annotations in alphafold.|Life Sciences Databases|Provider terms|
+|[alphafold-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/alphafold-skill/SKILL.md) ↗|Retrieve precomputed structures and annotations from AlphaFold DB.|Life Sciences Research|Unspecified|
+|[alphafold-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/alphafold-skill/SKILL.md) ↗|Retrieve precomputed structures and annotations from AlphaFold DB.|Life Sciences Databases|Provider terms|
 |[alphafold_database](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/alphafold_database/SKILL.md) ↗|Retrieve predicted protein structures and residue confidence from AlphaFold DB.|VenusFactory2|VenusFactory NC|
 |[molclaw-protein-structure-retrieve](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-structure-retrieve/SKILL.md)|Retrieve experimental or predicted coordinates by identifier.|MolClaw|MIT|
+|[pdb](third_party/adaptyvbio/protein-design-skills/skills/pdb/SKILL.md)|Retrieve PDB structures, find structural neighbors and extract selected chains or domains.|Proteinbase|MIT|
 |[pdb-database](third_party/google-deepmind/science-skills/skills/pdb_database/SKILL.md)|Use when you want to search for or download experimentally-determined 3D structures for biomolecules (proteins, nucleic acids, bound ligands).|DeepMind Science|Apache-2.0|
 |[rcsb-pdb-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/rcsb-pdb-skill/SKILL.md) ↗|Find structure models and annotations in rcsb-pdb.|Life Sciences Research|Unspecified|
 |[rcsb-pdb-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/rcsb-pdb-skill/SKILL.md) ↗|Find structure models and annotations in rcsb-pdb.|Life Sciences Databases|Provider terms|
@@ -123,64 +123,61 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Structure preparation</strong> (15)</summary>
+<summary><strong>Structure preparation</strong> (19)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[alphafold](third_party/Mistletoe-git/protein-binder-design-skills/skills/alphafold/SKILL.md)|Check reference complex inputs and AlphaFold 3 confidence scores.|Protein Binder Design|MIT|
+|[alphafold](third_party/Mistletoe-git/protein-binder-design-skills/skills/alphafold/SKILL.md)|Prepare a reference pair for AlphaFold 3 and interpret confidence scores from existing predictions.|Protein Binder Design|MIT|
 |[boltz](third_party/Mistletoe-git/protein-binder-design-skills/skills/boltz/SKILL.md)|Prepare an annotated reference complex in Boltz YAML format.|Protein Binder Design|MIT|
 |[chai](third_party/Mistletoe-git/protein-binder-design-skills/skills/chai/SKILL.md)|Prepare typed FASTA entities for Chai and map prediction chains back to the crystallographic pair.|Protein Binder Design|MIT|
+|[complexa-target](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-target/SKILL.md)|Manage target structure records and validate their input annotations in Proteina-Complexa.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[md-prepare](third_party/matsunagalab/mdclaw/skills/md-prepare/SKILL.md)|Prepare structures, solvent and topology files for molecular dynamics simulations.|MDClaw|MIT|
 |[molclaw-extract-chains](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-extract-chains/SKILL.md)|Extract selected chains from a structure.|MolClaw|MIT|
 |[molclaw-fix-pdb](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-fix-pdb/SKILL.md)|Check and repair PDB coordinate files.|MolClaw|MIT|
 |[molclaw-pack-sidechains](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-pack-sidechains/SKILL.md)|Model residue side-chain conformations on a backbone.|MolClaw|MIT|
 |[molclaw-pdbfixer](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-pdbfixer/SKILL.md)|Repair a protein PDB or mmCIF structure with PDBFixer and write a repaired PDB.|MolClaw|MIT|
-|[molclaw-pulchura-rebuild](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-pulchura-rebuild/SKILL.md)|Reconstruct atomic models from reduced protein coordinates.|MolClaw|MIT|
+|[molclaw-pulchura-rebuild](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-pulchura-rebuild/SKILL.md)|Rebuild atomic protein coordinates from a reduced representation with PULCHRA.|MolClaw|MIT|
 |[molclaw-residue-mapper](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-residue-mapper/SKILL.md)|Map residue numbers between structures and sequences.|MolClaw|MIT|
 |[molclaw-target-protein-preparation](third_party/InternScience/MolClaw/skills/L2_workflows/01-target-protein-preparation.md) · Workflow|Obtain and prepare a clean protein structure from any input form (PDB ID, gene name, UniProt ID, amino acid sequence, FASTA file, or PDB file) for downstream computation.|MolClaw|MIT|
+|[packmol-generate-mixture](third_party/jinzhezenggroup/computational-chemistry-agent-skills/data-processing/packmol-generate-mixture/SKILL.md)|Pack molecules into a simulation box to produce initial coordinates with Packmol.|Computational Chemistry|LGPL-3.0-or-later|
 |[pdb](third_party/Mistletoe-git/protein-binder-design-skills/skills/pdb/SKILL.md)|Map chain and residue numbering between PDB coordinates and a reference sequence.|Protein Binder Design|MIT|
-|[protein-structure](third_party/ssinder/bioinformatics-agent-skills/skills/protein-structure/SKILL.md)|Analyze secondary structure, radius of gyration and residue annotations.|Bioinformatics Agent|MIT|
 |[protenix](third_party/Mistletoe-git/protein-binder-design-skills/skills/protenix/SKILL.md)|Check protein and peptide chain order in Protenix input files.|Protein Binder Design|MIT|
+|[rfd4-proteina-annotated-cif](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-annotated-cif/SKILL.md)|Use when creating, inspecting, editing, or validating RFD4-Proteina annotated CIF inputs and conditioning with AtomWorks.|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
+|[rfdiffusion3](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfdiffusion3/SKILL.md)|Inspect RFdiffusion3 input constraints, reference coordinates and residue mappings for a peptide example.|Protein Binder Design|MIT|
 |[structure-preprocessing](third_party/devxia/pie-protein-design-skills/skills/structure-preprocessing/SKILL.md)|PDB structure preprocessing with PDBFixer (Stage 0)|PIE Protein Design|MIT|
 |[structure_file_prep](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/structure_file_prep/SKILL.md) ↗|Prepare molecular structure files for analysis.|VenusFactory2|VenusFactory NC|
 
 </details>
 
 <details>
-<summary><strong>Model quality &amp; confidence</strong> (26)</summary>
+<summary><strong>Model quality &amp; confidence</strong> (19)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[bindcraft](third_party/Mistletoe-git/protein-binder-design-skills/skills/bindcraft/SKILL.md)|Trace the provenance of a BindCraft design and its structural predictions.|Protein Binder Design|MIT|
 |[binder-gauntlet](third_party/Mistletoe-git/protein-binder-design-skills/skills/binder-gauntlet/SKILL.md)|Review existing protein binder predictions and controls, identify evidence reused in selection, inspect sequence developability and assemble an auditable dossier.|Protein Binder Design|MIT|
-|[boltz-protein-screen](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-protein-screen/SKILL.md)|Screen existing protein binders with Boltz.|Boltz API CLI|MIT|
+|[boltz-protein-screen](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-protein-screen/SKILL.md)|Rank an existing collection of protein binders by Boltz binding confidence and interface metrics.|Boltz API CLI|MIT|
 |[boltzgen](third_party/Mistletoe-git/protein-binder-design-skills/skills/boltzgen/SKILL.md)|Match BoltzGen coordinates with sequences and confidence files.|Protein Binder Design|MIT|
 |[cross-validation](third_party/devxia/pie-protein-design-skills/skills/cross-validation/SKILL.md)|Multi-validator cross-validation pipeline — use Boltz-1, Chai-1, OmegaFold, and ESMFold together for robust design ranking|PIE Protein Design|MIT|
 |[de-novo-binder-scoring](third_party/Mistletoe-git/protein-binder-design-skills/skills/de-novo-binder-scoring/SKILL.md)|Measure interchain prediction confidence and reference-pose agreement for an existing protein complex, then join matched score tables by case and sample.|Protein Binder Design|MIT|
 |[fast-screening](third_party/devxia/pie-protein-design-skills/skills/fast-screening/SKILL.md)|Fast protein design screening pipeline using lightweight tools (no MSA, single-sequence prediction)|PIE Protein Design|MIT|
 |[filtering-ranking](third_party/devxia/pie-protein-design-skills/skills/filtering-ranking/SKILL.md)|Filter and rank protein designs by AlphaFold3 metrics (Stage 4)|PIE Protein Design|MIT|
 |[germinal](third_party/Mistletoe-git/protein-binder-design-skills/skills/germinal/SKILL.md)|Review the chain assignments and residue numbering of antibody-format Germinal outputs.|Protein Binder Design|MIT|
-|[ipsae](third_party/Mistletoe-git/protein-binder-design-skills/skills/ipsae/SKILL.md)|Interpret inter-chain confidence for an explicitly ordered receptor and partner.|Protein Binder Design|MIT|
-|[ipsae](third_party/adaptyvbio/protein-design-skills/skills/ipsae/SKILL.md)|Binder design ranking using ipSAE (interprotein Score from Aligned Errors).|Proteinbase|MIT|
-|[ligandmpnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/ligandmpnn/SKILL.md)|Relate a saved LigandMPNN sequence file to the chemical context of its source coordinates.|Protein Binder Design|MIT|
-|[molclaw-post-docking-evaluation](third_party/InternScience/MolClaw/skills/L2_workflows/08-post-docking-evaluation.md) · Workflow|Deep evaluation of existing docking results: EquiScore rescoring, interaction-visualizer analysis (primary), ProLIF batch fingerprint analysis (supplement), multi-method consensus ranking, and preliminary SAR analysis.|MolClaw|MIT|
+|[ipsae](third_party/Mistletoe-git/protein-binder-design-skills/skills/ipsae/SKILL.md)|Evaluate interchain prediction confidence from aligned errors using ipSAE.|Protein Binder Design|MIT|
+|[ipsae](third_party/adaptyvbio/protein-design-skills/skills/ipsae/SKILL.md)|Rank predicted interfaces by ipSAE, an interprotein confidence score derived from aligned errors.|Proteinbase|MIT|
 |[molclaw-protein-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-metrics/SKILL.md)|Evaluate protein structure quality and design metrics.|MolClaw|MIT|
 |[mosaic](third_party/Mistletoe-git/protein-binder-design-skills/skills/mosaic/SKILL.md)|Read a completed Mosaic objective trace alongside independent evidence.|Protein Binder Design|MIT|
-|[posebusters](skills/posebusters/SKILL.md)|Check ligand and cyclic peptide bond geometry, clashes and protein overlap with PoseBusters across poses or movie frames.|LLM4Bio|MIT|
 |[protein-design-workflow](third_party/Mistletoe-git/protein-binder-design-skills/skills/protein-design-workflow/SKILL.md)|Review a pocket through target preparation, sequence inspection, model-confidence evaluation and results reporting.|Protein Binder Design|MIT|
 |[protein-qc](third_party/Mistletoe-git/protein-binder-design-skills/skills/protein-qc/SKILL.md)|Inspect sequence properties, interface confidence and structural agreement as separate quantities.|Protein Binder Design|MIT|
 |[protein-qc](third_party/adaptyvbio/protein-design-skills/skills/protein-qc/SKILL.md)|Quality control metrics and filtering thresholds for protein design.|Proteinbase|MIT|
-|[protein-structure-analysis](third_party/awslabs/hcls-agent-skills/skills/protein-structure-analysis/SKILL.md)|Pipeline skill for protein structure analysis covering PDB/mmCIF parsing, RMSD superposition, Ramachandran/dihedral analysis, binding pocket detection, contact maps, B-factor flexibility, DSSP secondary structure, and format conversion.|AWS HCLS|MIT-0|
-|[proteinmpnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/proteinmpnn/SKILL.md)|Check exported FASTA sequences, chain separators and score headers.|Protein Binder Design|MIT|
 |[quality-check](third_party/devxia/pie-protein-design-skills/skills/quality-check/SKILL.md)|Interpret AlphaFold3 quality metrics and make design decisions|PIE Protein Design|MIT|
+|[rfd4-proteina](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfd4-proteina/SKILL.md)|Check a predicted peptide pose against reference coordinates in RFD4-Proteina.|Protein Binder Design|MIT|
 |[rfdiffusion](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfdiffusion/SKILL.md)|Compare existing RFdiffusion backbones with a reference structure.|Protein Binder Design|MIT|
-|[rfdiffusion3](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfdiffusion3/SKILL.md)|Use the native Foundry RFdiffusion3 input for the 1RSU Strep-tag II pose example, inspect its constraints, and archive native coordinate/metadata pairs with residue mappings and seed provenance.|Protein Binder Design|MIT|
-|[score-first-screening](third_party/devxia/pie-protein-design-skills/skills/score-first-screening/SKILL.md)|ProteinMPNN score-only pre-screening pipeline — score existing sequences before expensive validation|PIE Protein Design|MIT|
-|[solublempnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/solublempnn/SKILL.md)|Review sequence output produced with a soluble-protein checkpoint.|Protein Binder Design|MIT|
 
 </details>
 
 <details>
-<summary><strong>Pockets &amp; interfaces</strong> (16)</summary>
+<summary><strong>Pockets &amp; interfaces</strong> (14)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -190,32 +187,27 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[molclaw-fpocket-toolkit-base](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-fpocket-toolkit-base/SKILL.md)|Detect binding pockets with detect_pockets_fpocket and return parsed pocket descriptors and run artifacts.|MolClaw|MIT|
 |[molclaw-interaction-visualizer](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-interaction-visualizer/SKILL.md)|Annotate protein–ligand contacts on molecular diagrams.|MolClaw|MIT|
 |[molclaw-p2rank](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-p2rank/SKILL.md)|Identify potential small-molecule binding sites with P2Rank.|MolClaw|MIT|
-|[molclaw-prolif-docking](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-docking/SKILL.md)|ProLIF docking-pose analysis skill for batch interaction fingerprints and interaction count summaries.|MolClaw|MIT|
 |[molclaw-prolif-md](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-md/SKILL.md)|ProLIF MD trajectory analysis skill for protein-ligand interaction fingerprints with frame slicing and residue controls.|MolClaw|MIT|
 |[molclaw-prolif-pdb](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-pdb/SKILL.md)|ProLIF static complex analysis skill for a single protein-ligand structure.|MolClaw|MIT|
 |[molclaw-prolif-protein-protein](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-protein-protein/SKILL.md)|ProLIF protein-protein trajectory analysis skill for interface interaction fingerprints and stability profiling.|MolClaw|MIT|
 |[molclaw-prolif-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-tool/SKILL.md)|Convert molecular contacts into interaction fingerprints with ProLIF.|MolClaw|MIT|
 |[molclaw-protein-ligand-interactions](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-ligand-interactions/SKILL.md)|Analyze hydrogen bonds and hydrophobic contacts in a complex.|MolClaw|MIT|
-|[pocketgen-ligand](third_party/devxia/pie-protein-design-skills/skills/pocketgen-ligand/SKILL.md)|Pocket-aware protein-ligand co-design with PocketGen — generate full-atom ligand-binding pockets conditioned on a small-molecule ligand and protein scaffold|PIE Protein Design|MIT|
+|[pocketgen-ligand](third_party/devxia/pie-protein-design-skills/skills/pocketgen-ligand/SKILL.md)|Model ligand-binding pocket residues with PocketGen given a ligand and the surrounding protein scaffold.|PIE Protein Design|MIT|
 |[protein-interactions](third_party/ssinder/bioinformatics-agent-skills/skills/protein-interactions/SKILL.md)|Identify contacts and compare protein interaction interfaces.|Bioinformatics Agent|MIT|
 |[tooluniverse-gpcr-structural-pharmacology](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-gpcr-structural-pharmacology/SKILL.md)|GPCR receptor pharmacology — agonist/antagonist/inverse-agonist/biased-agonist classification, GPCRdb structural data, receptor-ligand binding analysis, antibody-target interface (SAbDab).|ToolUniverse|Apache-2.0|
-|[tooluniverse-protein-interactions](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-interactions/SKILL.md)|Protein-protein interaction (PPI) network analysis — STRING (predicted + experimental), BioGRID (curated), SASBDB (small-angle scattering), Complex Portal (curated complex membership and stoichiometry, includes CORUM data).|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>Protein interactions</strong> (8)</summary>
+<summary><strong>Protein interactions</strong> (5)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[molclaw-hdock-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-hdock-tool/SKILL.md)|Inspect macromolecular docking poses and HDOCK scores.|MolClaw|MIT|
-|[molclaw-protein-protein-mmpbsa](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-protein-mmpbsa/SKILL.md)|Execution-ready protein-protein MM/GB(PB)SA workflow with MCP-exposed tool names, strict file validation, and failure guards.|MolClaw|MIT|
-|[protein-docking-hdock](third_party/ssinder/bioinformatics-agent-skills/skills/protein-docking-hdock/SKILL.md)|Compare protein complex poses predicted by HDOCK.|Bioinformatics Agent|MIT|
-|[protein-docking-lightdock](third_party/ssinder/bioinformatics-agent-skills/skills/protein-docking-lightdock/SKILL.md)|Review protein docking results from LightDock.|Bioinformatics Agent|MIT|
 |[string-database](third_party/google-deepmind/science-skills/skills/string_database/SKILL.md)|Query the STRING database for protein-protein interactions (PPIs), functional enrichment, and homology.|DeepMind Science|Apache-2.0|
 |[string-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/string-skill/SKILL.md) ↗|Find protein interaction networks in string.|Life Sciences Research|Unspecified|
 |[string-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/string-skill/SKILL.md) ↗|Find protein interaction networks in string.|Life Sciences Databases|Provider terms|
 |[string_database](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/string_database/SKILL.md) ↗|Use string database to explore protein interaction networks.|VenusFactory2|VenusFactory NC|
+|[tooluniverse-protein-interactions](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-interactions/SKILL.md)|Retrieve protein associations, experimentally supported interactions and curated complexes from interaction databases.|ToolUniverse|Apache-2.0|
 
 </details>
 
@@ -230,10 +222,11 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Molecular visualization</strong> (9)</summary>
+<summary><strong>Molecular visualization</strong> (10)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
+|[common](third_party/matsunagalab/mdclaw/skills/common/SKILL.md)|Display existing structures and play back saved trajectories with Mol\* or render static figures with PyMOL.|MDClaw|MIT|
 |[molclaw-visualize-molecule](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-visualize-molecule/SKILL.md)|Draw a compound from its molecular representation.|MolClaw|MIT|
 |[molclaw-visualize-protein](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-visualize-protein/SKILL.md)|Render a protein structure and selected residues.|MolClaw|MIT|
 |[protein-figure-skill](https://github.com/WUWeifeng710/protein-figure-skill/blob/a5208c1a4c045b3e47ab084c5a97f0fa1386e341/SKILL.md) ↗|Prepare structural overlays, molecular surfaces and binding-site figures with PyMOL.|Protein Figure|Unspecified|
@@ -246,6 +239,28 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
+<details>
+<summary><strong>Structural alignment &amp; geometry</strong> (3)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[protein-structure](third_party/ssinder/bioinformatics-agent-skills/skills/protein-structure/SKILL.md)|Measure shape and radius of gyration, assign secondary structure and annotate residues in existing protein coordinates.|Bioinformatics Agent|MIT|
+|[protein-structure-analysis](third_party/awslabs/hcls-agent-skills/skills/protein-structure-analysis/SKILL.md)|Superpose coordinates, compare RMSD and torsion angles, and identify contacts or pockets in PDB and mmCIF structures.|AWS HCLS|MIT-0|
+|[tooluniverse-protein-structural-annotation-pdb](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-structural-annotation-pdb/SKILL.md)|Annotate interface, pocket, core and surface residues from existing structure coordinates.|ToolUniverse|Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>Macromolecular docking</strong> (3)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[molclaw-hdock-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-hdock-tool/SKILL.md)|Dock protein partners with HDOCKlite and inspect ranked complex poses.|MolClaw|MIT|
+|[protein-docking-hdock](third_party/ssinder/bioinformatics-agent-skills/skills/protein-docking-hdock/SKILL.md)|Predict protein–protein docking poses and compare model scores with HDOCK.|Bioinformatics Agent|MIT|
+|[protein-docking-lightdock](third_party/ssinder/bioinformatics-agent-skills/skills/protein-docking-lightdock/SKILL.md)|Use LightDock to sample and rank the relative orientations of two protein partners.|Bioinformatics Agent|MIT|
+
+</details>
+
 [Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=structure) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=structure&rank=stars)
 
 <a name="area-design"></a>
@@ -255,12 +270,11 @@ Each record appears once under a primary task. Expand a task to see the names, f
 <a name="task-ab"></a>
 
 <details open>
-<summary><strong>Antibody design</strong> (8)</summary>
+<summary><strong>Antibody design</strong> (7)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[antibody-design](third_party/devxia/pie-protein-design-skills/skills/antibody-design/SKILL.md)|Explore design methods for antibody variable regions and complementarity-determining regions.|PIE Protein Design|MIT|
-|[antibody-engineering](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/antibody-engineering/SKILL.md)|Number antibody residues, annotate CDRs and assess sequence developability.|K-Dense · Drug Discovery|MIT|
 |[boltz-protein-design](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-protein-design/SKILL.md)|Review protein, antibody and peptide binder design tasks in Boltz.|Boltz API CLI|MIT|
 |[boltzgen-binder-design](third_party/devxia/pie-protein-design-skills/skills/boltzgen-binder-design/SKILL.md)|Explore BoltzGen models of protein, peptide, antibody and nanobody binders.|PIE Protein Design|MIT|
 |[framedipt-inpainting](third_party/devxia/pie-protein-design-skills/skills/framedipt-inpainting/SKILL.md)|Study local reconstruction of antibody loops and protein interfaces with FrameDiPT.|PIE Protein Design|MIT|
@@ -273,7 +287,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 <a name="task-pep"></a>
 
 <details>
-<summary><strong>Peptide design</strong> (8)</summary>
+<summary><strong>Peptide design</strong> (7)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -283,7 +297,6 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[molclaw-peptide-protein-binder-design](third_party/InternScience/MolClaw/skills/L2_workflows/09-peptide-protein-binder-design.md) · Workflow|Evaluate supplied peptides and protein binders with the available public services.|MolClaw|MIT|
 |[molclaw-peptide-sampling](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-peptide-sampling/SKILL.md)|Explore peptide candidates related to a reference.|MolClaw|MIT|
 |[peptide-design](third_party/ssinder/bioinformatics-agent-skills/skills/peptide-design/SKILL.md)|Review peptide properties and classification scores.|Bioinformatics Agent|MIT|
-|[rfd4-proteina](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfd4-proteina/SKILL.md)|Compare a reference peptide conformation with RFD4-Proteina predictions.|Protein Binder Design|MIT|
 |[rfpeptides-macrocycle](third_party/devxia/pie-protein-design-skills/skills/rfpeptides-macrocycle/SKILL.md)|Study macrocyclic peptide monomers and bound conformations with RFpeptides.|PIE Protein Design|MIT|
 
 </details>
@@ -319,75 +332,63 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[complexa-design](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-design/SKILL.md)|End-to-end Proteina-Complexa design pipeline driver.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[complexa-evaluate-pdbs](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-evaluate-pdbs/SKILL.md)|Standalone evaluation of an existing PDB directory with Proteina-Complexa.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[complexa-sweep](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-sweep/SKILL.md)|Compare model results across Proteina-Complexa settings.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[complexa-target](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-target/SKILL.md)|Manage and validate target structure records in Proteina-Complexa.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[mosaic](third_party/adaptyvbio/protein-design-skills/skills/mosaic/SKILL.md)|Multi-objective, gradient-based protein binder design with Mosaic.|Proteinbase|MIT|
 |[nf-binder-design](third_party/devxia/pie-protein-design-skills/skills/nf-binder-design/SKILL.md)|Organize binder design jobs across Nextflow compute environments.|PIE Protein Design|MIT|
-|[protein-binder-design](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/protein-binder-design/SKILL.md)|Review NVIDIA protein binder models, predicted complexes and interface assessments.|NVIDIA BioNeMo|Mixed|
+|[protein-binder-design](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/protein-binder-design/SKILL.md)|Compare RFdiffusion backbones, ProteinMPNN sequences and complex predictions from Boltz-2 or OpenFold3.|NVIDIA BioNeMo|Mixed|
 |[protein-binder-design](third_party/Mistletoe-git/protein-binder-design-skills/SKILL.md)|Compare binding poses with experimental evidence in the 1RSU example.|Protein Binder Design|MIT|
-|[protein-binder-design](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/protein-binder-design/SKILL.md)|Compare approaches to binder design and rank predicted complexes.|K-Dense · Drug Discovery|MIT|
+|[protein-binder-design](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/protein-binder-design/SKILL.md)|Compare BindCraft with a workflow that uses RFdiffusion for backbones and ProteinMPNN for sequences. Review predicted interfaces.|K-Dense · Drug Discovery|MIT|
 |[proteina-complexa-binder](third_party/devxia/pie-protein-design-skills/skills/proteina-complexa-binder/SKILL.md)|Examine candidate binder structures from Proteina-Complexa.|PIE Protein Design|MIT|
 |[rfdiffusion-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfdiffusion-nim/SKILL.md)|Run RFDiffusion protein backbone design via NVIDIA NIM.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[tooluniverse-protein-design-campaign](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-design-campaign/SKILL.md)|Track candidate comparisons and design decisions across multiple rounds.|ToolUniverse|Apache-2.0|
+|[tooluniverse-protein-therapeutic-design](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-therapeutic-design/SKILL.md)|RFdiffusion models backbones and ProteinMPNN predicts compatible sequences. ESMFold or OpenFold2 provides structural checks.|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>De novo backbones</strong> (28)</summary>
+<summary><strong>Backbone generation</strong> (14)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[chroma-backbone](third_party/devxia/pie-protein-design-skills/skills/chroma-backbone/SKILL.md)|Alternative backbone generation with Chroma — joint structure + sequence design|PIE Protein Design|MIT|
-|[colabdesign-workflow](third_party/devxia/pie-protein-design-skills/skills/colabdesign-workflow/SKILL.md)|Alternative end-to-end protein design using ColabDesign — hallucination, inpainting, and fixed backbone design via Google Colab or local install|PIE Protein Design|MIT|
+|[colabdesign-workflow](third_party/devxia/pie-protein-design-skills/skills/colabdesign-workflow/SKILL.md)|ColabDesign covers structure generation, region completion and sequence design on a fixed backbone.|PIE Protein Design|MIT|
 |[fadiff-multimotif](third_party/devxia/pie-protein-design-skills/skills/fadiff-multimotif/SKILL.md)|Guide for using FADiff, a floating anchor diffusion model for multi-motif protein backbone scaffolding|PIE Protein Design|MIT|
 |[foldflow-backbone](third_party/devxia/pie-protein-design-skills/skills/foldflow-backbone/SKILL.md)|Flow matching protein backbone generation with FoldFlow — faster, simpler alternative to diffusion models|PIE Protein Design|MIT|
 |[framediff-backbone](third_party/devxia/pie-protein-design-skills/skills/framediff-backbone/SKILL.md)|Guide for using FrameDiff, an SE(3) diffusion model for unconditional protein backbone generation and motif scaffolding|PIE Protein Design|MIT|
 |[genie3-backbone](third_party/devxia/pie-protein-design-skills/skills/genie3-backbone/SKILL.md)|Model protein backbones and side-chain geometry with Genie 3.|PIE Protein Design|MIT|
-|[la-proteina-backbone](third_party/devxia/pie-protein-design-skills/skills/la-proteina-backbone/SKILL.md)|Joint sequence-structure generation with La-Proteina — NVIDIA's partially latent flow matching model for simultaneous amino acid sequence and full atomistic structure design (up to 800 residues)|PIE Protein Design|MIT|
 |[molclaw-chroma-toolkit](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-chroma-toolkit/SKILL.md)|Explore single-chain, multichain and symmetric protein backbones with Chroma.|MolClaw|MIT|
-|[multiflow-codesign](third_party/devxia/pie-protein-design-skills/skills/multiflow-codesign/SKILL.md)|Joint sequence-structure co-design with MultiFlow — discrete + continuous flow matching for simultaneous protein sequence and backbone generation|PIE Protein Design|MIT|
 |[protcomposer-workflow](third_party/devxia/pie-protein-design-skills/skills/protcomposer-workflow/SKILL.md)|Guide for using ProtComposer to generate protein structures from customizable 3D ellipsoid layouts via flow matching|PIE Protein Design|MIT|
-|[protein-generator](third_party/devxia/pie-protein-design-skills/skills/protein-generator/SKILL.md)|Joint sequence + structure generation via RoseTTAFold sequence-space diffusion — motif scaffolding, multistate design, custom potentials|PIE Protein Design|MIT|
 |[protpardelle-allatom](third_party/devxia/pie-protein-design-skills/skills/protpardelle-allatom/SKILL.md)|Guide for using Protpardelle-1c, an MIT-licensed all-atom protein generative model with motif scaffolding, binder generation, and multichain support|PIE Protein Design|MIT|
-|[rfd4-proteina-annotated-cif](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-annotated-cif/SKILL.md)|Use when creating, inspecting, editing, or validating RFD4-Proteina annotated CIF inputs and conditioning with AtomWorks.|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
-|[rfd4-proteina-autoresearch](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-autoresearch/SKILL.md)|Use when iterating RFD4-Proteina design waves with explicit rewards, parameter sweeps, budgets, and promotion decisions.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[rfd4-proteina-campaign](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-campaign/SKILL.md)|Use when running RFD4-Proteina campaigns with provenance linking inputs, designs, oracle results, metrics, and passer criteria.|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
-|[rfd4-proteina-commitment-curves](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-commitment-curves/SKILL.md)|Use for RFD4-Proteina commitment timing, partial-diffusion sweeps, parent-child correlations, and metric distributions.|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
-|[rfd4-proteina-evaluate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-evaluate/SKILL.md)|Use when scoring existing RFD4-Proteina designs, aggregating metrics, adding custom metrics, or clustering diversity.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[rfd4-proteina-generate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-generate/SKILL.md)|Use when generating RFD4-Proteina designs from annotated inputs with task, sampling, batch, and inline-metric choices.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[rfd4-proteina-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-nim/SKILL.md)|Run RFD4-Proteina NIM for joint protein structure and sequence design, conditioned generation, and reward-guided search using the NVIDIA hosted API or a self-hosted NIM.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[rfd4-proteina-package](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-package/SKILL.md)|Use when packaging selected RFD4-Proteina designs, aligned refolds, measured metrics, and filters into a shareable TAR.|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
-|[rfd4-proteina-search](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-search/SKILL.md)|Use when running RFD4-Proteina reward-guided beam search with chosen checkpoints, branching, metrics, and compute limits.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[rfdiffusion](third_party/adaptyvbio/protein-design-skills/skills/rfdiffusion/SKILL.md)|Generate protein backbones using RFdiffusion, a diffusion-based generative model for de novo protein structure generation.|Proteinbase|MIT|
 |[rfdiffusion-all-atom](third_party/devxia/pie-protein-design-skills/skills/rfdiffusion-all-atom/SKILL.md)|All-atom protein design with RFdiffusionAA — supports small molecule ligands, cofactors, and full side chain generation|PIE Protein Design|MIT|
 |[rfdiffusion3-workflow](third_party/devxia/pie-protein-design-skills/skills/rfdiffusion3-workflow/SKILL.md)|Guide for using RFdiffusion3 (RFD3) for all-atom biomolecular interaction design including proteins, DNA, RNA, small molecules, and enzymes|PIE Protein Design|MIT|
 |[rfdpoly-multipolymer](third_party/devxia/pie-protein-design-skills/skills/rfdpoly-multipolymer/SKILL.md)|Multi-polymer design with RFDpoly — extend RFdiffusion to DNA, RNA, proteins, and mixed nucleoprotein assemblies using Apptainer/Singularity|PIE Protein Design|MIT|
 |[structure-generation](third_party/devxia/pie-protein-design-skills/skills/structure-generation/SKILL.md)|Protein backbone generation with RFdiffusion (Stage 1) — all modes including advanced features|PIE Protein Design|MIT|
-|[tooluniverse-protein-therapeutic-design](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-therapeutic-design/SKILL.md)|AI-guided de novo protein design — RFdiffusion backbone generation, ProteinMPNN sequence design, structure validation (pLDDT, pTM, MPNN scores).|ToolUniverse|Apache-2.0|
 |[topodiff-workflow](third_party/devxia/pie-protein-design-skills/skills/topodiff-workflow/SKILL.md)|Guide for using TopoDiff to generate protein backbones with topology-aware latent encoding and unconditional or length-controlled sampling|PIE Protein Design|MIT|
 
 </details>
 
 <details>
-<summary><strong>Inverse folding</strong> (11)</summary>
+<summary><strong>Inverse folding</strong> (13)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[bcdesign-inverse](third_party/devxia/pie-protein-design-skills/skills/bcdesign-inverse/SKILL.md)|Biochemistry-aware inverse protein folding with BC-Design — incorporate amino acid properties and evolutionary constraints for more biologically plausible sequences|PIE Protein Design|MIT|
-|[ligandmpnn](third_party/adaptyvbio/protein-design-skills/skills/ligandmpnn/SKILL.md)|Ligand-aware protein sequence design using LigandMPNN.|Proteinbase|MIT|
-|[ligandmpnn-design](third_party/devxia/pie-protein-design-skills/skills/ligandmpnn-design/SKILL.md)|Ligand-aware sequence design with LigandMPNN — alternative to ProteinMPNN|PIE Protein Design|MIT|
-|[molclaw-protein-sequence-design-validation](third_party/InternScience/MolClaw/skills/L2_workflows/10-protein-sequence-design-validation.md) · Workflow|Structure-guided protein sequence design, mutation effect prediction, and multi-layer functional validation.|MolClaw|MIT|
+|[aligninversepro-optimization](third_party/devxia/pie-protein-design-skills/skills/aligninversepro-optimization/SKILL.md)|AlignInversePro applies inference-time optimization to backbone-conditioned sequence design.|PIE Protein Design|MIT|
+|[bcdesign-inverse](third_party/devxia/pie-protein-design-skills/skills/bcdesign-inverse/SKILL.md)|BC-Design predicts a sequence from backbone geometry using biochemical and evolutionary information.|PIE Protein Design|MIT|
+|[esm-if1-design](third_party/devxia/pie-protein-design-skills/skills/esm-if1-design/SKILL.md)|ESM-IF1 predicts sequences for a given protein backbone and scores how well an existing sequence fits it.|PIE Protein Design|MIT|
+|[ligandmpnn](third_party/adaptyvbio/protein-design-skills/skills/ligandmpnn/SKILL.md)|LigandMPNN predicts sequences for a given backbone while accounting for nearby ligand atoms.|Proteinbase|MIT|
+|[ligandmpnn-design](third_party/devxia/pie-protein-design-skills/skills/ligandmpnn-design/SKILL.md)|LigandMPNN conditions sequence predictions on backbone geometry and the local chemical environment.|PIE Protein Design|MIT|
+|[molclaw-protein-sequence-design-validation](third_party/InternScience/MolClaw/skills/L2_workflows/10-protein-sequence-design-validation.md) · Workflow|The guide covers ProteinMPNN sequence design and backbone compatibility scoring, alongside variant effect prediction.|MolClaw|MIT|
 |[molclaw-proteinmpnn-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-proteinmpnn-tool/SKILL.md)|Examine sequence designs for a protein backbone with ProteinMPNN.|MolClaw|MIT|
-|[pifold-sequence-design](third_party/devxia/pie-protein-design-skills/skills/pifold-sequence-design/SKILL.md)|Guide for using PiFold, a fast MIT-licensed inverse folding model for structure-based protein sequence design|PIE Protein Design|MIT|
-|[proteinmpnn](third_party/adaptyvbio/protein-design-skills/skills/proteinmpnn/SKILL.md)|Review sequence designs for a specified protein backbone.|Proteinbase|MIT|
+|[pifold-sequence-design](third_party/devxia/pie-protein-design-skills/skills/pifold-sequence-design/SKILL.md)|PiFold predicts amino acid identities from the geometry of a specified protein backbone.|PIE Protein Design|MIT|
+|[proteinmpnn](third_party/adaptyvbio/protein-design-skills/skills/proteinmpnn/SKILL.md)|ProteinMPNN predicts amino acid sequences for a specified 3D backbone.|Proteinbase|MIT|
 |[proteinmpnn-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/proteinmpnn-nim/SKILL.md)|Run ProteinMPNN inverse folding via NVIDIA NIM to design protein sequences for a target backbone.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[proteinmpnn_design_workflow](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/proteinmpnn_design_workflow/SKILL.md) ↗|Review fixed-backbone protein sequence designs from ProteinMPNN.|VenusFactory2|VenusFactory NC|
-|[sequence-design](third_party/devxia/pie-protein-design-skills/skills/sequence-design/SKILL.md)|Amino acid sequence design with ProteinMPNN and alternatives (Stage 2)|PIE Protein Design|MIT|
-|[solublempnn](third_party/adaptyvbio/protein-design-skills/skills/solublempnn/SKILL.md)|Solubility-optimized protein sequence design using SolubleMPNN.|Proteinbase|MIT|
+|[sequence-design](third_party/devxia/pie-protein-design-skills/skills/sequence-design/SKILL.md)|Compare ProteinMPNN and other models that predict sequences conditioned on a backbone.|PIE Protein Design|MIT|
+|[solublempnn](third_party/adaptyvbio/protein-design-skills/skills/solublempnn/SKILL.md)|SolubleMPNN uses ProteinMPNN weights trained on soluble proteins to predict sequences for a given backbone.|Proteinbase|MIT|
 
 </details>
 
 <details>
-<summary><strong>Protein engineering</strong> (8)</summary>
+<summary><strong>Protein engineering</strong> (9)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -396,9 +397,10 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[glycoengineering](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/glycoengineering/SKILL.md) ↗|Review glycosylation sites and their effects on protein properties.|K-Dense AI|Unspecified|
 |[glycoengineering](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/glycoengineering/SKILL.md)|Analyze and engineer protein glycosylation.|K-Dense · Drug Discovery|MIT|
 |[pipeline-selection](third_party/devxia/pie-protein-design-skills/skills/pipeline-selection/SKILL.md)|Guide users in selecting the optimal protein design pipeline from 7+ available options based on their goals, resources, and constraints|PIE Protein Design|MIT|
-|[pro-ldm-workflow](third_party/devxia/pie-protein-design-skills/skills/pro-ldm-workflow/SKILL.md)|Guide for using PRO-LDM, a conditional latent diffusion model for protein sequence design and functional optimization, as a Stage 2 alternative|PIE Protein Design|MIT|
 |[protein-design-context](third_party/devxia/pie-protein-design-skills/skills/protein-design-context/SKILL.md)|Session-start context injection — THE MAIN ENTRANCE for all protein design workflows.|PIE Protein Design|MIT|
 |[protein-design-workflow](third_party/adaptyvbio/protein-design-skills/skills/protein-design-workflow/SKILL.md)|End-to-end guidance for protein design pipelines.|Proteinbase|MIT|
+|[rfd4-proteina-autoresearch](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-autoresearch/SKILL.md)|Use when iterating RFD4-Proteina design waves with explicit rewards, parameter sweeps, budgets, and promotion decisions.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[rfd4-proteina-search](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-search/SKILL.md)|Use when running RFD4-Proteina reward-guided beam search with chosen checkpoints, branching, metrics, and compute limits.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 
 </details>
 
@@ -414,6 +416,56 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[cell-free-expression](THIRD_PARTY_NOTICES.md#source-register) ↗|cell free expression · Developability &amp; characterization|Protein Binder Design|MIT|
 |[cell-free-expression](THIRD_PARTY_NOTICES.md#source-register) ↗|cell free expression · Developability &amp; characterization|Proteinbase|MIT|
 |[immunogenicity](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/immunogenicity/SKILL.md)|Estimate how likely a protein therapeutic is to provoke an anti-drug antibody response, and locate the sequence regions responsible.|K-Dense · Drug Discovery|MIT|
+
+</details>
+
+<details>
+<summary><strong>Protein sequence generation</strong> (6)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[dima-workflow](third_party/devxia/pie-protein-design-skills/skills/dima-workflow/SKILL.md)|DiMA generates sequences by diffusion in the space of protein language model representations.|PIE Protein Design|MIT|
+|[esm3-generative](third_party/devxia/pie-protein-design-skills/skills/esm3-generative/SKILL.md)|ESM3 completes sequence and structure tracks from partial prompts. Its round-trip example covers inverse folding and refolding.|PIE Protein Design|MIT|
+|[evodiff-sequence](third_party/devxia/pie-protein-design-skills/skills/evodiff-sequence/SKILL.md)|EvoDiff generates protein sequences by discrete diffusion over amino acids or multiple sequence alignments.|PIE Protein Design|MIT|
+|[pro-ldm-workflow](third_party/devxia/pie-protein-design-skills/skills/pro-ldm-workflow/SKILL.md)|PRO-LDM generates sequences by conditional latent diffusion and models desired protein properties.|PIE Protein Design|MIT|
+|[progen2-sequence](third_party/devxia/pie-protein-design-skills/skills/progen2-sequence/SKILL.md)|ProGen2 generates sequences autoregressively and scores existing sequences using conditional amino acid probabilities.|PIE Protein Design|MIT|
+|[proteindt-workflow](third_party/devxia/pie-protein-design-skills/skills/proteindt-workflow/SKILL.md)|ProteinDT uses natural language descriptions to generate or edit protein sequences.|PIE Protein Design|MIT|
+
+</details>
+
+<details>
+<summary><strong>Sequence–structure co-design</strong> (6)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[chroma-backbone](third_party/devxia/pie-protein-design-skills/skills/chroma-backbone/SKILL.md)|Chroma can generate backbones and jointly sample the sequence and structure of a protein.|PIE Protein Design|MIT|
+|[la-proteina-backbone](third_party/devxia/pie-protein-design-skills/skills/la-proteina-backbone/SKILL.md)|La-Proteina jointly models residue identities and 3D coordinates through latent flow matching.|PIE Protein Design|MIT|
+|[multiflow-codesign](third_party/devxia/pie-protein-design-skills/skills/multiflow-codesign/SKILL.md)|MultiFlow jointly generates discrete amino acid identities and continuous backbone coordinates by flow matching.|PIE Protein Design|MIT|
+|[protein-generator](third_party/devxia/pie-protein-design-skills/skills/protein-generator/SKILL.md)|Protein Generator produces a protein sequence and corresponding 3D structure by sequence-space diffusion.|PIE Protein Design|MIT|
+|[rfd4-proteina-generate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-generate/SKILL.md)|The RFD4-Proteina generation guide covers joint design and separate modes for backbone generation, folding and inverse folding.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[rfd4-proteina-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-nim/SKILL.md)|RFD4-Proteina supports joint sequence and structure design. This guide also covers fixed-backbone inverse folding and constrained scaffolds.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>Sequence–backbone scoring</strong> (1)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[score-first-screening](third_party/devxia/pie-protein-design-skills/skills/score-first-screening/SKILL.md)|ProteinMPNN evaluates how well supplied sequences fit a specified backbone in score-only mode.|PIE Protein Design|MIT|
+
+</details>
+
+<details>
+<summary><strong>Design output checks</strong> (5)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[ligandmpnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/ligandmpnn/SKILL.md)|Relate a saved LigandMPNN sequence file to the chemical context of its source coordinates.|Protein Binder Design|MIT|
+|[proteinmpnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/proteinmpnn/SKILL.md)|Check exported FASTA sequences, chain separators and score headers.|Protein Binder Design|MIT|
+|[rfd4-proteina-commitment-curves](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-commitment-curves/SKILL.md)|Use for RFD4-Proteina commitment timing, partial-diffusion sweeps, parent-child correlations, and metric distributions.|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
+|[rfd4-proteina-evaluate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-evaluate/SKILL.md)|Use when scoring existing RFD4-Proteina designs, aggregating metrics, adding custom metrics, or clustering diversity.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[solublempnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/solublempnn/SKILL.md)|Review sequence output produced with a soluble-protein checkpoint.|Protein Binder Design|MIT|
 
 </details>
 
@@ -477,7 +529,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Domains &amp; annotation</strong> (10)</summary>
+<summary><strong>Domains &amp; annotation</strong> (9)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -489,44 +541,34 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[quickgo-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/quickgo-skill/SKILL.md) ↗|Find protein function and ontology terms in quickgo.|Life Sciences Research|Unspecified|
 |[quickgo-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/quickgo-skill/SKILL.md) ↗|Find protein function and ontology terms in quickgo.|Life Sciences Databases|Provider terms|
 |[tooluniverse-protein-lof-mechanism](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-lof-mechanism/SKILL.md)|Propose the mechanism by which a missense variant causes loss-of-function (LoF), synthesizing evidence from 5 independent layers: AlphaMissense pathogenicity, AlphaFold structural context, ESMC sequence likelihood, SAE feature disruption, and DynaMut2 stability ΔΔG.|ToolUniverse|Apache-2.0|
-|[tooluniverse-protein-structural-annotation-pdb](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-structural-annotation-pdb/SKILL.md)|Given a PDB structure, produce a per-residue annotation table: which residues sit at a binding interface (vs a partner chain), which line a ligand pocket, which are buried (core) vs solvent-exposed (surface), and optionally secondary structure.|ToolUniverse|Apache-2.0|
 |[tooluniverse-residue-functional-mechanism-interpretation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-residue-functional-mechanism-interpretation/SKILL.md)|Given a set of residues in a protein, explain WHY they are functionally critical by combining structural context (binding interface, ligand pocket, core, secondary structure), UniProt features (active sites, binding sites, PTM sites, disulfides), optional SAE feature evidence, and optional DMS data.|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>Protein language models</strong> (16)</summary>
+<summary><strong>Protein language models</strong> (5)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[ablang-antibody](third_party/devxia/pie-protein-design-skills/skills/ablang-antibody/SKILL.md)|Antibody sequence analysis and completion with AbLang — antibody-specific language model for restoring missing residues and generating embeddings|PIE Protein Design|MIT|
-|[aligninversepro-optimization](third_party/devxia/pie-protein-design-skills/skills/aligninversepro-optimization/SKILL.md)|Inference-time optimization for protein diffusion models with AlignInversePro — optimize multiple reward functions during generation for better design quality|PIE Protein Design|MIT|
-|[dima-workflow](third_party/devxia/pie-protein-design-skills/skills/dima-workflow/SKILL.md)|Guide for using DiMA, a latent diffusion framework on protein language model representations for conditional sequence generation|PIE Protein Design|MIT|
-|[esm](third_party/Mistletoe-git/protein-binder-design-skills/skills/esm/SKILL.md)|Interpret embeddings, sequence likelihoods and existing ESM structure predictions.|Protein Binder Design|MIT|
-|[esm](third_party/K-Dense-AI/scientific-agent-skills/skills/esm/SKILL.md)|Uses the Biohub esm Python SDK for ESM3 protein generation, ESMC embeddings, and ESMFold2 all-atom folding.|K-Dense AI|MIT|
-|[esm](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/esm/SKILL.md)|Protein language models through the EvolutionaryScale esm Python SDK.|K-Dense · Drug Discovery|MIT|
-|[esm-if1-design](third_party/devxia/pie-protein-design-skills/skills/esm-if1-design/SKILL.md)|Alternative sequence design with ESM-IF1 inverse folding model|PIE Protein Design|MIT|
-|[esm3-generative](third_party/devxia/pie-protein-design-skills/skills/esm3-generative/SKILL.md)|Programmable protein generation with ESM3 — frontier generative model that jointly reasons across sequence, structure, and function tracks via prompts|PIE Protein Design|MIT|
-|[evodiff-sequence](third_party/devxia/pie-protein-design-skills/skills/evodiff-sequence/SKILL.md)|Sequence-space protein generation with EvoDiff — Microsoft's discrete diffusion model for generating novel protein sequences and evolutionary alignments|PIE Protein Design|MIT|
+|[esm](third_party/K-Dense-AI/scientific-agent-skills/skills/esm/SKILL.md)|ESM3 completes sequences and predicts structures. ESMC produces residue embeddings and ESMFold2 predicts coordinates.|K-Dense AI|MIT|
+|[esm](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/esm/SKILL.md)|ESM3 supports sequence completion, folding and inverse folding. The guide also covers ESMC embeddings and ESMFold2 structure prediction.|K-Dense · Drug Discovery|MIT|
 |[evolla-llm](third_party/devxia/pie-protein-design-skills/skills/evolla-llm/SKILL.md)|Conversational protein LLM with Evolla — 10B-80B parameter protein language model that can generate, predict, and reason about proteins via natural language|PIE Protein Design|MIT|
-|[progen2-sequence](third_party/devxia/pie-protein-design-skills/skills/progen2-sequence/SKILL.md)|Guide for using Salesforce ProGen2, a BSD-3 licensed autoregressive protein language model for de novo sequence generation and fitness scoring|PIE Protein Design|MIT|
-|[proteinbase-esm](third_party/adaptyvbio/protein-design-skills/skills/esm/SKILL.md)|Compare protein representations, variant scores and structure predictions from ESM models.|Proteinbase|MIT|
-|[proteindt-workflow](third_party/devxia/pie-protein-design-skills/skills/proteindt-workflow/SKILL.md)|Guide for using ProteinDT for text-guided protein design, generation, and editing via protein-language alignment|PIE Protein Design|MIT|
-|[tooluniverse-protein-sae-variant-interpretation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-sae-variant-interpretation/SKILL.md)|Interpret a missense variant via ESMC-6B Sparse Autoencoder (SAE) feature activations.|ToolUniverse|Apache-2.0|
+|[proteinbase-esm](third_party/adaptyvbio/protein-design-skills/skills/esm/SKILL.md)|ESMC and ESM-2 provide embeddings, sequence likelihoods and variant scores. ESMFold2 covers folding, complex prediction and binder design.|Proteinbase|MIT|
 |[venus_finetune_workflow](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/venus_finetune_workflow/SKILL.md) ↗|Use venus finetune workflow to explore protein language models.|VenusFactory2|VenusFactory NC|
-|[zero_shot_mutation_workflow](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/zero_shot_mutation_workflow/SKILL.md) ↗|Compare predicted variant effects from pretrained models.|VenusFactory2|VenusFactory NC|
 
 </details>
 
 <details>
-<summary><strong>Variant effects &amp; stability</strong> (4)</summary>
+<summary><strong>Variant effects &amp; stability</strong> (6)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[molclaw-foldx-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-foldx-tool/SKILL.md)|Compare predicted stability and energy changes with FoldX.|MolClaw|MIT|
 |[protein_engineering_hypothesis](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/protein_engineering_hypothesis/SKILL.md) ↗|Review evidence for a protein engineering hypothesis.|VenusFactory2|VenusFactory NC|
 |[relso-sequence-optimization](third_party/devxia/pie-protein-design-skills/skills/relso-sequence-optimization/SKILL.md)|Guide for using ReLSO, an Apache 2.0 transformer-based latent-space optimizer for generating and optimizing protein sequences toward a target property|PIE Protein Design|MIT|
+|[tooluniverse-protein-sae-variant-interpretation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-sae-variant-interpretation/SKILL.md)|Interpret variant effects using sparse autoencoder features derived from ESMC residue representations.|ToolUniverse|Apache-2.0|
 |[tooluniverse-variant-predictor-dms-validation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-variant-predictor-dms-validation/SKILL.md)|Validate a variant-effect predictor (AlphaMissense, ESM-C SAE, ESM logits, EVE, conservation scores, or any per-variant numeric score) against experimental deep mutational scanning (DMS) data.|ToolUniverse|Apache-2.0|
+|[zero_shot_mutation_workflow](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/zero_shot_mutation_workflow/SKILL.md) ↗|Compare predicted variant effects from pretrained models.|VenusFactory2|VenusFactory NC|
 
 </details>
 
@@ -539,6 +581,27 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[rhea-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/rhea-skill/SKILL.md) ↗|Find enzyme reactions in rhea.|Life Sciences Research|Unspecified|
 |[rhea-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/rhea-skill/SKILL.md) ↗|Find enzyme reactions in rhea.|Life Sciences Databases|Provider terms|
 |[tooluniverse-enzyme-kinetics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-enzyme-kinetics/SKILL.md)|Enzyme kinetics — Michaelis-Menten Km, Vmax, kcat (turnover), and kcat/Km (catalytic efficiency / specificity constant) from substrate-velocity data, plus inhibition-mechanism analysis (competitive / uncompetitive / non-competitive, Ki).|ToolUniverse|Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>Protein sequence embeddings</strong> (1)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[esm](third_party/Mistletoe-git/protein-binder-design-skills/skills/esm/SKILL.md)|Interpret stored ESM embeddings, pseudo-log-likelihoods and sequence identifiers.|Protein Binder Design|MIT|
+
+</details>
+
+[Sequence likelihood scoring](https://llm4bio.github.io/skills/?tag=seqscore) · 3 entries filed under other tasks.
+
+<details>
+<summary><strong>Antibody sequence analysis</strong> (2)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[ablang-antibody](third_party/devxia/pie-protein-design-skills/skills/ablang-antibody/SKILL.md)|Use AbLang to restore missing antibody residues and extract sequence embeddings.|PIE Protein Design|MIT|
+|[antibody-engineering](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/antibody-engineering/SKILL.md)|Number antibody residues, annotate CDRs and assess sequence developability.|K-Dense · Drug Discovery|MIT|
 
 </details>
 
@@ -616,14 +679,14 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |Name|Function|Source|License|
 |---|---|---|---|
 |[peptide-chemberta](skills/peptide-chemberta/SKILL.md)|Check ChemBERTa tokenization and peptide coverage.|LLM4Bio|MIT|
-|[peptide-esm](skills/peptide-esm/SKILL.md)|Extract residue-level ESM or ESM-2 features.|LLM4Bio|MIT|
+|[peptide-esm](skills/peptide-esm/SKILL.md)|Extract residue embeddings from peptide sequences with ESM-2.|LLM4Bio|MIT|
 |[peptide-fegs](skills/peptide-fegs/SKILL.md)|Check FEGS numerical features from protein or peptide sequences.|LLM4Bio|MIT|
 |[peptide-molformer](skills/peptide-molformer/SKILL.md)|Inspect MoLFormer representations of peptide SMILES.|LLM4Bio|MIT|
 |[peptide-pdaug](skills/peptide-pdaug/SKILL.md)|Review peptide descriptor workflows in Galaxy PDAUG.|LLM4Bio|MIT|
 |[peptide-pepland](skills/peptide-pepland/SKILL.md)|Extract heterogeneous graph embeddings for noncanonical peptides.|LLM4Bio|MIT|
 |[peptide-profet](skills/peptide-profet/SKILL.md)|Check sequence-derived ProFET features for short peptides.|LLM4Bio|MIT|
-|[peptide-protbert](skills/peptide-protbert/SKILL.md)|Prepare ProtBERT inputs and check residue embeddings.|LLM4Bio|MIT|
-|[peptide-prott5](skills/peptide-prott5/SKILL.md)|Extract ProtT5 encoder representations.|LLM4Bio|MIT|
+|[peptide-protbert](skills/peptide-protbert/SKILL.md)|Check residue-level embeddings from the ProtBERT protein language model.|LLM4Bio|MIT|
+|[peptide-prott5](skills/peptide-prott5/SKILL.md)|Extract residue representations from the ProtT5 encoder for peptide sequences.|LLM4Bio|MIT|
 |[peptide-pyfeat](skills/peptide-pyfeat/SKILL.md)|Extract protein features from FASTA with PyFeat.|LLM4Bio|MIT|
 
 </details>
@@ -729,7 +792,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[genomics-workflow-acceleration](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/genomics-workflow-acceleration/SKILL.md)|Use when accelerating existing genomics workflows with NVIDIA Parabricks, improving runtime or price/performance, converting pipeline steps to GPUs, or comparing CPU and GPU workflow outputs.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[igv-validator](third_party/ClawBio/ClawBio/skills/igv-validator/SKILL.md)|Read-level validation of variant calls from any VCF, tumor/normal or tumor-only: counts read support in the BAMs (SNVs, indels, SV breakpoints), compares it with the caller's reported counts, flags artifact patterns.|ClawBio|MIT|
 |[parabricks](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/parabricks/SKILL.md)|Plan NVIDIA Parabricks pbrun commands, translate CPU options and check runtime readiness.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[pysam](third_party/K-Dense-AI/scientific-agent-skills/skills/pysam/SKILL.md)|Provides Python/HTSlib workflows for genomic files.|K-Dense AI|MIT|
+|[pysam](third_party/K-Dense-AI/scientific-agent-skills/skills/pysam/SKILL.md)|Read alignment files and existing variant records through the Python interface to HTSlib.|K-Dense AI|MIT|
 
 </details>
 
@@ -744,17 +807,15 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Genome annotation</strong> (12)</summary>
+<summary><strong>Genome annotation</strong> (10)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[ensembl-database](third_party/google-deepmind/science-skills/skills/ensembl_database/SKILL.md)|Query the Ensembl database to resolve gene, transcript, and protein IDs, fetch genomic or protein sequences, retrieve gene structures (exons), and get variant consequence and effect predictions (VEP).|DeepMind Science|Apache-2.0|
 |[ensembl-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/ensembl-skill/SKILL.md) ↗|Find gene and genome annotations in ensembl.|Life Sciences Research|Unspecified|
 |[ensembl-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/ensembl-skill/SKILL.md) ↗|Find gene and genome annotations in ensembl.|Life Sciences Databases|Provider terms|
-|[geniml](third_party/K-Dense-AI/scientific-agent-skills/skills/geniml/SKILL.md)|Supports audited local Geniml genomic-interval workflows: validate BED and universe contracts, plan Region2Vec or scEmbed runs, inspect model/tokenizer compatibility, and assess consensus universes.|K-Dense AI|MIT|
 |[genome-compare](third_party/ClawBio/ClawBio/skills/genome-compare/SKILL.md)|Compare your genome to George Church (PGP-1) and estimate ancestry composition via IBS and EM admixture|ClawBio|MIT|
 |[genome-match](third_party/ClawBio/ClawBio/skills/genome-match/SKILL.md)|Score genetic compatibility across all male-female pairings in a Genomebook generation|ClawBio|MIT|
-|[genomic-coordinates](third_party/K-Dense-AI/scientific-agent-skills/skills/genomic-coordinates/SKILL.md)|Converts genomic intervals between coordinate conventions, normalises and compares variant representations, and detects assembly or contig-naming mismatches before they corrupt an analysis.|K-Dense AI|MIT|
 |[genomic-intelligence](third_party/K-Dense-AI/scientific-agent-skills/skills/genomic-intelligence/SKILL.md)|Predicts regulatory features, gene structure, and expression directly from DNA sequence using Genomic Intelligence's hosted transformer DNA language models — no local GPU or model weights.|K-Dense AI|MIT|
 |[gget](third_party/K-Dense-AI/scientific-agent-skills/skills/gget/SKILL.md)|Look up genes, transcripts and proteins across genome databases.|K-Dense AI|BSD-2-Clause|
 |[gi-annotation](third_party/ClawBio/ClawBio/skills/gi-annotation/SKILL.md)|Predict gene and transcript structure (intervals, exons, strand) from a DNA sequence using the Genomic Intelligence DNA Annotation model, via the hosted /v1/tasks/annotation/predict API.|ClawBio|MIT|
@@ -773,7 +834,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[ngs-dna-somatic-variants](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-somatic-variants/SKILL.md) ↗|Review dna somatic variants for sequencing studies.|NGS Analysis|Unspecified|
 |[ngs-dna-umi-panel-variants](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-umi-panel-variants/SKILL.md) ↗|Review dna umi panel variants for sequencing studies.|NGS Analysis|Unspecified|
 |[ngs-dna-variant-calling](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-variant-calling/SKILL.md) ↗|Review dna variant calling for sequencing studies.|NGS Analysis|Unspecified|
-|[tiledbvcf](third_party/K-Dense-AI/scientific-agent-skills/skills/tiledbvcf/SKILL.md)|Stores and retrieves genomic variant calls with TileDB-VCF.|K-Dense AI|MIT|
+|[variant-calling](third_party/awslabs/hcls-agent-skills/skills/variant-calling/SKILL.md)|Identify germline and somatic short variants from short-read sequencing data.|AWS HCLS|MIT-0|
 
 </details>
 
@@ -782,6 +843,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 |Name|Function|Source|License|
 |---|---|---|---|
+|[alphagenome-variant-impact-score](third_party/google-deepmind/science-skills/skills/alphagenome_variant_impact_score/SKILL.md)|Annotate variants with AlphaGenome Variant Impact scores and compare predicted regulatory effects.|DeepMind Science|Apache-2.0|
 |[civic-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/civic-skill/SKILL.md) ↗|Find variant records and interpretation in civic.|Life Sciences Research|Unspecified|
 |[civic-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/civic-skill/SKILL.md) ↗|Find variant records and interpretation in civic.|Life Sciences Databases|Provider terms|
 |[clinical-variant-prioritizer](third_party/ClawBio/ClawBio/skills/clinical-variant-prioritizer/SKILL.md)|Screen a genotype set (array or WGS-derived) against OMIM-morbid, ACMG-SF and Hereditary-Cancer gene panels and prioritise carried variants by ClinVar significance, gnomAD frequency, inheritance model and zygosity.|ClawBio|MIT|
@@ -807,7 +869,6 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[tooluniverse-variant-interpretation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-variant-interpretation/SKILL.md)|Clinical variant interpretation from raw variant calls to ACMG-classified recommendations with structural impact analysis.|ToolUniverse|Apache-2.0|
 |[tooluniverse-variant-to-mechanism](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-variant-to-mechanism/SKILL.md)|End-to-end variant-to-mechanism analysis — trace a variant (rsID/coordinates) through regulatory context, target gene(s), molecular pathway(s), and phenotypic consequences.|ToolUniverse|Apache-2.0|
 |[variant-annotation](third_party/ClawBio/ClawBio/skills/variant-annotation/SKILL.md)|Annotate VCF variants with Ensembl VEP REST, ClinVar significance, gnomAD/population frequency context, and prioritized variant ranking.|ClawBio|MIT|
-|[variant-calling](third_party/awslabs/hcls-agent-skills/skills/variant-calling/SKILL.md)|Germline and somatic short-variant calling pipeline for Illumina short-read data.|AWS HCLS|MIT-0|
 |[vcf-annotator](third_party/ClawBio/ClawBio/skills/vcf-annotator/SKILL.md)|Annotate VCF variants with Ensembl VEP, ClinVar, and gnomAD.|ClawBio|MIT|
 |[wes-clinical-report-en](https://github.com/ClawBio/ClawBio/blob/42b83cff1476e39794f4ee3eb4fe61a49ed5a5c0/skills/wes-clinical-report-en/SKILL.md) ↗|Organize exome variant findings into an English report.|ClawBio|Proprietary|
 |[wes-clinical-report-es](https://github.com/ClawBio/ClawBio/blob/42b83cff1476e39794f4ee3eb4fe61a49ed5a5c0/skills/wes-clinical-report-es/SKILL.md) ↗|Organize exome variant findings into a Spanish report.|ClawBio|Proprietary|
@@ -838,10 +899,23 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[codonfm-embed](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-embed/SKILL.md)|Validate coding-sequence CSVs, extract public CodonFM/Encodon embeddings, and choose checkpoints for downstream property modeling.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[codonfm-finetune](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-finetune/SKILL.md)|Fine-tune public CodonFM Encodon checkpoints on labeled coding-sequence or coding-variant data using LoRA, head-only, or full fine-tuning.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[codonfm-score](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-score/SKILL.md)|Validate, prepare, or run public CodonFM Encodon masked-codon variant scoring and review compatibility of its scoring workflows.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[codonfm-embed](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-embed/SKILL.md)|Extract codon-level representations of coding sequences with CodonFM Encodon.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[codonfm-finetune](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-finetune/SKILL.md)|Adapt a CodonFM Encodon model to a labeled coding-sequence or coding-variant task.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[codonfm-score](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-score/SKILL.md)|Score coding variants using the masked-codon probabilities from CodonFM Encodon.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[evo2-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/evo2-nim/SKILL.md)|Generate and analyze DNA sequences using NVIDIA's Evo 2 BioNeMo NIM microservice.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>Genomic interval operations</strong> (5)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[geniml](third_party/K-Dense-AI/scientific-agent-skills/skills/geniml/SKILL.md)|Check BED regions and the reference interval set for genomic region embeddings with Region2Vec or scEmbed.|K-Dense AI|MIT|
+|[genomic-coordinates](third_party/K-Dense-AI/scientific-agent-skills/skills/genomic-coordinates/SKILL.md)|Convert genomic coordinate conventions and flag inconsistent assemblies or contig names.|K-Dense AI|MIT|
+|[gtars](third_party/K-Dense-AI/scientific-agent-skills/skills/gtars/SKILL.md)|Compare genomic interval sets, summarize overlaps and coverage, and tokenize regions.|K-Dense AI|MIT|
+|[polars-bio](third_party/K-Dense-AI/scientific-agent-skills/skills/polars-bio/SKILL.md)|Compute genomic interval overlaps, nearest features and coverage in Polars and convert genomic file formats.|K-Dense AI|Apache-2.0|
+|[polars-bio](third_party/ClawBio/ClawBio/skills/polars-bio/SKILL.md)|Compute genomic interval overlaps, nearest features and coverage in Polars and convert genomic file formats.|ClawBio|Apache-2.0|
 
 </details>
 
@@ -1071,19 +1145,17 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Chromatin &amp; gene regulation</strong> (15)</summary>
+<summary><strong>Chromatin &amp; gene regulation</strong> (13)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[alphagenome](third_party/K-Dense-AI/scientific-agent-skills/skills/alphagenome/SKILL.md)|Compare predicted regulatory effects of variants with AlphaGenome and its atlas.|K-Dense AI|MIT|
-|[alphagenome-atlas-website-links](third_party/google-deepmind/science-skills/skills/alphagenome_atlas_website_links/SKILL.md)|Constructs deep-links and URLs for the AlphaGenome Atlas website.|DeepMind Science|Apache-2.0|
-|[alphagenome-single-variant-analysis](third_party/google-deepmind/science-skills/skills/alphagenome_single_variant_analysis/SKILL.md)|Analyzes genetic variant effects on gene expression (RNA-seq), chromatin accessibility (DNASE), histone marks (ChIP), and transcription factors using the AlphaGenome API.|DeepMind Science|Apache-2.0|
-|[alphagenome-variant-impact-score](third_party/google-deepmind/science-skills/skills/alphagenome_variant_impact_score/SKILL.md)|Score, annotate, and analyze the functional impact of genetic variants using AlphaGenome Variant Impact (AVI) scores.|DeepMind Science|Apache-2.0|
+|[alphagenome](third_party/K-Dense-AI/scientific-agent-skills/skills/alphagenome/SKILL.md)|Compare predicted regulatory effects of variants using AlphaGenome and its precomputed Atlas scores.|K-Dense AI|MIT|
+|[alphagenome-atlas-website-links](third_party/google-deepmind/science-skills/skills/alphagenome_atlas_website_links/SKILL.md)|Build links to specific regions or variants in the AlphaGenome Atlas.|DeepMind Science|Apache-2.0|
+|[alphagenome-single-variant-analysis](third_party/google-deepmind/science-skills/skills/alphagenome_single_variant_analysis/SKILL.md)|Compare predicted gene expression and chromatin signals for the reference and alternate alleles of one variant.|DeepMind Science|Apache-2.0|
 |[arboreto](third_party/K-Dense-AI/scientific-agent-skills/skills/arboreto/SKILL.md)|Infer regulatory networks from gene expression matrices.|K-Dense AI|BSD-3-Clause|
 |[gi-chromatin](third_party/ClawBio/ClawBio/skills/gi-chromatin/SKILL.md)|Predict chromatin state — histone marks, DNase, TF binding — across 919 tracks (DeepSEA-style) for DNA sequences, via the hosted Genomic Intelligence /v1/tasks/chromatin/predict API.|ClawBio|MIT|
 |[gi-enhancer](third_party/ClawBio/ClawBio/skills/gi-enhancer/SKILL.md)|Predict enhancer activity in DNA sequences using the Genomic Intelligence G0 DeepSTARR model, via the hosted /v1/tasks/enhancer/predict API.|ClawBio|MIT|
 |[gi-promoter](third_party/ClawBio/ClawBio/skills/gi-promoter/SKILL.md)|Detect promoter regions in DNA sequences using the Genomic Intelligence G0 transformer (GENA-LM BERT Large), via the hosted /v1/tasks/promoter/predict API.|ClawBio|MIT|
-|[gtars](third_party/K-Dense-AI/scientific-agent-skills/skills/gtars/SKILL.md)|Supports Gtars for local genomic interval models and set algebra, overlaps and counts, consensus and coverage, tokenization, fragment processing, and refget/BEDbase planning across Python, Rust, and the CLI.|K-Dense AI|MIT|
 |[jaspar-database](third_party/google-deepmind/science-skills/skills/jaspar_database/SKILL.md)|Query the JASPAR database for Transcription Factor (TF) binding profiles.|DeepMind Science|Apache-2.0|
 |[tooluniverse-epigenomics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-epigenomics/SKILL.md)|Genomics and epigenomics analysis: DNA methylation (CpG, 5mC, 5hmC, bisulfite, RRBS), m6A RNA modification (MeRIP-seq), ChIP-seq peaks, ATAC-seq accessibility, histone modifications, chromatin state, multi-omics integration.|ToolUniverse|Apache-2.0|
 |[tooluniverse-epigenomics-chromatin](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-epigenomics-chromatin/SKILL.md)|Histone-modification ChIP-seq, ATAC-seq accessibility, chromatin state, and TF binding analysis from ENCODE, Roadmap Epigenomics, ChIP-Atlas.|ToolUniverse|Apache-2.0|
@@ -1102,8 +1174,6 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[methylation-clock](third_party/ClawBio/ClawBio/skills/methylation-clock/SKILL.md)|Compute epigenetic age from DNA methylation arrays using PyAging clocks from GEO accessions or local files.|ClawBio|MIT|
 
 </details>
-
-[3D genome & Hi-C](https://llm4bio.github.io/skills/?tag=chrom3d) · 1 entries filed under other tasks.
 
 [Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=transcriptomics) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=transcriptomics&rank=stars)
 
@@ -1126,13 +1196,13 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[scrna-embedding](third_party/ClawBio/ClawBio/skills/scrna-embedding/SKILL.md)|Local scVI/scANVI-based single-cell latent embedding and batch-aware integration from raw-count .h5ad or 10x Matrix Market input, with stable integrated AnnData export for downstream latent analysis.|ClawBio|MIT|
 |[scrna-embedding-audit](third_party/ClawBio/ClawBio/skills/scrna-embedding-audit/SKILL.md)|Score one or more single-cell embeddings stored in an h5ad (obsm) against cell-type labels and batch with scIB-style metrics, compute a PCA baseline from the same cells' raw counts in the same run.|ClawBio|MIT|
 |[scrna-orchestrator](third_party/ClawBio/ClawBio/skills/scrna-orchestrator/SKILL.md)|Local Scanpy pipeline for single-cell RNA-seq QC, optional doublet detection, clustering, marker discovery, optional CellTypist annotation, optional latent downstream mode from integrated.h5ad/X_scvi.|ClawBio|MIT|
-|[scrna-seq-pipeline](third_party/awslabs/hcls-agent-skills/skills/scrna-seq-pipeline/SKILL.md)|Scanpy-based single-cell RNA-seq analysis pipeline covering loading (10X, h5ad), QC, normalization, HVG selection, PCA/UMAP, Leiden clustering, differential expression, and batch correction (Harmony, scVI).|AWS HCLS|MIT-0|
+|[scrna-seq-pipeline](third_party/awslabs/hcls-agent-skills/skills/scrna-seq-pipeline/SKILL.md)|Assess single-cell RNA-seq quality and identify cell clusters and marker genes using Scanpy.|AWS HCLS|MIT-0|
 |[scrna-seq-qc](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/scrna-seq-qc/SKILL.md) ↗|Review scrna seq qc for sequencing studies.|NGS Analysis|Unspecified|
 |[scvelo](third_party/K-Dense-AI/scientific-agent-skills/skills/scvelo/SKILL.md)|Estimate RNA velocity from spliced and unspliced transcript counts.|K-Dense AI|BSD-3-Clause|
 |[scvi-tools](third_party/K-Dense-AI/scientific-agent-skills/skills/scvi-tools/SKILL.md)|Integrate single-cell datasets and compare latent representations.|K-Dense AI|BSD-3-Clause|
 |[scvi-tools](third_party/anthropics/knowledge-work-plugins/bio-research/skills/scvi-tools/SKILL.md)|Deep learning for single-cell analysis using scvi-tools.|Anthropic|Apache-2.0|
 |[single-cell-rna-qc](third_party/anthropics/knowledge-work-plugins/bio-research/skills/single-cell-rna-qc/SKILL.md)|Check detected genes, read counts and mitochondrial fractions in single-cell RNA-seq data.|Anthropic|Apache-2.0|
-|[single-cell-rnaseq](third_party/ssinder/bioinformatics-agent-skills/skills/single-cell-rnaseq/SKILL.md)|Assess single-cell RNA-seq quality and examine cell clusters.|Bioinformatics Agent|MIT|
+|[single-cell-rnaseq](third_party/ssinder/bioinformatics-agent-skills/skills/single-cell-rnaseq/SKILL.md)|Assess single-cell count quality, cluster cells and assign cell type labels.|Bioinformatics Agent|MIT|
 |[tooluniverse-scvi-tools](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-scvi-tools/SKILL.md)|Deep learning for single-cell omics using scvi-tools, probabilistic (VAE-based) batch correction and integration with scVI, semi-supervised integration and label transfer with scANVI, CITE-seq RNA+protein joint modeling with totalVI.|ToolUniverse|Apache-2.0|
 |[tooluniverse-single-cell](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-single-cell/SKILL.md)|Single-cell RNA-seq analysis with scanpy/anndata — h5ad data loading, scRNA-seq quality control and QC gating (n_genes_by_counts, total_counts, mitochondrial percent / pct_counts_mt, pct_counts_ribo, doublet detection with Scrublet/scDblFinder, ambient RNA / SoupX awareness, empty-droplet filtering, MAD-based thresholds), normalization, dimensionality reduction (PCA, UMAP, t-SNE), clustering…|ToolUniverse|Apache-2.0|
 |[trajectory-analysis](third_party/awslabs/hcls-agent-skills/skills/trajectory-analysis/SKILL.md)|Single-cell trajectory inference pipeline covering diffusion pseudotime (DPT), PAGA, RNA velocity with scVelo, and fate mapping with CellRank.|AWS HCLS|MIT-0|
@@ -1157,8 +1227,8 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[deepspot-m](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/deepspot-m/SKILL.md) ↗|Review spatial expression patterns predicted from histology.|K-Dense AI|Noncommercial|
-|[deepspot-m](third_party/ClawBio/ClawBio/skills/deepspot-m/SKILL.md)|Transcriptome-wide virtual spatial transcriptomics from H&amp;E histology with DeepSpot-M.|ClawBio|MIT|
+|[deepspot-m](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/deepspot-m/SKILL.md) ↗|Predict spatial gene expression from H&amp;E tissue images with DeepSpot-M.|K-Dense AI|Noncommercial|
+|[deepspot-m](third_party/ClawBio/ClawBio/skills/deepspot-m/SKILL.md)|Predict spatial gene expression from H&amp;E tissue images with DeepSpot-M.|ClawBio|MIT|
 |[marker-dominance-mapper](third_party/ClawBio/ClawBio/skills/marker-dominance-mapper/SKILL.md)|Deterministic marker-dominance region mapping from local spot-count CSVs|ClawBio|MIT|
 |[spatial-transcriptomics](third_party/ClawBio/ClawBio/skills/spatial-transcriptomics/SKILL.md)|Analyse 10x Visium spatial transcriptomics: SpaceRanger outs or spatial h5ad in, then QC, Leiden clustering, Wilcoxon markers, Moran's I, neighbourhood enrichment and co-occurrence in one local report.|ClawBio|MIT|
 |[tooluniverse-spatial-omics-analysis](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-spatial-omics-analysis/SKILL.md)|Spatial multi-omics interpretation pipeline.|ToolUniverse|Apache-2.0|
@@ -1206,14 +1276,11 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Mass spectrometry</strong> (4)</summary>
+<summary><strong>Mass spectrometry</strong> (1)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[characterization-curation](third_party/ESRShbb/MedChemSkills/skills/characterization-curation/SKILL.md)|Curate chemical characterization evidence across NMR, IR, HRMS, HPLC and experiment records, preserving sample identity, batch provenance, selected sources and gaps.|MedChemSkills|MIT|
 |[matchms](third_party/K-Dense-AI/scientific-agent-skills/skills/matchms/SKILL.md)|Processes, cleans, compares, and searches tandem mass spectra with matchms.|K-Dense AI|Apache-2.0|
-|[nmrglue](third_party/K-Dense-AI/scientific-agent-skills/skills/nmrglue/SKILL.md)|Processes calibrated one-dimensional complex NMR free-induction decays with nmrglue into phased spectra, peak candidates, and signed integration regions.|K-Dense AI|MIT|
-|[spectrum-atlas](third_party/ESRShbb/MedChemSkills/skills/spectrum-atlas/SKILL.md)|Assemble reviewed NMR, IR, HRMS, HPLC and record images into an editable one-image-per-page Word atlas for supporting information or archiving.|MedChemSkills|MIT|
 
 </details>
 
@@ -1243,13 +1310,12 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Metabolic flux</strong> (3)</summary>
+<summary><strong>Metabolic flux</strong> (2)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[13c-metabolic-flux](third_party/K-Dense-AI/scientific-agent-skills/skills/13c-metabolic-flux/SKILL.md)|Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulation, constrained multistart fitting, and flux-profile diagnostics.|K-Dense AI|MIT|
-|[cobrapy](third_party/K-Dense-AI/scientific-agent-skills/skills/cobrapy/SKILL.md)|Analyze metabolic networks with constraint-based models and flux balance analysis.|K-Dense AI|GPL-2.0|
-|[tellurium](third_party/K-Dense-AI/scientific-agent-skills/skills/tellurium/SKILL.md)|Simulates biochemical kinetic models from SBML or Antimony with Tellurium and libRoadRunner, checks model units, compares deterministic parameter perturbations, and exports and replays SBML plus SED-ML COMBINE archives.|K-Dense AI|MIT|
+|[13c-metabolic-flux](third_party/K-Dense-AI/scientific-agent-skills/skills/13c-metabolic-flux/SKILL.md)|Infer intracellular fluxes by fitting a metabolic model to carbon-13 tracer measurements.|K-Dense AI|MIT|
+|[cobrapy](third_party/K-Dense-AI/scientific-agent-skills/skills/cobrapy/SKILL.md)|Estimate feasible steady-state fluxes from a metabolic network and its constraints.|K-Dense AI|GPL-2.0|
 
 </details>
 
@@ -1259,6 +1325,17 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |Name|Function|Source|License|
 |---|---|---|---|
 |[tooluniverse-natural-product-dereplication](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-natural-product-dereplication/SKILL.md)|Dereplicate a putative natural product and assign its chemical taxonomy.|ToolUniverse|Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>NMR spectroscopy</strong> (3)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[characterization-curation](third_party/ESRShbb/MedChemSkills/skills/characterization-curation/SKILL.md)|Link NMR, IR, high-resolution mass spectra and chromatography records to the correct samples and batches.|MedChemSkills|MIT|
+|[nmr-processing](third_party/ESRShbb/MedChemSkills/skills/nmr-processing/SKILL.md)|Organize NMR files and review one-dimensional spectra and their processing history.|MedChemSkills|MIT|
+|[nmrglue](third_party/K-Dense-AI/scientific-agent-skills/skills/nmrglue/SKILL.md)|Process one-dimensional NMR signals into phased spectra and review peaks and integrals.|K-Dense AI|MIT|
 
 </details>
 
@@ -1449,6 +1526,16 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
+<details>
+<summary><strong>Reaction kinetics &amp; dynamic models</strong> (2)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[cantera](third_party/K-Dense-AI/scientific-agent-skills/skills/cantera/SKILL.md)|Simulate chemical reaction kinetics in homogeneous reactors and estimate ignition delay.|K-Dense AI|MIT|
+|[tellurium](third_party/K-Dense-AI/scientific-agent-skills/skills/tellurium/SKILL.md)|Simulate reaction-network time courses from SBML or Antimony models and compare concentration changes.|K-Dense AI|MIT|
+
+</details>
+
 [Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=systems) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=systems&rank=stars)
 
 <a name="area-discovery"></a>
@@ -1456,13 +1543,12 @@ Each record appears once under a primary task. Expand a task to see the names, f
 ## Drug discovery
 
 <details>
-<summary><strong>Target discovery</strong> (21)</summary>
+<summary><strong>Target discovery</strong> (20)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[16_DGIdb](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/dgidb/SKILL.md) ↗|Look up drug–gene interactions and druggability records in DGIdb.|DrugClaw|Unspecified|
 |[bindingdb-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/bindingdb/SKILL.md) ↗|Find target–disease evidence in bindingdb.|DrugClaw|Unspecified|
-|[chembl-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/chembl/SKILL.md) ↗|Find target–disease evidence in chembl.|DrugClaw|Unspecified|
 |[GDKD-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/gdkd/SKILL.md) ↗|Find target–disease evidence in GDKD.|DrugClaw|Unspecified|
 |[molecular-targets-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/molecular_targets/SKILL.md) ↗|Find target–disease evidence in molecular-targets.|DrugClaw|Unspecified|
 |[NCI-DTP-MolTarget](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/molecular_targets_data/SKILL.md) ↗|Find target–disease evidence in NCI-DTP-MolTarget.|DrugClaw|Unspecified|
@@ -1517,7 +1603,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Cheminformatics</strong> (55)</summary>
+<summary><strong>Cheminformatics</strong> (56)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -1526,6 +1612,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[chebi-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/chebi-skill/SKILL.md) ↗|Find chemical compounds and their properties in chebi.|Life Sciences Databases|Provider terms|
 |[chembl](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/chembl/SKILL.md)|Query the ChEMBL database web services for measured bioactivity data, compound records and calculated properties, targets, assays, mechanisms of action, drug indications and warnings.|K-Dense · Drug Discovery|MIT|
 |[chembl-database](third_party/google-deepmind/science-skills/skills/chembl_database/SKILL.md)|Query the ChEMBL database for bioactive molecules, drug targets, bioactivity data, approved drugs, and chemical structures.|DeepMind Science|Apache-2.0|
+|[chembl-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/chembl/SKILL.md) ↗|Retrieve compounds, targets and measured bioactivities from ChEMBL.|DrugClaw|Unspecified|
 |[chembl-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/chembl-skill/SKILL.md) ↗|Find chemical compounds and their properties in chembl.|Life Sciences Research|Unspecified|
 |[chembl-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/chembl-skill/SKILL.md) ↗|Find chemical compounds and their properties in chembl.|Life Sciences Databases|Provider terms|
 |[chembl_database](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/chembl_database/SKILL.md) ↗|Use chembl database to explore chemical compounds and their properties.|VenusFactory2|VenusFactory NC|
@@ -1541,8 +1628,9 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[kermt-embed](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-embed/SKILL.md)|Extract per-molecule embeddings from any encoder-bearing KERMT checkpoint (grover_base / cmim / hybrid / finetuned).|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[kermt-finetune](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-finetune/SKILL.md)|Finetune a pretrained KERMT encoder on a labeled CSV.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[kermt-infer](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-infer/SKILL.md)|Run predictions with a finetuned KERMT checkpoint on a SMILES-only CSV.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[kermt-monitor](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-monitor/SKILL.md)|Check progress for a detached KERMT run (pretrain, finetune, or any kermt_run_detached invocation).|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[kermt-pretrain-scratch](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-pretrain-scratch/SKILL.md)|Pretrain a fresh KERMT model from scratch on a user-provided corpus.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[medchem](third_party/K-Dense-AI/scientific-agent-skills/skills/medchem/SKILL.md)|Filter compounds by drug-likeness rules and structural alerts with MedChem.|K-Dense AI|Apache-2.0|
+|[medchem](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/medchem/SKILL.md)|Filter compounds by drug-likeness rules and structural alerts with MedChem.|K-Dense · Drug Discovery|MIT|
 |[molclaw-compound-retrieve](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-compound-retrieve/SKILL.md)|Look up SMILES by compound name in PubChem and related resources.|MolClaw|MIT|
 |[molclaw-drug-likeness](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-drug-likeness/SKILL.md)|Evaluate compounds against drug-likeness criteria.|MolClaw|MIT|
 |[molclaw-mol-basic-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mol-basic-metrics/SKILL.md)|Calculate molecular weight and composition descriptors.|MolClaw|MIT|
@@ -1554,18 +1642,16 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[molclaw-mol-similarity](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mol-similarity/SKILL.md)|Compare molecular fingerprints and structural similarity.|MolClaw|MIT|
 |[molclaw-mol-structure-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mol-structure-metrics/SKILL.md)|Summarize molecular structure and composition.|MolClaw|MIT|
 |[molclaw-mol-topology-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mol-topology-metrics/SKILL.md)|Calculate topological descriptors for molecular graphs.|MolClaw|MIT|
-|[molclaw-molecular-property-analysis-filtering](third_party/InternScience/MolClaw/skills/L2_workflows/03-molecular-property-analysis-filtering.md) · Workflow|Comprehensive small molecule property analysis, drug-likeness assessment, ADMET prediction, and compound library filtering.|MolClaw|MIT|
+|[molclaw-molecular-property-analysis-filtering](third_party/InternScience/MolClaw/skills/L2_workflows/03-molecular-property-analysis-filtering.md) · Workflow|Compare molecular properties, drug-likeness and predicted ADMET profiles to filter compound libraries.|MolClaw|MIT|
 |[molclaw-smiles-fg-editor](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-smiles-fg-editor/SKILL.md)|Edit molecular structures in SMILES notation by adding, deleting, or replacing functional groups.|MolClaw|MIT|
 |[molclaw-smiles-valid-check](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-smiles-valid-check/SKILL.md)|Check that SMILES strings parse as molecular structures.|MolClaw|MIT|
 |[molfeat](third_party/K-Dense-AI/scientific-agent-skills/skills/molfeat/SKILL.md)|Featurizes small molecules with Molfeat for QSAR/QSPR, chemical similarity, virtual screening, and molecular ML.|K-Dense AI|Apache-2.0|
 |[molfeat](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/molfeat/SKILL.md)|Molecular featurization hub with one consistent interface over 100+ featurizers.|K-Dense · Drug Discovery|MIT|
-|[nvmolkit-usage](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/nvmolkit-usage/SKILL.md)|Use when writing or debugging nvMolKit Python code for GPU-accelerated RDKit fingerprints, similarity, conformers, clustering, and molecular searches.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[nvmolkit-usage](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/nvmolkit-usage/SKILL.md)|Use nvMolKit for GPU-accelerated molecular fingerprints, similarity searches and conformer calculations.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[openbabel](third_party/jinzhezenggroup/computational-chemistry-agent-skills/data-processing/openbabel/SKILL.md)|A versatile CLI tool for converting molecular file formats, generating 3D atomic coordinates from SMILES, rendering 2D chemical structure images, and preparing or extracting structures for computational workflows.|Computational Chemistry|LGPL-3.0-or-later|
 |[pubchem-database](third_party/google-deepmind/science-skills/skills/pubchem_database/SKILL.md)|Query PubChem, search by name/CID/SMILES, retrieve properties, similarity/substructure searches, bioactivity, for cheminformatics.|DeepMind Science|Apache-2.0|
 |[pubchem-pug-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/pubchem-pug-skill/SKILL.md) ↗|Find chemical compounds and their properties in pubchem-pug.|Life Sciences Research|Unspecified|
 |[pubchem-pug-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/pubchem-pug-skill/SKILL.md) ↗|Find chemical compounds and their properties in pubchem-pug.|Life Sciences Databases|Provider terms|
-|[pytdc](third_party/K-Dense-AI/scientific-agent-skills/skills/pytdc/SKILL.md)|Provides Therapeutics Data Commons workflows through PyTDC for registry discovery, dataset access, task-aware splits, evaluator metrics, benchmark groups, and bounded molecular-oracle scoring.|K-Dense AI|MIT|
-|[pytdc](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/pytdc/SKILL.md)|Use Therapeutics Data Commons through the PyTDC Python package for registry discovery, approved dataset access, task-aware splits (scaffold, cold-start, temporal, combination), evaluator metrics, benchmark groups, and bounded molecular-oracle workflows.|K-Dense · Drug Discovery|MIT|
 |[rdkit](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/rdkit/SKILL.md) ↗|Calculate molecular properties and compare chemical representations with RDKit.|VenusFactory2|VenusFactory NC|
 |[rdkit](third_party/K-Dense-AI/scientific-agent-skills/skills/rdkit/SKILL.md)|Calculate molecular properties and compare chemical representations with RDKit.|K-Dense AI|BSD-3-Clause|
 |[rdkit](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/rdkit/SKILL.md)|Calculate molecular properties and compare chemical representations with RDKit.|K-Dense · Drug Discovery|MIT|
@@ -1574,8 +1660,9 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[search-species](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/search-species/SKILL.md)|USE WHEN requesting core chemical structural data (SMILES, formula, mass, 2D images) via IUPAC, common, or multilingual names.|Computational Chemistry|LGPL-3.0-or-later|
 |[tooluniverse-chemical-compound-retrieval](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-chemical-compound-retrieval/SKILL.md)|Retrieve chemical compound data from PubChem and ChEMBL with disambiguation, cross-referencing, and stereochemistry handling.|ToolUniverse|Apache-2.0|
 |[tooluniverse-chemical-sourcing](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-chemical-sourcing/SKILL.md)|Find commercial sources for chemical compounds — PubChem/ChEMBL identity resolution then vendor catalog search across ZINC, Enamine, eMolecules, Mcule.|ToolUniverse|Apache-2.0|
-|[torchdrug](third_party/K-Dense-AI/scientific-agent-skills/skills/torchdrug/SKILL.md)|Builds and troubleshoots TorchDrug 0.2.1 workflows for molecular graphs, property prediction, self-supervised pretraining, molecule generation, retrosynthesis, protein representation learning, and knowledge graph reasoning.|K-Dense AI|Apache-2.0|
-|[unimol](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-representation/unimol/SKILL.md)|A standardized CLI wrapper for Uni-Mol molecular ML workflows that handles representation extraction (embeddings), model training (regression/classification), and property prediction with built-in RDKit SMILES validation.|Computational Chemistry|LGPL-3.0-or-later|
+|[tooluniverse-small-molecule-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-small-molecule-discovery/SKILL.md)|Find compound identities, measured activities, ADMET predictions and suppliers across molecular databases.|ToolUniverse|Apache-2.0|
+|[torchdrug](third_party/K-Dense-AI/scientific-agent-skills/skills/torchdrug/SKILL.md)|Use TorchDrug for molecular graph learning, property prediction, molecule generation and retrosynthesis.|K-Dense AI|Apache-2.0|
+|[unimol](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-representation/unimol/SKILL.md)|Extract molecular representations with Uni-Mol and train or evaluate classifiers and regression models.|Computational Chemistry|LGPL-3.0-or-later|
 
 </details>
 
@@ -1585,7 +1672,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |Name|Function|Source|License|
 |---|---|---|---|
 |[boltz-small-molecule-design](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-small-molecule-design/SKILL.md)|Design new small-molecule binders with Boltz.|Boltz API CLI|MIT|
-|[drug-discovery-pipeline](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/drug-discovery-pipeline/SKILL.md)|Compare GenMol, DiffDock and Boltz-2 outputs through NVIDIA-hosted services.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[drug-discovery-pipeline](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/drug-discovery-pipeline/SKILL.md)|Distinguish GenMol candidate molecules, DiffDock poses and Boltz-2 affinity estimates in a BioNeMo workflow.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[generative-design](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/generative-design/SKILL.md)|Generate and optimise novel small molecules with REINVENT 4 — de novo sampling from a chemical language model, scaffold decoration with LibInvent, fragment linking with LinkInvent, and similarity-constrained analogue generation with Mol2Mol.|K-Dense · Drug Discovery|MIT|
 |[genmol-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/genmol-nim/SKILL.md)|Generate novel drug-like molecules using the GenMol NIM microservice.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[medchem-atom-walk](third_party/yangsong0626/medchem-design-skills/.agents/skills/medchem-atom-walk/SKILL.md)|Run systematic medicinal chemistry atom and substituent walks on a SMILES: N-walk (aza-scan, single and diazine depth-2), F-walk (fluorine scan), gem-difluoro walk, Magic Methyl walk, general R-group substituent walk.|MedChem Design|MIT|
@@ -1607,20 +1694,19 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Docking &amp; virtual screening</strong> (18)</summary>
+<summary><strong>Ligand docking &amp; screening</strong> (16)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[autodock-vina](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/autodock-vina/SKILL.md)|Structure-based docking with AutoDock Vina, Vinardo, and AutoDock4 through the Meeko toolchain.|K-Dense · Drug Discovery|MIT|
-|[boltz-small-molecule-screen](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-small-molecule-screen/SKILL.md)|Screen existing small-molecule libraries with Boltz.|Boltz API CLI|MIT|
+|[boltz-small-molecule-screen](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-small-molecule-screen/SKILL.md)|Screen a small-molecule library against one target with Boltz and compare compound rankings and ADME predictions.|Boltz API CLI|MIT|
 |[diffdock](third_party/K-Dense-AI/scientific-agent-skills/skills/diffdock/SKILL.md)|Predicts protein-small-molecule binding poses with DiffDock and DiffDock-L from PDB or sequence plus SMILES/SDF/MOL2.|K-Dense AI|MIT|
 |[diffdock](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/diffdock/SKILL.md)|DiffDock and DiffDock-L diffusion-based molecular docking.|K-Dense · Drug Discovery|MIT|
 |[diffdock-ligand](third_party/devxia/pie-protein-design-skills/skills/diffdock-ligand/SKILL.md)|Guide for using DiffDock, an MIT-licensed diffusion-based method for blind small-molecule protein docking|PIE Protein Design|MIT|
 |[diffdock-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/diffdock-nim/SKILL.md)|Run DiffDock molecular docking via NVIDIA NIM to predict small-molecule binding poses against protein targets.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[molclaw-diffdock-auto](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-diffdock-auto/SKILL.md)|\[CURRENTLY UNAVAILABLE\] DiffDock protein-ligand docking.|MolClaw|MIT|
 |[molclaw-docking-screening](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-docking-screening/SKILL.md)|High-level large-scale virtual screening workflow (10+ ligands) combining property filtering, QuickVina docking, EquiScore rescoring, and consensus ranking for target prioritization.|MolClaw|MIT|
-|[molclaw-equiscore-docking](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-equiscore-docking/SKILL.md)|Compare docking poses with EquiScore.|MolClaw|MIT|
-|[molclaw-equiscore-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-equiscore-tool/SKILL.md)|Score existing protein–ligand complexes with EquiScore.|MolClaw|MIT|
+|[molclaw-equiscore-docking](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-equiscore-docking/SKILL.md)|Compare ligand poses and rank docked compounds with EquiScore.|MolClaw|MIT|
 |[molclaw-karmadock-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-karmadock-tool/SKILL.md)|Compare predicted ligand poses in KarmaDock.|MolClaw|MIT|
 |[molclaw-molecular-docking-screening](third_party/InternScience/MolClaw/skills/L2_workflows/02-molecular-docking-screening.md) · Workflow|Molecular docking virtual screening workflow: from protein preparation and pocket detection through docking execution, rescoring, and interaction analysis.|MolClaw|MIT|
 |[molclaw-multi-target-selectivity-assessment](third_party/InternScience/MolClaw/skills/L2_workflows/11-multi-target-selectivity-assessment.md) · Workflow|Multi-target cross-docking and selectivity assessment.|MolClaw|MIT|
@@ -1628,23 +1714,18 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[molecular-docking](third_party/awslabs/hcls-agent-skills/skills/molecular-docking/SKILL.md)|Molecular docking pipeline using AutoDock Vina for structure-based drug discovery.|AWS HCLS|MIT-0|
 |[structure-based-drug-design](third_party/awslabs/hcls-agent-skills/skills/structure-based-drug-design/SKILL.md)|Reasoning skill for structure-based drug design strategy.|AWS HCLS|MIT-0|
 |[tooluniverse-binder-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-binder-discovery/SKILL.md)|Discover novel small-molecule binders for protein targets using structure-based and ligand-based screening.|ToolUniverse|Apache-2.0|
-|[tooluniverse-small-molecule-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-small-molecule-discovery/SKILL.md)|Small molecule identification, characterization, and procurement — PubChem, ChEMBL, BindingDB, ADMET-AI, SwissADME, eMolecules, Enamine.|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>Bioactivity &amp; SAR</strong> (11)</summary>
+<summary><strong>Bioactivity &amp; SAR</strong> (7)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[bindingdb-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/bindingdb-skill/SKILL.md) ↗|Find measured bioactivity and affinity in bindingdb.|Life Sciences Research|Unspecified|
 |[bindingdb-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/bindingdb-skill/SKILL.md) ↗|Find measured bioactivity and affinity in bindingdb.|Life Sciences Databases|Provider terms|
-|[dose-response](third_party/RConsortium/pharma-skills/dose-response/SKILL.md)|Generates R code for dose-response ANCOVA/ANOVA analyses by extracting specifications directly from submission documents (SAP, ADRG, define.xml).|R Consortium|MIT|
-|[gdsc](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/drug_molecular_property/gdsc/SKILL.md) ↗|Find measured bioactivity and affinity in gdsc.|DrugClaw|Unspecified|
-|[medchem](third_party/K-Dense-AI/scientific-agent-skills/skills/medchem/SKILL.md)|Applies medicinal chemistry filters for compound triage, using drug-likeness rules (Lipinski, Veber, CNS), structural alert catalogs (PAINS, NIBR, ChEMBL), complexity metrics, and the medchem query language for library filtering.|K-Dense AI|Apache-2.0|
-|[medchem](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/medchem/SKILL.md)|Medicinal chemistry filters for compound triage.|K-Dense · Drug Discovery|MIT|
+|[gdsc](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/drug_molecular_property/gdsc/SKILL.md) ↗|Query cancer cell line drug sensitivity and genomic profiles in GDSC.|DrugClaw|Unspecified|
 |[medchem-sar-analysis](third_party/ESRShbb/MedChemSkills/skills/medchem-sar-analysis/SKILL.md)|Explore medicinal chemistry structure-activity relationships (SAR) from local structures and measured activities.|MedChemSkills|MIT|
-|[molclaw-boltz2-affinity](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-boltz2-affinity/SKILL.md)|Estimate protein–ligand affinity with Boltz-2.|MolClaw|MIT|
 |[prism-ic50-analysis](third_party/ESRShbb/MedChemSkills/skills/prism-ic50-analysis/SKILL.md)|Extract GraphPad Prism PZFX concentration-response data and organize traceable IC50 analysis, native fitting verification, replicate QC and summaries.|MedChemSkills|MIT|
 |[tooluniverse-dose-response](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-dose-response/SKILL.md)|Dose-response / concentration-response curve fitting — IC50, EC50, Hill slope, Emax/Emin efficacy, and relative potency from paired concentration vs response data (enzyme/cell assays, drug screening, agonist/antagonist pharmacology).|ToolUniverse|Apache-2.0|
 |[tooluniverse-drug-synergy](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-drug-synergy/SKILL.md)|Drug-combination synergy analysis — quantify whether two drugs together are synergistic, additive, or antagonistic using the standard reference models (Bliss independence, HSA / highest single agent, Loewe additivity, ZIP, and the Chou-Talalay Combination Index).|ToolUniverse|Apache-2.0|
@@ -1671,13 +1752,14 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>PK &amp; PD</strong> (4)</summary>
+<summary><strong>PK &amp; PD</strong> (5)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[admiral-adpc](third_party/RConsortium/pharma-skills/admiral/admiral-adpc/SKILL.md)|Derives an ADaM Pharmacokinetic Concentrations Analysis Dataset (ADPC, also called ADNCA when used as non-compartmental analysis input) using the {admiral} R package.|R Consortium|MIT|
 |[pkpd-modeling](third_party/K-Dense-AI/scientific-agent-skills/skills/pkpd-modeling/SKILL.md)|Pharmacokinetic and pharmacodynamic modelling and simulation - non-compartmental analysis, compartmental and population PK, PK/PD and exposure-response, TMDD, PBPK orientation, bioequivalence, allometric scaling and first-in-human dose.|K-Dense AI|MIT|
 |[pkpd-translation](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/pkpd-translation/SKILL.md)|Turn in vitro potency and animal pharmacokinetics into a defensible human dose projection — the arithmetic that decides whether a compound can reach its target concentration safely.|K-Dense · Drug Discovery|MIT|
+|[tooluniverse-computational-biophysics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-computational-biophysics/SKILL.md)|Calculate quantities for pharmacokinetics, enzyme kinetics, epidemiology and related biophysical problems.|ToolUniverse|Apache-2.0|
 |[tooluniverse-pharmacokinetics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-pharmacokinetics/SKILL.md)|Pharmacokinetic (PK) analysis of concentration-time data — non-compartmental analysis (NCA) for Cmax, Tmax, AUC (0-t and 0-∞), terminal half-life, clearance (CL), volume of distribution (Vd), MRT, and absolute bioavailability (F).|ToolUniverse|Apache-2.0|
 
 </details>
@@ -1705,11 +1787,10 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Synthesis &amp; reactions</strong> (4)</summary>
+<summary><strong>Synthesis &amp; reactions</strong> (3)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[nmr-processing](third_party/ESRShbb/MedChemSkills/skills/nmr-processing/SKILL.md)|Inventory NMR sources, export existing MestReNova pages, and guide evidence-based 1D NMR processing or interpretation on working copies.|MedChemSkills|MIT|
 |[retrosynthesis](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/retrosynthesis/SKILL.md)|Plan synthetic routes and judge whether a proposed molecule can actually be made, using AiZynthFinder's Monte-Carlo tree search over template-derived reactions and a purchasable building-block stock.|K-Dense · Drug Discovery|MIT|
 |[tooluniverse-organic-chemistry](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-organic-chemistry/SKILL.md)|Organic chemistry reasoning guide for reaction product prediction, mechanism analysis (electrophilic/nucleophilic substitution, addition, elimination, pericyclic, radical), and spectroscopy interpretation (1H/13C NMR, IR, MS).|ToolUniverse|Apache-2.0|
 |[tooluniverse-reaction-engineering](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-reaction-engineering/SKILL.md)|Chemical reaction engineering for reactor sizing and design — rate laws (zero/first/second order), CSTR/PFR/batch reactor sizing, conversion, residence time, space time, and Arrhenius activation energy.|ToolUniverse|Apache-2.0|
@@ -1787,6 +1868,27 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 </details>
 
+<details>
+<summary><strong>Pose checks &amp; rescoring</strong> (4)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[molclaw-equiscore-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-equiscore-tool/SKILL.md)|Extract binding pockets and rescore docked poses with EquiScore, including combined docking and scoring.|MolClaw|MIT|
+|[molclaw-post-docking-evaluation](third_party/InternScience/MolClaw/skills/L2_workflows/08-post-docking-evaluation.md) · Workflow|Rescore existing docking poses, summarize molecular contacts and compare activity trends.|MolClaw|MIT|
+|[molclaw-prolif-docking](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-docking/SKILL.md)|Extract protein–ligand interaction fingerprints from docking poses with ProLIF.|MolClaw|MIT|
+|[posebusters](skills/posebusters/SKILL.md)|Check supplied ligand and cyclic peptide poses for invalid geometry, steric clashes and protein overlap with PoseBusters.|LLM4Bio|MIT|
+
+</details>
+
+<details>
+<summary><strong>Binding affinity prediction</strong> (1)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[molclaw-boltz2-affinity](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-boltz2-affinity/SKILL.md)|Estimate protein–small-molecule binding affinity from a protein sequence and ligand SMILES with Boltz-2.|MolClaw|MIT|
+
+</details>
+
 [Back to areas](#browse-by-area) · [Filter this area](https://llm4bio.github.io/skills/?group=discovery) · [GitHub star rankings](https://llm4bio.github.io/skills/?group=discovery&rank=stars)
 
 <a name="area-chemistry"></a>
@@ -1794,82 +1896,75 @@ Each record appears once under a primary task. Expand a task to see the names, f
 ## Simulation & chemistry
 
 <details>
-<summary><strong>Molecular dynamics</strong> (27)</summary>
+<summary><strong>Molecular dynamics</strong> (21)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[bioemu-ensemble](third_party/devxia/pie-protein-design-skills/skills/bioemu-ensemble/SKILL.md)|Guide for using Microsoft BioEmu to generate protein equilibrium conformational ensembles from sequence alone|PIE Protein Design|MIT|
-|[bioemu-sample](third_party/matsunagalab/mdclaw/skills/bioemu-sample/SKILL.md)|Generate monomer conformational source candidates with BioEmu, then hand them to MDClaw preparation.|MDClaw|MIT|
-|[common](third_party/matsunagalab/mdclaw/skills/common/SKILL.md)|Display existing molecular structures, MD trajectories, or the progress of a running job: route prepared full-system views, playback and interactive rotation to Molstar (MCP viewer in Codex, an Artifact page in Claude Code, or a local browser), still images to PyMOL, and troubleshoot remote Molstar display.|MDClaw|MIT|
+|[cupotential-openmm](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-openmm/SKILL.md)|Run molecular dynamics with cuPotential forces in OpenMM.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[lammps-deepmd](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/lammps-deepmd/SKILL.md)|Run molecular dynamics in LAMMPS with a learned potential supplied by DeePMD-kit.|Computational Chemistry|LGPL-3.0-or-later|
+|[lammps-reaxff](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/lammps-reaxff/SKILL.md)|Simulate reactive molecular dynamics in LAMMPS with the ReaxFF reactive force field.|Computational Chemistry|LGPL-3.0-or-later|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-workflows/md/SKILL.md)|Prepare ASE molecular-dynamics workflow tasks with backend-agnostic controls.|Computational Chemistry / ase-workflows|MIT|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dft-abinit/md/SKILL.md)|Prepare ABINIT molecular-dynamics task inputs from a user-provided structure and MD controls.|Computational Chemistry / dft-abinit|MIT|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dft-cp2k/md/SKILL.md)|Prepare CP2K molecular-dynamics task inputs from a user-provided structure and MD controls.|Computational Chemistry / dft-cp2k|MIT|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dft-siesta/md/SKILL.md)|Prepare SIESTA molecular-dynamics task inputs from a user-provided structure and MD controls.|Computational Chemistry / dft-siesta|MIT|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dftbplus/md/SKILL.md)|Prepare DFTB+ molecular-dynamics task inputs from a user-provided structure and MD controls.|Computational Chemistry / dftbplus|LGPL-3.0-or-later|
 |[md-abfe](third_party/matsunagalab/mdclaw/skills/md-abfe/SKILL.md)|Absolute binding free energy of one neutral, non-covalent ligand to a protein by double decoupling with MDClaw CLI tools and OpenMM.|MDClaw|MIT|
-|[md-analyze](third_party/matsunagalab/mdclaw/skills/md-analyze/SKILL.md)|Molecular dynamics trajectory analysis using MDClaw CLI tools.|MDClaw|MIT|
 |[md-equilibration](third_party/matsunagalab/mdclaw/skills/md-equilibration/SKILL.md)|Standalone minimization plus equilibration of a prepared MD system using MDClaw CLI tools, including low-temperature NVT warmup, NVT heating, and optional NPT density.|MDClaw|MIT|
 |[md-fep](third_party/matsunagalab/mdclaw/skills/md-fep/SKILL.md)|Relative free energy of a single point mutation (ddG of folding stability) by hybrid-topology FEP with MDClaw CLI tools and OpenMM.|MDClaw|MIT|
-|[md-prepare](third_party/matsunagalab/mdclaw/skills/md-prepare/SKILL.md)|Molecular dynamics preparation with MDClaw CLI tools: acquisition, molecule selection, cleaning, solvation, and topology.|MDClaw|MIT|
 |[md-production](third_party/matsunagalab/mdclaw/skills/md-production/SKILL.md)|Production molecular dynamics simulation using MDClaw CLI tools and OpenMM.|MDClaw|MIT|
-|[md-report](third_party/matsunagalab/mdclaw/skills/md-report/SKILL.md)|Review existing MDClaw DAG results, explain calculation history, write evidence-backed Methods with BibTeX, or prepare an offline MDDB deposit bundle.|MDClaw|MIT|
 |[md-study](third_party/matsunagalab/mdclaw/skills/md-study/SKILL.md)|Study-level planning and workflow routing for MDClaw.|MDClaw|MIT|
 |[md-we](third_party/matsunagalab/mdclaw/skills/md-we/SKILL.md)|Weighted ensemble (WE) kinetics with MDClaw CLI tools and OpenMM: rate constants and mean first-passage times of folding, conformational change, ligand unbinding or binding, from unbiased dynamics.|MDClaw|MIT|
 |[molclaw-goca-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-goca-tool/SKILL.md)|Organize coarse-grained GoCa simulations and review output.|MolClaw|MIT|
 |[molclaw-openawsem-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-openawsem-tool/SKILL.md)|Organize coarse-grained protein simulations in OpenAWSEM.|MolClaw|MIT|
-|[molclaw-protein-openmm](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-openmm/SKILL.md)|Analyze protein dynamics with OpenMM.|MolClaw|MIT|
-|[molclaw-run-bioemu](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-run-bioemu/SKILL.md)|Sample protein conformational ensembles with BioEmu.|MolClaw|MIT|
-|[molecular-dynamics](third_party/ssinder/bioinformatics-agent-skills/skills/molecular-dynamics/SKILL.md)|Use when trajectory RMSD or RMSF, PCA, conformational clustering, hydrogen-bond occupancy, Ramachandran plots or solvent-accessible surface analysis is requested.|Bioinformatics Agent|MIT|
-|[molecular-dynamics](third_party/K-Dense-AI/scientific-agent-skills/skills/molecular-dynamics/SKILL.md)|Runs and analyzes molecular dynamics simulations with OpenMM and MDAnalysis.|K-Dense AI|MIT|
-|[molecular-dynamics](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/molecular-dynamics/SKILL.md)|Run and analyze molecular dynamics simulations with OpenMM and MDAnalysis.|K-Dense · Drug Discovery|MIT|
+|[molclaw-protein-openmm](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-openmm/SKILL.md)|Simulate a protein with OpenMM and extract structures from its trajectory.|MolClaw|MIT|
+|[molecular-dynamics](third_party/K-Dense-AI/scientific-agent-skills/skills/molecular-dynamics/SKILL.md)|OpenMM simulates molecular motion. MDAnalysis measures changes across the resulting trajectory.|K-Dense AI|MIT|
+|[molecular-dynamics](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/molecular-dynamics/SKILL.md)|OpenMM simulates molecular motion. MDAnalysis measures changes across the resulting trajectory.|K-Dense · Drug Discovery|MIT|
 |[openmm](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/SKILL.md) ↗|Review OpenMM models, force fields, integrators and simulation performance.|OpenMM · AREX|Mixed|
 |[simulation-workflows](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/simulation-workflows/SKILL.md) ↗|Review OpenMM simulation workflows for molecular simulations.|OpenMM · AREX|Mixed|
-|[tooluniverse-computational-biophysics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-computational-biophysics/SKILL.md)|Solve quantitative problems in biophysics — pharmacokinetics (PK volume of distribution, clearance, half-life), epidemiology (R0, attack rate), toxicology (LD50, NOAEL), population genetics (Hardy-Weinberg, Fst), enzyme kinetics (Michaelis-Menten), thermodynamics.|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>Conformations &amp; trajectories</strong> (2)</summary>
+<summary><strong>Conformers &amp; trajectory analysis</strong> (4)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
-|[alphaflow-ensemble](third_party/devxia/pie-protein-design-skills/skills/alphaflow-ensemble/SKILL.md)|Conformational ensemble generation with AlphaFlow — flow-matching-based AlphaFold for generating diverse protein conformations and dynamics (AlphaFlow-PDB, AlphaFlow-MD, ESMFlow)|PIE Protein Design|MIT|
+|[md-analyze](third_party/matsunagalab/mdclaw/skills/md-analyze/SKILL.md)|Analyze saved molecular dynamics trajectories and summarize structural changes with MDClaw.|MDClaw|MIT|
 |[molclaw-conformational-sampling-analysis](third_party/InternScience/MolClaw/skills/L2_workflows/07-conformational-sampling-analysis.md) · Workflow|Protein conformational sampling and analysis: coarse-grained and all-atom simulation, full-atom reconstruction, multi-conformation pocket identification, and cryptic pocket discovery.|MolClaw|MIT|
+|[molecular-dynamics](third_party/ssinder/bioinformatics-agent-skills/skills/molecular-dynamics/SKILL.md)|Analyze existing molecular dynamics trajectories, including fluctuations, conformational clusters and structural descriptors.|Bioinformatics Agent|MIT|
+|[reacnetgenerator](third_party/jinzhezenggroup/computational-chemistry-agent-skills/analysis/reacnetgenerator/SKILL.md)|Extract a chemical reaction network from reactive molecular dynamics trajectories.|Computational Chemistry|LGPL-3.0-or-later|
 
 </details>
 
 <details>
-<summary><strong>Free energy</strong> (4)</summary>
+<summary><strong>Free energy</strong> (5)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[free-energy-perturbation](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/free-energy-perturbation/SKILL.md)|Compute relative and absolute binding free energies with the Open Free Energy toolkit — the rigorous alchemical alternative to docking scores when a congeneric series needs reliable potency ranking.|K-Dense · Drug Discovery|MIT|
-|[molclaw-binding-free-energy-calculation](third_party/InternScience/MolClaw/skills/L2_workflows/06-binding-free-energy-calculation.md) · Workflow|Binding free energy calculation using MD simulation and MM-PBSA/GBSA methods.|MolClaw|MIT|
-|[molclaw-mmpbsa-toolkit](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mmpbsa-toolkit/SKILL.md)|Estimate molecular binding free energy with MM/PBSA.|MolClaw|MIT|
+|[molclaw-binding-free-energy-calculation](third_party/InternScience/MolClaw/skills/L2_workflows/06-binding-free-energy-calculation.md) · Workflow|Estimate complex binding free energies from molecular dynamics and analyze trajectory and residue contributions.|MolClaw|MIT|
+|[molclaw-mmpbsa-toolkit](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mmpbsa-toolkit/SKILL.md)|Evaluate binding free energies using MM/PBSA or MM/GBSA, with optional molecular dynamics for protein complexes.|MolClaw|MIT|
 |[molclaw-protein-ligand-mmpbsa](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-ligand-mmpbsa/SKILL.md)|Execution-ready protein-ligand MM/GB(PB)SA workflow with explicit MCP handoffs and optional analysis.|MolClaw|MIT|
+|[molclaw-protein-protein-mmpbsa](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-protein-mmpbsa/SKILL.md)|Estimate protein–protein binding free energy from molecular dynamics using MM/PBSA or MM/GBSA.|MolClaw|MIT|
 
 </details>
 
 <details>
-<summary><strong>Force fields</strong> (10)</summary>
+<summary><strong>Force fields</strong> (6)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[antechamber](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/antechamber/SKILL.md)|A command-line tool in AmberTools for preparing small molecules or non-standard residues within GAFF/AMBER-compatible chemical space for molecular mechanics simulations, by automating atom/bond typing, charge generation or import.|Computational Chemistry|LGPL-3.0-or-later|
 |[cupotential-benchmark](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-benchmark/SKILL.md)|Benchmark cuPotential against stock OpenMM on a user's molecular system while checking accuracy and matching simulation settings.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[cupotential-custom-potentials](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-custom-potentials/SKILL.md)|Build and validate cuPotential custom pair potentials through its OpenMM expression API, including WCA, LJ fusion, soft-core interactions and live globals.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[cupotential-openmm](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-openmm/SKILL.md)|Adapt an OpenMM simulation to cuPotential, run NVT or NPT, and save or resume checkpoints while preserving the supplied force field and simulation settings.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[cupotential-validate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-validate/SKILL.md)|Investigate cuPotential energy or force differences, validate a converted simulation, and assess numerical or physical simulation failures.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[custom-forces-integrators](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/custom-forces-integrators/SKILL.md) ↗|Review OpenMM custom forces integrators for molecular simulations.|OpenMM · AREX|Mixed|
-|[development-extensions](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/development-extensions/SKILL.md) ↗|Review OpenMM development extensions for molecular simulations.|OpenMM · AREX|Mixed|
 |[force-fields-modeling](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/force-fields-modeling/SKILL.md) ↗|Review OpenMM force fields modeling for molecular simulations.|OpenMM · AREX|Mixed|
-|[packmol-generate-mixture](third_party/jinzhezenggroup/computational-chemistry-agent-skills/data-processing/packmol-generate-mixture/SKILL.md)|A tool for generating initial packed molecular configurations (XYZ format) from single-molecule structures by calculating box dimensions, writing input scripts, and executing Packmol.|Computational Chemistry|LGPL-3.0-or-later|
-|[platforms-performance](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/platforms-performance/SKILL.md) ↗|Review OpenMM platforms performance for molecular simulations.|OpenMM · AREX|Mixed|
 
 </details>
 
 <details>
-<summary><strong>Quantum chemistry &amp; materials</strong> (57)</summary>
+<summary><strong>Quantum chemistry &amp; materials</strong> (56)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -1895,7 +1990,6 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[electronic](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dftbplus/electronic/SKILL.md)|Prepare DFTB+ electronic-analysis task inputs based on prior ground-state context.|Computational Chemistry / dftbplus|LGPL-3.0-or-later|
 |[gjf-flux](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/gjf-flux/SKILL.md)|Assemble and extract Gaussian .gjf input file sections (directives, route, title, molecule blocks, appendices) and build single- or multi-step Link1 jobs from modular component files.|Computational Chemistry|LGPL-3.0-or-later|
 |[gpaw](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-calculators/gpaw/SKILL.md)|Configure ASE GPAW calculator adapter settings for ASE workflows.|Computational Chemistry|MIT|
-|[mace](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-calculators/mace/SKILL.md)|Configure ASE MACE calculator adapter settings for ASE workflows.|Computational Chemistry|MIT|
 |[neb](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-workflows/neb/SKILL.md)|Prepare ASE NEB workflow tasks with backend-agnostic controls.|Computational Chemistry|MIT|
 |[phonopy](third_party/jinzhezenggroup/computational-chemistry-agent-skills/analysis/phonopy/SKILL.md)|General phonon-workflow skill built around phonopy, independent of force backend.|Computational Chemistry|LGPL-3.0-or-later|
 |[pycalphad](third_party/K-Dense-AI/scientific-agent-skills/skills/pycalphad/SKILL.md)|Computes finite-temperature CALPHAD equilibria, phase fractions, and phase compositions from thermodynamic TDB databases using pycalphad.|K-Dense AI|MIT|
@@ -1934,21 +2028,29 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Machine learning potentials</strong> (11)</summary>
+<summary><strong>Machine learning potentials</strong> (7)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[deepmd-finetune-dpa3](third_party/jinzhezenggroup/computational-chemistry-agent-skills/machine-learning-potentials/deepmd-finetune-dpa3/SKILL.md)|Fine-tune a DPA3 model in DeePMD-kit using the PyTorch backend.|Computational Chemistry|LGPL-3.0-or-later|
 |[deepmd-python-inference](third_party/jinzhezenggroup/computational-chemistry-agent-skills/machine-learning-potentials/deepmd-python-inference/SKILL.md)|Run Python inference with DeePMD-kit models using the DeepPot API.|Computational Chemistry|LGPL-3.0-or-later|
 |[deepmd-train](third_party/jinzhezenggroup/computational-chemistry-agent-skills/machine-learning-potentials/deepmd-train/SKILL.md)|Train DeePMD-kit models with progressive disclosure.|Computational Chemistry|LGPL-3.0-or-later|
-|[dpdata-cli](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdata-cli/SKILL.md)|Convert and manipulate atomic simulation data formats using dpdata CLI.|Computational Chemistry|LGPL-3.0|
 |[dpdata-driver](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdata-driver/SKILL.md)|Use dpdata Python Driver plugins to label systems (energies/forces/virials) via System.predict(), list available drivers, and build Driver objects (ase/deepmd/gaussian/sqm/hybrid).|Computational Chemistry|LGPL-3.0-or-later|
 |[dpdata-minimizer](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdata-minimizer/SKILL.md)|Minimize geometries with dpdata minimizer plugins via System.minimize(), including how minimizers relate to drivers (ASEMinimizer needs a dpdata Driver) and how to list supported minimizers (ase/sqm).|Computational Chemistry|LGPL-3.0|
-|[dpdisp-submit](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdisp-submit/SKILL.md)|Run Shell commands as computational jobs, on local machines or HPC clusters, through Shell, Slurm, PBS, LSF, Bohrium, etc.|Computational Chemistry|LGPL-3.0-or-later|
 |[dpgen-simplify](third_party/jinzhezenggroup/computational-chemistry-agent-skills/machine-learning-potentials/dpgen-simplify/SKILL.md)|Prepare, explain, validate, and run DP-GEN simplify workflows for reducing repeated or redundant DeepMD datasets.|Computational Chemistry|LGPL-3.0-or-later|
-|[lammps-deepmd](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/lammps-deepmd/SKILL.md)|A tool and knowledge base for running molecular dynamics (MD) simulations in LAMMPS with the DeePMD-kit plugin.|Computational Chemistry|LGPL-3.0-or-later|
-|[lammps-reaxff](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/lammps-reaxff/SKILL.md)|Run reactive molecular dynamics simulations in LAMMPS with the ReaxFF potential, including preparing input scripts (pair_style reaxff + fix qeq/reaxff), mapping LAMMPS atom types to elements via pair_coeff.|Computational Chemistry|LGPL-3.0-or-later|
-|[reacnetgenerator](third_party/jinzhezenggroup/computational-chemistry-agent-skills/analysis/reacnetgenerator/SKILL.md)|Run ReacNetGenerator on reactive MD trajectories to generate reaction networks and reports.|Computational Chemistry|LGPL-3.0-or-later|
+|[mace](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-calculators/mace/SKILL.md)|Configure the MACE machine-learned interatomic potential as an ASE calculator.|Computational Chemistry|MIT|
+
+</details>
+
+<details>
+<summary><strong>Protein conformational ensembles</strong> (4)</summary>
+
+|Name|Function|Source|License|
+|---|---|---|---|
+|[alphaflow-ensemble](third_party/devxia/pie-protein-design-skills/skills/alphaflow-ensemble/SKILL.md)|Sample alternative protein conformations with the AlphaFlow or ESMFlow generative models.|PIE Protein Design|MIT|
+|[bioemu-ensemble](third_party/devxia/pie-protein-design-skills/skills/bioemu-ensemble/SKILL.md)|Sample a protein’s equilibrium conformational ensemble directly from its sequence with BioEmu.|PIE Protein Design|MIT|
+|[bioemu-sample](third_party/matsunagalab/mdclaw/skills/bioemu-sample/SKILL.md)|Sample monomer conformations with BioEmu as possible starting structures for a separate MD study.|MDClaw|MIT|
+|[molclaw-run-bioemu](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-run-bioemu/SKILL.md)|Sample conformations from a protein sequence with BioEmu and extract structures for analysis.|MolClaw|MIT|
 
 </details>
 
@@ -1997,7 +2099,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Clinical trials</strong> (14)</summary>
+<summary><strong>Clinical trials</strong> (15)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -2009,6 +2111,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[clinicaltrials](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/clinicaltrials/SKILL.md)|Search the ClinicalTrials.gov registry through its version 2 REST API for interventional and observational studies, their phases, enrolment, endpoints, sponsors, and posted results.|K-Dense · Drug Discovery|MIT|
 |[clinicaltrials-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/clinicaltrials-skill/SKILL.md) ↗|Find trial registrations and outcomes in clinicaltrials.|Life Sciences Research|Unspecified|
 |[clinicaltrials-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/clinicaltrials-skill/SKILL.md) ↗|Find trial registrations and outcomes in clinicaltrials.|Life Sciences Databases|Provider terms|
+|[dose-response](third_party/RConsortium/pharma-skills/dose-response/SKILL.md)|Analyze clinical dose–response data by ANOVA or ANCOVA using the trial analysis specification.|R Consortium|MIT|
 |[edc-data-validation](third_party/awslabs/hcls-agent-skills/skills/edc-data-validation/SKILL.md)|Generate code for EDC export validation, clinical data range checks, cross-form consistency checks, SDTM structure validation, controlled terminology verification, and define.xml generation.|AWS HCLS|MIT-0|
 |[gsdose](third_party/RConsortium/pharma-skills/gsdose/SKILL.md)|Design and analyze inferentially seamless phase 2/3 adaptive trials with dose selection in the phase 2 part, multi-arm multi-stage (MAMS) group sequential designs for oncology survival endpoints.|R Consortium|MIT|
 |[paperclip](third_party/K-Dense-AI/scientific-agent-skills/skills/paperclip/SKILL.md)|Searches and reads biomedical papers, FDA/PMDA/EMA documents, clinical trials, and protein records with the GXL Paperclip CLI and Python SDK.|K-Dense AI|MIT|
@@ -2162,7 +2265,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 ## Research methods
 
 <details>
-<summary><strong>Datasets &amp; ontologies</strong> (24)</summary>
+<summary><strong>Datasets &amp; ontologies</strong> (27)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -2186,8 +2289,11 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[ncbi-entrez-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/ncbi-entrez-skill/SKILL.md) ↗|Find research data and identifiers in ncbi-entrez.|Life Sciences Databases|Provider terms|
 |[ncbi-entrez-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/ncbi-entrez-skill/SKILL.md) ↗|Find research data and identifiers in ncbi-entrez.|Life Sciences Literature|Provider terms|
 |[ontology-term-resolution](third_party/K-Dense-AI/scientific-agent-skills/skills/ontology-term-resolution/SKILL.md)|Resolves free-text scientific labels to ontology term IDs and validates existing CURIEs against the EBI Ontology Lookup Service (OLS4).|K-Dense AI|MIT|
+|[pytdc](third_party/K-Dense-AI/scientific-agent-skills/skills/pytdc/SKILL.md)|Access Therapeutics Data Commons datasets and compare models with task-specific splits and evaluation metrics.|K-Dense AI|MIT|
+|[pytdc](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/pytdc/SKILL.md)|Access Therapeutics Data Commons datasets and compare models with task-specific splits and evaluation metrics.|K-Dense · Drug Discovery|MIT|
 |[roda-open-data](third_party/awslabs/hcls-agent-skills/skills/roda-open-data/SKILL.md)|Search, filter, and inspect public datasets in the Registry of Open Data on AWS (RODA), including life-sciences, genomics, imaging, and health collections, and preview what is inside a public S3 bucket.|AWS HCLS|MIT-0|
 |[rxnorm-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/drug_ontology/rxnorm/SKILL.md) ↗|Find research data and identifiers in rxnorm.|DrugClaw|Unspecified|
+|[tiledbvcf](third_party/K-Dense-AI/scientific-agent-skills/skills/tiledbvcf/SKILL.md)|Store and query existing variant calls in TileDB-VCF.|K-Dense AI|MIT|
 |[tooluniverse-bioinformatics-resource-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-bioinformatics-resource-discovery/SKILL.md)|Discover which bioinformatics software tool, biomedical REST API, R/Bioconductor package, CRAN package, or training material exists for a task, before writing analysis code or building a pipeline.|ToolUniverse|Apache-2.0|
 |[tooluniverse-dataset-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-dataset-discovery/SKILL.md)|Find and evaluate research datasets for any scientific question.|ToolUniverse|Apache-2.0|
 
@@ -2204,7 +2310,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[design-ngs-analysis](https://openai.com/business/plugins/ngs-analysis-workbench/) ↗|Plan a sequencing analysis around available files and a research question.|NGS Analysis Workbench|Provider terms|
 |[dnanexus-integration](third_party/K-Dense-AI/scientific-agent-skills/skills/dnanexus-integration/SKILL.md)|Builds and operates reproducible genomics workloads on DNAnexus with the dx CLI, dxpy, apps/applets, native workflows, dxCompiler, and Nextflow.|K-Dense AI|MIT|
 |[flow-bio](third_party/ClawBio/ClawBio/skills/flow-bio/SKILL.md)|Flow.bio API bridge — authenticate, browse pipelines/samples/projects, search, upload data, launch pipeline executions, and check run status on any Flow instance.|ClawBio|MIT|
-|[galaxy-bridge](third_party/ClawBio/ClawBio/skills/galaxy-bridge/SKILL.md)|Galaxy tool discovery, intelligent recommendation, and execution — 8,000+ bioinformatics tools from usegalaxy.org with multi-signal scoring and workflow suggestions|ClawBio|MIT|
+|[galaxy-bridge](third_party/ClawBio/ClawBio/skills/galaxy-bridge/SKILL.md)|Find Galaxy tools and workflows for a stated analysis task.|ClawBio|MIT|
 |[illumina-bridge](third_party/ClawBio/ClawBio/skills/illumina-bridge/SKILL.md)|Import DRAGEN-exported Illumina result bundles into ClawBio for local tertiary analysis and downstream routing.|ClawBio|MIT|
 |[latchbio-integration](third_party/K-Dense-AI/scientific-agent-skills/skills/latchbio-integration/SKILL.md)|Builds, registers, debugs, and operates bioinformatics workflows on Latch using the Python SDK, CLI, Latch Data and Registry, Nextflow, Snakemake, programmatic execution, and Latch MCP.|K-Dense AI|MIT|
 |[next-steps](third_party/devxia/pie-protein-design-skills/skills/next-steps/SKILL.md)|Decide what command to run next at any point in the protein design pipeline based on completed stages and current outputs|PIE Protein Design|MIT|
@@ -2213,10 +2319,10 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[ngs-analysis-router](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-analysis-router/SKILL.md) ↗|Review analysis router for sequencing studies.|NGS Analysis|Unspecified|
 |[ngs-analysis-workbench](https://openai.com/business/plugins/ngs-analysis-workbench/) ↗|Navigate sequencing data, analyses and results in the NGS workbench.|NGS Analysis Workbench|Provider terms|
 |[periodic-summary](third_party/devxia/pie-protein-design-skills/skills/periodic-summary/SKILL.md)|Guide users on setting up periodic progress summaries for protein design pipelines with artifact counts, quality metrics, and notifications|PIE Protein Design|MIT|
-|[polars-bio](third_party/K-Dense-AI/scientific-agent-skills/skills/polars-bio/SKILL.md)|Performs genomic interval overlap, nearest, merge, coverage, complement and subtraction on Polars DataFrames, and reads or writes BED, VCF, BCF, BAM, CRAM, GFF, GTF, FASTA and FASTQ data.|K-Dense AI|Apache-2.0|
-|[polars-bio](third_party/ClawBio/ClawBio/skills/polars-bio/SKILL.md)|Fast genomic interval operations (overlap, nearest, merge, coverage, cluster, complement, subtract, count-overlaps), multi-format bioinformatics I/O, DataFusion SQL, and pileup on Polars DataFrames via polars-bio.|ClawBio|Apache-2.0|
 |[quickstart-guide](third_party/devxia/pie-protein-design-skills/skills/quickstart-guide/SKILL.md)|Zero-to-first-design quick start guide — the fastest way to go from nothing to your first protein design|PIE Protein Design|MIT|
 |[repro-enforcer](third_party/ClawBio/ClawBio/skills/repro-enforcer/SKILL.md)|Export any bioinformatics analysis as a reproducible bundle with Conda environment, Singularity container definition, and Nextflow pipeline.|ClawBio|MIT|
+|[rfd4-proteina-campaign](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-campaign/SKILL.md)|Track the provenance of designs, predictions and metrics across RFD4-Proteina runs.|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
+|[rfd4-proteina-package](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-package/SKILL.md)|Use when packaging selected RFD4-Proteina designs, aligned refolds, measured metrics, and filters into a shareable TAR.|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
 |[run-ngs-analysis](https://openai.com/business/plugins/ngs-analysis-workbench/) ↗|Manage an existing sequencing analysis and track its results.|NGS Analysis Workbench|Provider terms|
 |[tooluniverse-data-wrangling](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-data-wrangling/SKILL.md)|Universal data access patterns for downloading and parsing scientific data when ToolUniverse tools don't cover the source, only return metadata, or you need bulk records.|ToolUniverse|Apache-2.0|
 |[tooluniverse-nfcore-pipelines](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-nfcore-pipelines/SKILL.md)|Run real end-to-end bioinformatics pipelines (nf-core rnaseq, sarek, atacseq) via Nextflow + Docker/Singularity, for raw FASTQ/BAM data — either local files or public GEO/SRA datasets.|ToolUniverse|Apache-2.0|
@@ -2254,13 +2360,13 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |Name|Function|Source|License|
 |---|---|---|---|
 |[aeon](third_party/K-Dense-AI/scientific-agent-skills/skills/aeon/SKILL.md)|Analyze, classify and forecast time series.|K-Dense AI|BSD-3-Clause|
-|[arbor](third_party/K-Dense-AI/scientific-agent-skills/skills/arbor/SKILL.md)|Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training, agent harnesses, data synthesis and benchmark optimization.|K-Dense AI|MIT|
+|[arbor](third_party/K-Dense-AI/scientific-agent-skills/skills/arbor/SKILL.md)|Compare successive research hypotheses with Arbor’s hypothesis tree and repeatable evaluations.|K-Dense AI|MIT|
 |[cuequivariance](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cuequivariance/SKILL.md)|Use when defining cuEquivariance groups and irreps, building equivariant tensor products, or validating segmented polynomials with NumPy.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[cuequivariance-jax](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cuequivariance-jax/SKILL.md)|Use when writing or debugging cuEquivariance JAX polynomials, irrep dictionaries, Flax NNX layers, or CPU/CUDA execution and layouts.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[cuequivariance-torch](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cuequivariance-torch/SKILL.md)|Use when building or debugging cuEquivariance PyTorch tensor products or equivariant GNNs, especially CPU references, layouts, indexing, and gradients.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[geomaster](third_party/K-Dense-AI/scientific-agent-skills/skills/geomaster/SKILL.md)|Supports geospatial research workflows for remote sensing, vector and raster GIS, spatial statistics, terrain and network analysis, and machine learning for Earth observation.|K-Dense AI|MIT|
 |[ml-researcher](third_party/awslabs/hcls-agent-skills/skills/ml-researcher/SKILL.md)|Reason about ML experiment design for healthcare and life sciences data.|AWS HCLS|MIT-0|
-|[protenix-training](third_party/devxia/pie-protein-design-skills/skills/protenix-training/SKILL.md)|Fine-tuning and training Protenix models — the only open-source AlphaFold3 reproduction with full training support|PIE Protein Design|MIT|
+|[protenix-training](third_party/devxia/pie-protein-design-skills/skills/protenix-training/SKILL.md)|Train or fine-tune Protenix structure prediction models.|PIE Protein Design|MIT|
 |[pufferlib](third_party/K-Dense-AI/scientific-agent-skills/skills/pufferlib/SKILL.md)|Version-aware guidance for PufferLib reinforcement-learning environments, vectorization, policies, PuffeRL training, evaluation, and safe checkpoint review.|K-Dense AI|MIT|
 |[pymoo](third_party/K-Dense-AI/scientific-agent-skills/skills/pymoo/SKILL.md)|Solves and validates single-, multi-, and many-objective optimization with pymoo, including NSGA-II, NSGA-III, MOEA/D, constraints, Pareto approximations, reference directions, and ZDT/DTLZ benchmarks for engineering and research problems.|K-Dense AI|Apache-2.0|
 |[pytorch-lightning](third_party/K-Dense-AI/scientific-agent-skills/skills/pytorch-lightning/SKILL.md)|Deep learning framework (PyTorch Lightning / lightning package).|K-Dense AI|Apache-2.0|
@@ -2276,7 +2382,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Compute &amp; deployment</strong> (100)</summary>
+<summary><strong>Compute &amp; deployment</strong> (103)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -2289,15 +2395,18 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[config-management](third_party/devxia/pie-protein-design-skills/skills/config-management/SKILL.md)|Manage plugin configuration through natural language|PIE Protein Design|MIT|
 |[credentials](third_party/google-deepmind/science-skills/skills/credentials/SKILL.md)|Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol.|DeepMind Science|Apache-2.0|
 |[cupotential-install](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-install/SKILL.md)|Install cuPotential's OpenMM plugin in a selected Python environment, verify CUDA execution, and diagnose driver, package, or shared-library loading problems.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[dpdisp-submit](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdisp-submit/SKILL.md)|Submit and track computational jobs on local machines and compute clusters.|Computational Chemistry|LGPL-3.0-or-later|
 |[error-recovery](third_party/devxia/pie-protein-design-skills/skills/error-recovery/SKILL.md)|Recover from failed protein design pipeline jobs and common errors without restarting the entire workflow|PIE Protein Design|MIT|
 |[get-available-resources](third_party/K-Dense-AI/scientific-agent-skills/skills/get-available-resources/SKILL.md)|Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or before a clearly resource-sensitive local workload.|K-Dense AI|MIT|
 |[host-and-share-remote-tool](third_party/mims-harvard/ToolUniverse/skills/host-and-share-remote-tool/SKILL.md)|Host, validate, and privately share a user's own model, Python function, workflow, or existing Streamable HTTP MCP endpoint through ToolUniverse Platform.|ToolUniverse|Apache-2.0|
 |[hpc-run](third_party/matsunagalab/mdclaw/skills/hpc-run/SKILL.md)|SLURM-based HPC submission for MDClaw workflow nodes.|MDClaw|MIT|
 |[install-guide](third_party/devxia/pie-protein-design-skills/skills/install-guide/SKILL.md)|Step-by-step installation guide for third-party protein design tools|PIE Protein Design|MIT|
+|[kermt-monitor](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-monitor/SKILL.md)|Monitor the status of KERMT pretraining and fine-tuning jobs.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[kermt-setup](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-setup/SKILL.md)|Bootstrap the KERMT agent environment — verify host docker + nvidia-container-toolkit, build the kermt:latest image from the repo's Dockerfile if it doesn't yet exist, and run a GPU smoke test inside the container.|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[modal](third_party/K-Dense-AI/scientific-agent-skills/skills/modal/SKILL.md)|Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs.|K-Dense AI|Apache-2.0|
 |[ngs-runtime-env](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-runtime-env/SKILL.md) ↗|Review runtime env for sequencing studies.|NGS Analysis|Unspecified|
 |[optimize-for-gpu](third_party/K-Dense-AI/scientific-agent-skills/skills/optimize-for-gpu/SKILL.md)|GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct and faster.|K-Dense AI|MIT|
+|[platforms-performance](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/platforms-performance/SKILL.md) ↗|Compare OpenMM compute platforms and simulation performance.|OpenMM · AREX|Mixed|
 |[pyrosetta-setup](third_party/ekko8600/enzyme_design_harness/src/enzyme_core/skills/utilities/pyrosetta-setup/SKILL.md)|Set up PyRosetta, check initialization and diagnose runtime or license issues.|Enzyme Design Harness|Apache-2.0|
 |[research-router-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/research-router-skill/SKILL.md) ↗|Identify the relevant database for a life sciences research question.|Life Sciences Research|Unspecified|
 |[rfd4-proteina-setup](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-setup/SKILL.md)|Use when installing or troubleshooting the RFD4-Proteina runtime, checkpoints, data paths, or GPU preflight.|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
@@ -2437,12 +2546,13 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Writing &amp; peer review</strong> (19)</summary>
+<summary><strong>Writing &amp; peer review</strong> (20)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[hypogenic](third_party/K-Dense-AI/scientific-agent-skills/skills/hypogenic/SKILL.md)|Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted hypothesis generation from labeled text datasets.|K-Dense AI|MIT|
 |[hypothesis-generation](third_party/K-Dense-AI/scientific-agent-skills/skills/hypothesis-generation/SKILL.md)|Formulates evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational claims, discriminating predictions, measurements, and preregistration-ready analysis plans.|K-Dense AI|MIT|
+|[md-report](third_party/matsunagalab/mdclaw/skills/md-report/SKILL.md)|Summarize existing MDClaw results, document calculation history and prepare methods or data deposits.|MDClaw|MIT|
 |[nature_polishing](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/nature_polishing/SKILL.md) ↗|Edit English research prose and improve transitions.|VenusFactory2|VenusFactory NC|
 |[nature_writing](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/nature_writing/SKILL.md) ↗|Organize results and discussion for a scientific manuscript.|VenusFactory2|VenusFactory NC|
 |[paper-narrative](third_party/HughYau/AcademicForge/skills/claude-science/paper-narrative/SKILL.md)|Judge and reshape the STORY a paper's figures tell.|AcademicForge|Apache-2.0|
@@ -2464,7 +2574,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Figures &amp; reporting</strong> (16)</summary>
+<summary><strong>Figures &amp; reporting</strong> (17)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -2484,6 +2594,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[scientific-visualization](third_party/HughYau/AcademicForge/skills/scientific-visualization/SKILL.md)|Prepare scientific figures and check typography, colors and export settings.|AcademicForge|MIT|
 |[seaborn](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/seaborn/SKILL.md) ↗|Use seaborn to explore figures &amp; reporting.|VenusFactory2|VenusFactory NC|
 |[seaborn](third_party/K-Dense-AI/scientific-agent-skills/skills/seaborn/SKILL.md)|Plot statistical distributions and relationships in Python.|K-Dense AI|BSD-3-Clause|
+|[spectrum-atlas](third_party/ESRShbb/MedChemSkills/skills/spectrum-atlas/SKILL.md)|Compile reviewed spectroscopy and chromatography images into an editable Word atlas.|MedChemSkills|MIT|
 
 </details>
 
@@ -2526,7 +2637,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Data processing</strong> (18)</summary>
+<summary><strong>Data processing</strong> (19)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -2538,6 +2649,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[data-context-extractor](third_party/anthropics/knowledge-work-plugins/data/skills/data-context-extractor/SKILL.md)|Generate or improve a company-specific data analysis skill by extracting tribal knowledge from analysts.|Anthropic|Apache-2.0|
 |[data-extractor](third_party/ClawBio/ClawBio/skills/data-extractor/SKILL.md)|Extract numerical data from scientific figure images using Claude vision + OpenCV calibration.|ClawBio|MIT|
 |[data-visualization](third_party/anthropics/knowledge-work-plugins/data/skills/data-visualization/SKILL.md)|Create effective data visualizations with Python (matplotlib, seaborn, plotly).|Anthropic|Apache-2.0|
+|[dpdata-cli](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdata-cli/SKILL.md)|Convert atomic simulation data between file formats with dpdata.|Computational Chemistry|LGPL-3.0|
 |[explore-data](third_party/anthropics/knowledge-work-plugins/data/skills/explore-data/SKILL.md)|Profile and explore a dataset to understand its shape, quality, and patterns.|Anthropic|Apache-2.0|
 |[matlab](third_party/K-Dense-AI/scientific-agent-skills/skills/matlab/SKILL.md)|Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows.|K-Dense AI|MIT|
 |[polars](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/polars/SKILL.md) ↗|Query and transform tabular data in Polars.|K-Dense AI|Per entry|
@@ -2749,7 +2861,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Software engineering</strong> (72)</summary>
+<summary><strong>Software engineering</strong> (73)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -2776,6 +2888,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[debug-zoom-integration](third_party/anthropics/knowledge-work-plugins/partner-built/zoom-plugin/skills/debug-zoom-integration/SKILL.md)|Debug broken Zoom implementations quickly.|Anthropic|MIT|
 |[deploy-checklist](third_party/anthropics/knowledge-work-plugins/engineering/skills/deploy-checklist/SKILL.md)|Pre-deployment verification checklist.|Anthropic|Apache-2.0|
 |[design-mcp-workflow](third_party/anthropics/knowledge-work-plugins/partner-built/zoom-plugin/skills/design-mcp-workflow/SKILL.md)|Design a Zoom MCP workflow for Claude.|Anthropic|MIT|
+|[development-extensions](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/development-extensions/SKILL.md) ↗|Review extension development for OpenMM molecular simulations.|OpenMM · AREX|Mixed|
 |[documentation](third_party/anthropics/knowledge-work-plugins/engineering/skills/documentation/SKILL.md)|Write and maintain technical documentation.|Anthropic|Apache-2.0|
 |[incident-response](third_party/anthropics/knowledge-work-plugins/engineering/skills/incident-response/SKILL.md)|Run an incident response workflow — triage, communicate, and write postmortem.|Anthropic|Apache-2.0|
 |[meeting-sdk/linux](third_party/anthropics/knowledge-work-plugins/partner-built/zoom-plugin/skills/meeting-sdk/linux/SKILL.md)|Zoom Meeting SDK for Linux - C++ headless meeting bots with raw audio/video access, transcription, recording, and AI integration for server-side automation|Anthropic|MIT|
@@ -3027,12 +3140,11 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Other fields</strong> (16)</summary>
+<summary><strong>Other fields</strong> (15)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
 |[astropy](third_party/K-Dense-AI/scientific-agent-skills/skills/astropy/SKILL.md)|Work with astronomical data, coordinates, units and time.|K-Dense AI|BSD-3-Clause|
-|[cantera](third_party/K-Dense-AI/scientific-agent-skills/skills/cantera/SKILL.md)|Runs Cantera homogeneous chemical reactors and evaluates ignition delay with mechanism provenance, conservation checks, and numerical refinement.|K-Dense AI|MIT|
 |[cirq](third_party/K-Dense-AI/scientific-agent-skills/skills/cirq/SKILL.md)|Google quantum computing framework.|K-Dense AI|Apache-2.0|
 |[consciousness-council](third_party/K-Dense-AI/scientific-agent-skills/skills/consciousness-council/SKILL.md)|Structures a multi-perspective council exercise for decisions, research trade-offs, and creative challenges.|K-Dense AI|MIT|
 |[dhdna-profiler](third_party/K-Dense-AI/scientific-agent-skills/skills/dhdna-profiler/SKILL.md)|Applies the DHDNA framework as an exploratory rubric for reasoning and writing patterns in supplied text.|K-Dense AI|MIT|

@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文** · [搜索全部条目](https://llm4bio.github.io/skills/?group=all) · [多肽指南](PEPTIDES.zh-CN.md) · [来源与许可](THIRD_PARTY_NOTICES.md)
 
-按研究任务查找生物信息学、蛋白质科学和药物研发技能。下方列出 **1,398 条科研记录**，涵盖 16 个研究方向，另有 **501 条通用工具记录**，共 1,899 条。
+按研究任务查找生物信息学、蛋白质科学和药物研发技能。下方列出 **1,397 条科研记录**，涵盖 16 个研究方向，另有 **502 条通用工具记录**，共 1,899 条。
 
 [GitHub Star 分类排行榜](https://llm4bio.github.io/skills/?group=all&rank=stars) · [蛋白设计](https://llm4bio.github.io/skills/?group=design&rank=stars) · [Binder 设计](https://llm4bio.github.io/skills/?tag=bind&rank=stars) · [多肽化学信息学](https://llm4bio.github.io/skills/?group=peptides&rank=stars)
 
@@ -14,24 +14,24 @@
 
 | 结构与序列 | 全部相关条目 | 蛋白设计 | 全部相关条目 |
 | --- | ---: | --- | ---: |
-| [蛋白结构预测](#task-fold) | [34](https://llm4bio.github.io/skills/?tag=fold) | [抗体设计](#task-ab) | [16](https://llm4bio.github.io/skills/?tag=ab) |
-| [复合物结构预测](#task-cofold) | [21](https://llm4bio.github.io/skills/?tag=cofold) | [多肽设计](#task-pep) | [32](https://llm4bio.github.io/skills/?tag=pep) |
-| [结构相似性搜索](#task-search) | [5](https://llm4bio.github.io/skills/?tag=search) | [酶设计](#task-enz) | [10](https://llm4bio.github.io/skills/?tag=enz) |
-| [MSA 多序列比对](#task-msa) | [16](https://llm4bio.github.io/skills/?tag=msa) | [Binder 设计](#task-bind) | [55](https://llm4bio.github.io/skills/?tag=bind) |
+| [单链蛋白结构预测](#task-fold) | [30](https://llm4bio.github.io/skills/?tag=fold) | [抗体设计](#task-ab) | [14](https://llm4bio.github.io/skills/?tag=ab) |
+| [复合物结构预测](#task-cofold) | [26](https://llm4bio.github.io/skills/?tag=cofold) | [多肽设计](#task-pep) | [32](https://llm4bio.github.io/skills/?tag=pep) |
+| [结构相似性搜索](#task-search) | [5](https://llm4bio.github.io/skills/?tag=search) | [酶设计](#task-enz) | [7](https://llm4bio.github.io/skills/?tag=enz) |
+| [MSA 多序列比对](#task-msa) | [16](https://llm4bio.github.io/skills/?tag=msa) | [Binder 设计](#task-bind) | [51](https://llm4bio.github.io/skills/?tag=bind) |
 
 点击任务名跳到下方表格。点击数字可查看含关联用途的全部条目，例如多肽设计也包含设计结果分析工具。
 
 ## 按研究方向浏览
 
-[结构生物学](#area-structure) (121) · [蛋白设计](#area-design) (93) · [蛋白质与序列](#area-proteins) (61) · [多肽化学信息学](#area-peptides) (86)
+[结构生物学](#area-structure) (120) · [蛋白设计](#area-design) (98) · [蛋白质与序列](#area-proteins) (54) · [多肽化学信息学](#area-peptides) (86)
 
-[测序与基因组](#area-genomics) (69) · [遗传与群体进化](#area-genetics) (69) · [转录与表观组](#area-transcriptomics) (57) · [单细胞与空间组](#area-cells) (29)
+[测序与基因组](#area-genomics) (72) · [遗传与群体进化](#area-genetics) (69) · [转录与表观组](#area-transcriptomics) (55) · [单细胞与空间组](#area-cells) (29)
 
-[蛋白组与代谢组](#area-omics) (30) · [微生物与生态](#area-ecology) (16) · [系统与功能生物学](#area-systems) (55) · [药物发现与药化](#area-discovery) (244)
+[蛋白组与代谢组](#area-omics) (29) · [微生物与生态](#area-ecology) (16) · [系统与功能生物学](#area-systems) (57) · [药物发现与药化](#area-discovery) (243)
 
-[分子模拟与计算化学](#area-chemistry) (111) · [疾病与临床转化](#area-clinical) (76) · [成像与神经科学](#area-imaging) (19) · [数据与研究方法](#area-methods) (262)
+[分子模拟与计算化学](#area-chemistry) (103) · [疾病与临床转化](#area-clinical) (77) · [成像与神经科学](#area-imaging) (19) · [数据与研究方法](#area-methods) (270)
 
-[通用与其他工具](#area-tools) (501) · [使用方法](#使用方法) · [许可与再分发](#许可与再分发) · [目录数据](directory.json)
+[通用与其他工具](#area-tools) (502) · [使用方法](#使用方法) · [许可与再分发](#许可与再分发) · [目录数据](directory.json)
 
 每条记录按一项主要用途归档一次。展开任务可查看名称、功能、来源和许可。同名条目可通过来源或软件环境区分。
 
@@ -42,21 +42,23 @@
 <a name="task-fold"></a>
 
 <details open>
-<summary><strong>蛋白结构预测</strong> (12)</summary>
+<summary><strong>单链蛋白结构预测</strong> (14)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[alphafold](third_party/adaptyvbio/protein-design-skills/skills/alphafold/SKILL.md)|使用 AlphaFold2 预测结构，检查设计序列能否折叠成目标构象。|Proteinbase|MIT|
+|[alphafold](third_party/adaptyvbio/protein-design-skills/skills/alphafold/SKILL.md)|使用 AlphaFold 2 预测单链结构，使用 AlphaFold-Multimer 预测多链复合物，并检查模型与界面置信度。|Proteinbase|MIT|
+|[boltz-predict](third_party/matsunagalab/mdclaw/skills/boltz-predict/SKILL.md)|用 Boltz-2 预测单体、多聚体或配体复合物结构，也可估算蛋白与配体的结合亲和力。|MDClaw|MIT|
+|[boltz2-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/boltz2-nim/SKILL.md)|使用 Boltz-2 NIM 预测单体蛋白或分子复合物结构，并估算蛋白与小分子的结合亲和力。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[colabfold-alternative](third_party/devxia/pie-protein-design-skills/skills/colabfold-alternative/SKILL.md)|使用 ColabFold 快速折叠候选序列，比较结构预测结果。|PIE Protein Design|MIT|
-|[esmfold-validation](third_party/devxia/pie-protein-design-skills/skills/esmfold-validation/SKILL.md)|使用 ESMFold 快速筛查单序列预测结构。|PIE Protein Design|MIT|
-|[esmfold2](third_party/Mistletoe-git/protein-binder-design-skills/skills/esmfold2/SKILL.md)|从受体链和已知伙伴序列准备 ESMFold2 复合物预测任务。|Protein Binder Design|MIT|
+|[esmfold-validation](third_party/devxia/pie-protein-design-skills/skills/esmfold-validation/SKILL.md)|使用 ESMFold 根据单条氨基酸序列预测蛋白质三维结构。|PIE Protein Design|MIT|
 |[modeller-predict](third_party/matsunagalab/mdclaw/skills/modeller-predict/SKILL.md)|利用已知模板进行同源建模，为后续模拟准备蛋白结构。|MDClaw|MIT|
 |[molclaw-esmfold](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-esmfold/SKILL.md)|从单条蛋白质序列快速预测三维结构。|MolClaw|MIT|
 |[omegafold-validation](third_party/devxia/pie-protein-design-skills/skills/omegafold-validation/SKILL.md)|使用 OmegaFold 进行单序列折叠并检查结构一致性。|PIE Protein Design|MIT|
-|[openfold-validation](third_party/devxia/pie-protein-design-skills/skills/openfold-validation/SKILL.md)|通过 OpenFold 独立预测结构，复查候选模型。|PIE Protein Design|MIT|
+|[openfold-validation](third_party/devxia/pie-protein-design-skills/skills/openfold-validation/SKILL.md)|使用 OpenFold3 预测单体蛋白和复合物结构，并比较不同预测模型。|PIE Protein Design|MIT|
 |[openfold2-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/openfold2-nim/SKILL.md)|使用 OpenFold2 预测蛋白单体的三维结构，读取置信度结果。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[protein_structure_pipeline](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/protein_structure_pipeline/SKILL.md) ↗|从序列或 UniProt ID 获取结构，查看 pLDDT、PAE 和三维模型。|VenusFactory2|VenusFactory 非商业|
-|[structure-validation](third_party/devxia/pie-protein-design-skills/skills/structure-validation/SKILL.md)|用 AlphaFold3 或替代模型回折设计结果，评估与目标结构的一致性。|PIE Protein Design|MIT|
+|[struct-predictor](third_party/ClawBio/ClawBio/skills/struct-predictor/SKILL.md)|使用 Boltz-2 或 OpenFold3 预测单链蛋白或多链复合物，并汇总 pLDDT 和 PAE。|ClawBio|MIT|
+|[structure-validation](third_party/devxia/pie-protein-design-skills/skills/structure-validation/SKILL.md)|利用 AlphaFold 3 对比预测的单体或复合物结构与参考结构，并检查置信度。|PIE Protein Design|MIT|
 |[tooluniverse-protein-structure-prediction](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-structure-prediction/SKILL.md)|从序列预测蛋白三维结构，并结合已知结构、置信度与变异信息解读结果。|ToolUniverse|Apache-2.0|
 
 </details>
@@ -64,33 +66,31 @@
 <a name="task-cofold"></a>
 
 <details>
-<summary><strong>复合物结构预测</strong> (16)</summary>
+<summary><strong>复合物结构预测</strong> (14)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[boltz](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/boltz/SKILL.md)|使用 Boltz-2 联合预测蛋白、核酸与配体结构，分析模型置信度和亲和力。|K-Dense · Drug Discovery|MIT|
-|[boltz-predict](third_party/matsunagalab/mdclaw/skills/boltz-predict/SKILL.md)|用 Boltz-2 预测单体、多聚体或蛋白配体复合物，为分子模拟准备结构。|MDClaw|MIT|
-|[boltz-structure-and-binding](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-structure-and-binding/SKILL.md)|对指定复合物进行共折叠，检查结合姿势、界面和预测分数。|Boltz API CLI|MIT|
-|[boltz-validation](third_party/devxia/pie-protein-design-skills/skills/boltz-validation/SKILL.md)|使用 Boltz-1 预测设计序列的结构并复核候选模型。|PIE Protein Design|MIT|
-|[boltz2-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/boltz2-nim/SKILL.md)|使用 NVIDIA Boltz-2 NIM 预测复合物结构及蛋白与配体的结合亲和力。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[boltz2-validation](third_party/devxia/pie-protein-design-skills/skills/boltz2-validation/SKILL.md)|使用 Boltz-2 评估生物分子复合物和候选配体的预测结果。|PIE Protein Design|MIT|
-|[chai](third_party/adaptyvbio/protein-design-skills/skills/chai/SKILL.md)|用 Chai-1 进行生物分子结构预测及复合物共折叠。|Proteinbase|MIT|
+|[boltz](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/boltz/SKILL.md)|用 Boltz-2 预测复合物结构，分别解读结构置信度、结合概率和小分子亲和力预测值。|K-Dense · Drug Discovery|MIT|
+|[boltz-structure-and-binding](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-structure-and-binding/SKILL.md)|用 Boltz 预测给定体系的单体结构、复合物结构或配体结合姿势，解读结合评分。|Boltz API CLI|MIT|
+|[boltz-validation](third_party/devxia/pie-protein-design-skills/skills/boltz-validation/SKILL.md)|使用 Boltz-1 预测蛋白折叠结构，以及包含蛋白质、核酸或小分子的复合物。|PIE Protein Design|MIT|
+|[boltz2-validation](third_party/devxia/pie-protein-design-skills/skills/boltz2-validation/SKILL.md)|使用 Boltz-2 预测复合物结构并估算蛋白与配体的结合亲和力。|PIE Protein Design|MIT|
+|[chai](third_party/adaptyvbio/protein-design-skills/skills/chai/SKILL.md)|使用 Chai-1 预测蛋白质复合物及蛋白与配体的结合结构，检查预测界面。|Proteinbase|MIT|
 |[chai1-validation](third_party/devxia/pie-protein-design-skills/skills/chai1-validation/SKILL.md)|使用 Chai-1 对候选设计做独立的结构验证。|PIE Protein Design|MIT|
+|[esmfold2](third_party/Mistletoe-git/protein-binder-design-skills/skills/esmfold2/SKILL.md)|使用 ESMFold2 根据两条已知蛋白质序列预测复合物，检查坐标和置信度。|Protein Binder Design|MIT|
 |[molclaw-chai1-predict](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-chai1-predict/SKILL.md)|调用 Chai-1 预测指定生物分子体系的三维构象。|MolClaw|MIT|
-|[opendde](third_party/Mistletoe-git/protein-binder-design-skills/skills/opendde/SKILL.md)|为受体与已知伙伴准备 OpenDDE 共折叠脚本，并检查输出。|Protein Binder Design|MIT|
-|[openfold3-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/openfold3-nim/SKILL.md)|通过 NVIDIA OpenFold3 NIM 预测蛋白、核酸和配体等组成的复合物结构。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[proteinbase-boltz](third_party/adaptyvbio/protein-design-skills/skills/boltz/SKILL.md)|使用 Boltz-1 或 Boltz-2 预测生物分子结构和复合物。|Proteinbase|MIT|
-|[protenix](third_party/adaptyvbio/protein-design-skills/skills/protenix/SKILL.md)|用 Protenix 预测全原子复合物并读取模型的置信度指标。|Proteinbase|MIT|
+|[opendde](third_party/Mistletoe-git/protein-binder-design-skills/skills/opendde/SKILL.md)|使用 OpenDDE 预测已知受体与伙伴的复合物结构，检查预测的界面。|Protein Binder Design|MIT|
+|[openfold3-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/openfold3-nim/SKILL.md)|使用 OpenFold3 NIM 预测单体蛋白结构，或包含蛋白质、核酸或配体的复合物结构。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[proteinbase-boltz](third_party/adaptyvbio/protein-design-skills/skills/boltz/SKILL.md)|使用 Boltz-1 或 Boltz-2 预测复合物结构。Boltz-2 的亲和力预测模块还可估算小分子结合强度。|Proteinbase|MIT|
+|[protenix](third_party/adaptyvbio/protein-design-skills/skills/protenix/SKILL.md)|使用 Protenix 预测多蛋白复合物以及蛋白与配体的复合物结构。|Proteinbase|MIT|
 |[protenix-validation](third_party/devxia/pie-protein-design-skills/skills/protenix-validation/SKILL.md)|通过 Protenix 复核候选序列和复合物构象。|PIE Protein Design|MIT|
 |[rosettafold-all-atom](third_party/devxia/pie-protein-design-skills/skills/rosettafold-all-atom/SKILL.md)|使用 RoseTTAFold All-Atom 预测含蛋白和其他分子成分的体系。|PIE Protein Design|MIT|
-|[struct-predictor](third_party/ClawBio/ClawBio/skills/struct-predictor/SKILL.md)|通过 Boltz-2 或 OpenFold3 预测单体及复合物三维结构。|ClawBio|MIT|
 
 </details>
 
 <a name="task-search"></a>
 
 <details>
-<summary><strong>结构相似性搜索</strong> (5)</summary>
+<summary><strong>结构相似性搜索</strong> (4)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -98,21 +98,21 @@
 |[foldseek](third_party/adaptyvbio/protein-design-skills/skills/foldseek/SKILL.md)|在 PDB 或 AlphaFold DB 中搜索与输入结构相似的蛋白，比较折叠与覆盖度。|Proteinbase|MIT|
 |[foldseek-structural-search](third_party/google-deepmind/science-skills/skills/foldseek_structural_search/SKILL.md)|将查询蛋白的三维结构与 PDB、AlphaFold、CATH 等结构库进行比对。|DeepMind Science|Apache-2.0|
 |[foldseek_structural_similarity](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/foldseek_structural_similarity/SKILL.md) ↗|在 PDB 中检索相似折叠，支持屏蔽指定区域后比较结构。|VenusFactory2|VenusFactory 非商业|
-|[pdb](third_party/adaptyvbio/protein-design-skills/skills/pdb/SKILL.md)|按 PDB 编号获取结构，检索相似结构并核对链和配体信息。|Proteinbase|MIT|
 
 </details>
 
 <details>
-<summary><strong>结构数据库检索</strong> (12)</summary>
+<summary><strong>结构数据库检索</strong> (13)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[alphafold-database-fetch-and-analyze](third_party/google-deepmind/science-skills/skills/alphafold_database_fetch_and_analyze/SKILL.md)|获取 AlphaFold 数据库预测结果，分析残基置信度和区域不确定性。|DeepMind Science|Apache-2.0|
 |[alphafold-db](third_party/ssinder/bioinformatics-agent-skills/skills/alphafold-db/SKILL.md)|下载 AlphaFold DB 结构并读取对应的置信度数据。|Bioinformatics Agent|MIT|
-|[alphafold-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/alphafold-skill/SKILL.md) ↗|按 UniProt 编号查询 AlphaFold DB 已有的预测结构与模型注释。|Life Sciences Research|授权未明确|
-|[alphafold-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/alphafold-skill/SKILL.md) ↗|按 UniProt 编号查询 AlphaFold DB 已有的预测结构与模型注释。|Life Sciences Databases|提供方条款|
+|[alphafold-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/alphafold-skill/SKILL.md) ↗|从 AlphaFold DB 检索已计算的预测结构及其注释。|Life Sciences Research|授权未明确|
+|[alphafold-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/alphafold-skill/SKILL.md) ↗|从 AlphaFold DB 检索已计算的预测结构及其注释。|Life Sciences Databases|提供方条款|
 |[alphafold_database](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/alphafold_database/SKILL.md) ↗|查询 AlphaFold DB 中已有的结构和残基置信度。|VenusFactory2|VenusFactory 非商业|
 |[molclaw-protein-structure-retrieve](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-structure-retrieve/SKILL.md)|根据标识符检索实验或预测的蛋白结构文件。|MolClaw|MIT|
+|[pdb](third_party/adaptyvbio/protein-design-skills/skills/pdb/SKILL.md)|检索 PDB 结构，查找结构相似的条目并提取指定链或结构域。|Proteinbase|MIT|
 |[pdb-database](third_party/google-deepmind/science-skills/skills/pdb_database/SKILL.md)|检索和下载实验解析的蛋白、核酸与配体复合物结构。|DeepMind Science|Apache-2.0|
 |[rcsb-pdb-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/rcsb-pdb-skill/SKILL.md) ↗|检索 RCSB PDB 的结构元数据、命中列表及 FASTA 序列。|Life Sciences Research|授权未明确|
 |[rcsb-pdb-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/rcsb-pdb-skill/SKILL.md) ↗|检索 RCSB PDB 的结构元数据、命中列表及 FASTA 序列。|Life Sciences Databases|提供方条款|
@@ -123,64 +123,61 @@
 </details>
 
 <details>
-<summary><strong>结构预处理与修复</strong> (15)</summary>
+<summary><strong>结构预处理与修复</strong> (19)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[alphafold](third_party/Mistletoe-git/protein-binder-design-skills/skills/alphafold/SKILL.md)|为 1RSU 参考复合物准备 AlphaFold3 输入并复查已有预测的置信度。|Protein Binder Design|MIT|
+|[alphafold](third_party/Mistletoe-git/protein-binder-design-skills/skills/alphafold/SKILL.md)|为 AlphaFold 3 准备一对参考序列，并解读已有预测结果的置信度。|Protein Binder Design|MIT|
 |[boltz](third_party/Mistletoe-git/protein-binder-design-skills/skills/boltz/SKILL.md)|把链霉亲和素与 Strep-tag II 配对信息整理为 Boltz 的 YAML 输入。|Protein Binder Design|MIT|
 |[chai](third_party/Mistletoe-git/protein-binder-design-skills/skills/chai/SKILL.md)|为 Chai 准备标有实体类型的 FASTA，并将预测链对应回参考结构。|Protein Binder Design|MIT|
+|[complexa-target](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-target/SKILL.md)|在 Proteina-Complexa 中整理靶标结构记录并核对输入注释。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[md-prepare](third_party/matsunagalab/mdclaw/skills/md-prepare/SKILL.md)|为分子动力学模拟准备结构、溶剂体系与拓扑文件。|MDClaw|MIT|
 |[molclaw-extract-chains](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-extract-chains/SKILL.md)|从输入结构中提取指定链用于后续分析。|MolClaw|MIT|
 |[molclaw-fix-pdb](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-fix-pdb/SKILL.md)|检查并修复 PDB 坐标文件中的结构异常。|MolClaw|MIT|
 |[molclaw-pack-sidechains](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-pack-sidechains/SKILL.md)|为给定骨架补充或调整残基侧链构象。|MolClaw|MIT|
 |[molclaw-pdbfixer](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-pdbfixer/SKILL.md)|用 PDBFixer 清理结构，处理缺失原子与非标准残基。|MolClaw|MIT|
-|[molclaw-pulchura-rebuild](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-pulchura-rebuild/SKILL.md)|由简化的蛋白坐标重建更完整的原子结构。|MolClaw|MIT|
+|[molclaw-pulchura-rebuild](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-pulchura-rebuild/SKILL.md)|使用 PULCHRA 从简化结构重建蛋白质原子坐标。|MolClaw|MIT|
 |[molclaw-residue-mapper](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-residue-mapper/SKILL.md)|映射不同结构和序列之间的残基编号。|MolClaw|MIT|
 |[molclaw-target-protein-preparation](third_party/InternScience/MolClaw/skills/L2_workflows/01-target-protein-preparation.md) · 工作流|获取并整理目标蛋白结构，准备对接或设计所需的输入。|MolClaw|MIT|
+|[packmol-generate-mixture](third_party/jinzhezenggroup/computational-chemistry-agent-skills/data-processing/packmol-generate-mixture/SKILL.md)|用 Packmol 将分子置入模拟盒，生成初始坐标。|Computational Chemistry|LGPL-3.0-or-later|
 |[pdb](third_party/Mistletoe-git/protein-binder-design-skills/skills/pdb/SKILL.md)|提取 1RSU 晶体结构中的受体链，保留序列与坐标之间的编号映射。|Protein Binder Design|MIT|
-|[protein-structure](third_party/ssinder/bioinformatics-agent-skills/skills/protein-structure/SKILL.md)|根据 PDB 分析二级结构、回转半径、形状与残基注释。|Bioinformatics Agent|MIT|
 |[protenix](third_party/Mistletoe-git/protein-binder-design-skills/skills/protenix/SKILL.md)|将参考蛋白与标签肽整理为顺序明确的 Protenix 输入文件。|Protein Binder Design|MIT|
+|[rfd4-proteina-annotated-cif](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-annotated-cif/SKILL.md)|检查和编辑含设计条件的 CIF 文件，核对原子与残基标注。|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
+|[rfdiffusion3](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfdiffusion3/SKILL.md)|核对 RFdiffusion3 多肽示例的输入约束、参考坐标与残基映射。|Protein Binder Design|MIT|
 |[structure-preprocessing](third_party/devxia/pie-protein-design-skills/skills/structure-preprocessing/SKILL.md)|检查并修复输入结构，为设计流程准备受体文件。|PIE Protein Design|MIT|
 |[structure_file_prep](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/structure_file_prep/SKILL.md) ↗|整理结构文件、链与残基编号，准备后续分析输入。|VenusFactory2|VenusFactory 非商业|
 
 </details>
 
 <details>
-<summary><strong>结构评估与置信度</strong> (26)</summary>
+<summary><strong>结构评估与置信度</strong> (19)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[bindcraft](third_party/Mistletoe-git/protein-binder-design-skills/skills/bindcraft/SKILL.md)|复查已有 BindCraft 复合物，追踪设计和结构预测的来源。|Protein Binder Design|MIT|
 |[binder-gauntlet](third_party/Mistletoe-git/protein-binder-design-skills/skills/binder-gauntlet/SKILL.md)|复查候选 Binder 的预测与对照，检查筛选中重复使用的证据。|Protein Binder Design|MIT|
-|[boltz-protein-screen](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-protein-screen/SKILL.md)|对用户已有的蛋白、多肽或抗体候选库进行复合物评分和排序。|Boltz API CLI|MIT|
+|[boltz-protein-screen](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-protein-screen/SKILL.md)|依据 Boltz 的结合置信度与界面指标对已有蛋白结合物进行排序。|Boltz API CLI|MIT|
 |[boltzgen](third_party/Mistletoe-git/protein-binder-design-skills/skills/boltzgen/SKILL.md)|核对 BoltzGen 样本的坐标、序列及其配套置信度文件。|Protein Binder Design|MIT|
 |[cross-validation](third_party/devxia/pie-protein-design-skills/skills/cross-validation/SKILL.md)|比较 Boltz、Chai、OmegaFold 和 ESMFold 的独立预测结果。|PIE Protein Design|MIT|
 |[de-novo-binder-scoring](third_party/Mistletoe-git/protein-binder-design-skills/skills/de-novo-binder-scoring/SKILL.md)|评估跨链置信度和参考姿势一致性，并关联实测记录。|Protein Binder Design|MIT|
 |[fast-screening](third_party/devxia/pie-protein-design-skills/skills/fast-screening/SKILL.md)|通过轻量级单序列预测对设计结果进行早期筛选。|PIE Protein Design|MIT|
 |[filtering-ranking](third_party/devxia/pie-protein-design-skills/skills/filtering-ranking/SKILL.md)|根据 AlphaFold3 输出指标过滤和排序蛋白设计候选。|PIE Protein Design|MIT|
 |[germinal](third_party/Mistletoe-git/protein-binder-design-skills/skills/germinal/SKILL.md)|核对 Germinal 抗体输出中的链类型与残基编号。|Protein Binder Design|MIT|
-|[ipsae](third_party/Mistletoe-git/protein-binder-design-skills/skills/ipsae/SKILL.md)|从跨链预测误差计算或解读 ipSAE，用于比较候选复合物。|Protein Binder Design|MIT|
-|[ipsae](third_party/adaptyvbio/protein-design-skills/skills/ipsae/SKILL.md)|从跨链预测误差计算或解读 ipSAE，用于比较候选复合物。|Proteinbase|MIT|
-|[ligandmpnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/ligandmpnn/SKILL.md)|对照原始结构中的配体环境，检查 LigandMPNN 保存的序列。|Protein Binder Design|MIT|
-|[molclaw-post-docking-evaluation](third_party/InternScience/MolClaw/skills/L2_workflows/08-post-docking-evaluation.md) · 工作流|按对接重评分、相互作用指纹及构效关系复核已有对接结果。|MolClaw|MIT|
+|[ipsae](third_party/Mistletoe-git/protein-binder-design-skills/skills/ipsae/SKILL.md)|使用 ipSAE 根据预测的对齐误差评估链间界面的置信度。|Protein Binder Design|MIT|
+|[ipsae](third_party/adaptyvbio/protein-design-skills/skills/ipsae/SKILL.md)|根据链间对齐误差计算 ipSAE，用界面置信度对预测的复合物排序。|Proteinbase|MIT|
 |[molclaw-protein-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-metrics/SKILL.md)|计算蛋白结构和候选设计的质量指标。|MolClaw|MIT|
 |[mosaic](third_party/Mistletoe-git/protein-binder-design-skills/skills/mosaic/SKILL.md)|将已有 Mosaic 优化曲线与独立验证证据进行对照。|Protein Binder Design|MIT|
-|[posebusters](skills/posebusters/SKILL.md)|用 PoseBusters 逐一检查配体和环肽的成键几何、原子冲突及蛋白重叠，支持批量构象和视频逐帧质检。|LLM4Bio|MIT|
 |[protein-design-workflow](third_party/Mistletoe-git/protein-binder-design-skills/skills/protein-design-workflow/SKILL.md)|从口袋与受体准备开始，核对序列、预测置信度和报告中的证据。|Protein Binder Design|MIT|
 |[protein-qc](third_party/Mistletoe-git/protein-binder-design-skills/skills/protein-qc/SKILL.md)|检查候选蛋白序列性质、预测界面质量及结构一致性。|Protein Binder Design|MIT|
 |[protein-qc](third_party/adaptyvbio/protein-design-skills/skills/protein-qc/SKILL.md)|检查候选蛋白序列性质、预测界面质量及结构一致性。|Proteinbase|MIT|
-|[protein-structure-analysis](third_party/awslabs/hcls-agent-skills/skills/protein-structure-analysis/SKILL.md)|解读蛋白结构质量、功能特征和结构支持的研究假设。|AWS HCLS|MIT-0|
-|[proteinmpnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/proteinmpnn/SKILL.md)|核对 ProteinMPNN 导出的 FASTA 序列、多链分隔符与评分标头。|Protein Binder Design|MIT|
 |[quality-check](third_party/devxia/pie-protein-design-skills/skills/quality-check/SKILL.md)|检查蛋白设计流程的阶段输出与质量指标。|PIE Protein Design|MIT|
+|[rfd4-proteina](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfd4-proteina/SKILL.md)|对照参考坐标，检查 RFD4-Proteina 给出的多肽结合姿势。|Protein Binder Design|MIT|
 |[rfdiffusion](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfdiffusion/SKILL.md)|将已有 RFdiffusion 骨架和位点映射与参考结构对照。|Protein Binder Design|MIT|
-|[rfdiffusion3](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfdiffusion3/SKILL.md)|准备 RFdiffusion3 的输入，复核 1RSU 标签肽参考姿势及预测坐标。|Protein Binder Design|MIT|
-|[score-first-screening](third_party/devxia/pie-protein-design-skills/skills/score-first-screening/SKILL.md)|使用 ProteinMPNN 给已有序列打分，优先筛选值得进一步验证的候选。|PIE Protein Design|MIT|
-|[solublempnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/solublempnn/SKILL.md)|复查可溶性蛋白模型已生成的序列结果。|Protein Binder Design|MIT|
 
 </details>
 
 <details>
-<summary><strong>口袋与结合界面</strong> (16)</summary>
+<summary><strong>口袋与结合界面</strong> (14)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -190,32 +187,27 @@
 |[molclaw-fpocket-toolkit-base](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-fpocket-toolkit-base/SKILL.md)|准备 Fpocket 工具输入，检查检测输出和口袋评分。|MolClaw|MIT|
 |[molclaw-interaction-visualizer](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-interaction-visualizer/SKILL.md)|将蛋白与配体之间的关键相互作用标注到分子图中。|MolClaw|MIT|
 |[molclaw-p2rank](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-p2rank/SKILL.md)|使用 P2Rank 预测蛋白结构上的小分子结合位点。|MolClaw|MIT|
-|[molclaw-prolif-docking](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-docking/SKILL.md)|对接后比较不同姿势的配体接触指纹。|MolClaw|MIT|
 |[molclaw-prolif-md](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-md/SKILL.md)|从动力学轨迹统计蛋白与配体的接触及相互作用频率。|MolClaw|MIT|
 |[molclaw-prolif-pdb](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-pdb/SKILL.md)|从已有复合物坐标中计算相互作用指纹。|MolClaw|MIT|
 |[molclaw-prolif-protein-protein](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-protein-protein/SKILL.md)|从轨迹提取蛋白界面的相互作用指纹和稳定性指标。|MolClaw|MIT|
 |[molclaw-prolif-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-tool/SKILL.md)|通过 ProLIF 将复合物结构转换为相互作用特征。|MolClaw|MIT|
 |[molclaw-protein-ligand-interactions](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-ligand-interactions/SKILL.md)|分析蛋白与配体之间的氢键、疏水接触和相互作用模式。|MolClaw|MIT|
-|[pocketgen-ligand](third_party/devxia/pie-protein-design-skills/skills/pocketgen-ligand/SKILL.md)|给定配体和蛋白骨架，设计局部结合口袋，也可用于酶活性位点研究。|PIE Protein Design|MIT|
+|[pocketgen-ligand](third_party/devxia/pie-protein-design-skills/skills/pocketgen-ligand/SKILL.md)|使用 PocketGen 根据配体和周围的蛋白质支架建模结合口袋残基。|PIE Protein Design|MIT|
 |[protein-interactions](third_party/ssinder/bioinformatics-agent-skills/skills/protein-interactions/SKILL.md)|解析 PLIP 相互作用报告及 AlphaFold 置信度，查看链间接触和热点。|Bioinformatics Agent|MIT|
 |[tooluniverse-gpcr-structural-pharmacology](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-gpcr-structural-pharmacology/SKILL.md)|结合受体构象和配体结合位点分析 GPCR 结构药理学问题。|ToolUniverse|Apache-2.0|
-|[tooluniverse-protein-interactions](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-interactions/SKILL.md)|检索或分析蛋白相互作用，定位界面接触与关键残基。|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>蛋白相互作用</strong> (8)</summary>
+<summary><strong>蛋白相互作用</strong> (5)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[molclaw-hdock-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-hdock-tool/SKILL.md)|使用 HDOCK 预测大分子对接构象并整理评分。|MolClaw|MIT|
-|[molclaw-protein-protein-mmpbsa](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-protein-mmpbsa/SKILL.md)|从蛋白复合物轨迹分析链间的 MM/PBSA 结合能。|MolClaw|MIT|
-|[protein-docking-hdock](third_party/ssinder/bioinformatics-agent-skills/skills/protein-docking-hdock/SKILL.md)|对两条蛋白链进行 HDOCK 对接，汇总候选复合物。|Bioinformatics Agent|MIT|
-|[protein-docking-lightdock](third_party/ssinder/bioinformatics-agent-skills/skills/protein-docking-lightdock/SKILL.md)|通过 LightDock 搜索受体和蛋白配体的结合姿势。|Bioinformatics Agent|MIT|
 |[string-database](third_party/google-deepmind/science-skills/skills/string_database/SKILL.md)|查询 STRING 中的蛋白关联与功能富集。|DeepMind Science|Apache-2.0|
 |[string-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/string-skill/SKILL.md) ↗|检索 STRING 蛋白互作网络和每条关联的证据。|Life Sciences Research|授权未明确|
 |[string-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/string-skill/SKILL.md) ↗|检索 STRING 蛋白互作网络和每条关联的证据。|Life Sciences Databases|提供方条款|
 |[string_database](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/string_database/SKILL.md) ↗|查询 STRING 中的蛋白关联与功能富集。|VenusFactory2|VenusFactory 非商业|
+|[tooluniverse-protein-interactions](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-interactions/SKILL.md)|从相互作用数据库检索蛋白质关联、实验支持的相互作用及整理过的复合物记录。|ToolUniverse|Apache-2.0|
 
 </details>
 
@@ -230,10 +222,11 @@
 </details>
 
 <details>
-<summary><strong>分子可视化</strong> (9)</summary>
+<summary><strong>分子可视化</strong> (10)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
+|[common](third_party/matsunagalab/mdclaw/skills/common/SKILL.md)|使用 Mol\* 查看已有结构和回放轨迹，或使用 PyMOL 绘制静态图。|MDClaw|MIT|
 |[molclaw-visualize-molecule](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-visualize-molecule/SKILL.md)|从分子表示绘制化合物结构。|MolClaw|MIT|
 |[molclaw-visualize-protein](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-visualize-protein/SKILL.md)|生成蛋白三维结构和指定残基的视图。|MolClaw|MIT|
 |[protein-figure-skill](https://github.com/WUWeifeng710/protein-figure-skill/blob/a5208c1a4c045b3e47ab084c5a97f0fa1386e341/SKILL.md) ↗|使用 PyMOL-PUB 和 PyMOL 生成结构叠合、表面和结合位点特写图。|Protein Figure|授权未明确|
@@ -246,6 +239,28 @@
 
 </details>
 
+<details>
+<summary><strong>结构叠合与几何分析</strong> (3)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[protein-structure](third_party/ssinder/bioinformatics-agent-skills/skills/protein-structure/SKILL.md)|根据已有蛋白质坐标分析形状与回转半径，指派二级结构并标注残基。|Bioinformatics Agent|MIT|
+|[protein-structure-analysis](third_party/awslabs/hcls-agent-skills/skills/protein-structure-analysis/SKILL.md)|对 PDB 和 mmCIF 结构进行叠合，比较 RMSD 和二面角，识别接触与口袋。|AWS HCLS|MIT-0|
+|[tooluniverse-protein-structural-annotation-pdb](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-structural-annotation-pdb/SKILL.md)|根据已有结构坐标标注界面、口袋、核心区与表面残基。|ToolUniverse|Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>生物大分子对接</strong> (3)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[molclaw-hdock-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-hdock-tool/SKILL.md)|使用 HDOCKlite 对蛋白质进行大分子对接，查看排序后的复合物姿势。|MolClaw|MIT|
+|[protein-docking-hdock](third_party/ssinder/bioinformatics-agent-skills/skills/protein-docking-hdock/SKILL.md)|使用 HDOCK 预测蛋白质之间的对接姿势并比较模型评分。|Bioinformatics Agent|MIT|
+|[protein-docking-lightdock](third_party/ssinder/bioinformatics-agent-skills/skills/protein-docking-lightdock/SKILL.md)|使用 LightDock 对两种蛋白质的相对取向进行采样并排序。|Bioinformatics Agent|MIT|
+
+</details>
+
 [返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=structure) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=structure&rank=stars)
 
 <a name="area-design"></a>
@@ -255,12 +270,11 @@
 <a name="task-ab"></a>
 
 <details open>
-<summary><strong>抗体设计</strong> (8)</summary>
+<summary><strong>抗体设计</strong> (7)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[antibody-design](third_party/devxia/pie-protein-design-skills/skills/antibody-design/SKILL.md)|整理抗体 CDR 设计、人源化和亲和力成熟的工作流程。|PIE Protein Design|MIT|
-|[antibody-engineering](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/antibody-engineering/SKILL.md)|进行抗体可变区编号、CDR 注释与序列可开发性评估。|K-Dense · Drug Discovery|MIT|
 |[boltz-protein-design](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-protein-design/SKILL.md)|设计靶向给定蛋白的 Binder，包括多肽、抗体和纳米抗体。|Boltz API CLI|MIT|
 |[boltzgen-binder-design](third_party/devxia/pie-protein-design-skills/skills/boltzgen-binder-design/SKILL.md)|用 BoltzGen 处理蛋白、多肽、抗体和纳米抗体等结合分子设计。|PIE Protein Design|MIT|
 |[framedipt-inpainting](third_party/devxia/pie-protein-design-skills/skills/framedipt-inpainting/SKILL.md)|用 FrameDiPT 局部重建抗体 CDR、酶活性位点或蛋白界面。|PIE Protein Design|MIT|
@@ -273,7 +287,7 @@
 <a name="task-pep"></a>
 
 <details>
-<summary><strong>多肽设计</strong> (8)</summary>
+<summary><strong>多肽设计</strong> (7)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -283,7 +297,6 @@
 |[molclaw-peptide-protein-binder-design](third_party/InternScience/MolClaw/skills/L2_workflows/09-peptide-protein-binder-design.md) · 工作流|汇总给定多肽与蛋白 Binder 的结构和结合评估结果。|MolClaw|MIT|
 |[molclaw-peptide-sampling](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-peptide-sampling/SKILL.md)|根据参考肽或模板生成多肽分子候选。|MolClaw|MIT|
 |[peptide-design](third_party/ssinder/bioinformatics-agent-skills/skills/peptide-design/SKILL.md)|比较多肽的理化性质和分类结果。|Bioinformatics Agent|MIT|
-|[rfd4-proteina](third_party/Mistletoe-git/protein-binder-design-skills/skills/rfd4-proteina/SKILL.md)|用原生条件文件复现 1RSU 参考肽构象，检查注释与预测结构。|Protein Binder Design|MIT|
 |[rfpeptides-macrocycle](third_party/devxia/pie-protein-design-skills/skills/rfpeptides-macrocycle/SKILL.md)|使用 RFpeptides 研究大环肽结合体和环肽单体设计。|PIE Protein Design|MIT|
 
 </details>
@@ -319,75 +332,63 @@
 |[complexa-design](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-design/SKILL.md)|组织 Proteina-Complexa 设计任务，覆盖蛋白结合分子和酶支架等场景。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[complexa-evaluate-pdbs](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-evaluate-pdbs/SKILL.md)|批量评估现有 PDB 设计结构，比较界面和几何指标。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[complexa-sweep](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-sweep/SKILL.md)|批量比较多组 Proteina-Complexa 参数下的设计结果。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[complexa-target](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/complexa-target/SKILL.md)|核对结合蛋白、配体或酶支架任务的目标结构和区域注释。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[mosaic](third_party/adaptyvbio/protein-design-skills/skills/mosaic/SKILL.md)|在 Mosaic 中组合多个设计目标，以梯度优化结合蛋白。|Proteinbase|MIT|
 |[nf-binder-design](third_party/devxia/pie-protein-design-skills/skills/nf-binder-design/SKILL.md)|用 Nextflow 在集群或云端调度多种结合蛋白设计工具。|PIE Protein Design|MIT|
-|[protein-binder-design](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/protein-binder-design/SKILL.md)|串联 NVIDIA 的骨架生成、逆折叠、复合物预测和界面评估流程。|NVIDIA BioNeMo|多种许可|
+|[protein-binder-design](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/protein-binder-design/SKILL.md)|比较 RFdiffusion 生成的骨架、ProteinMPNN 预测的序列，以及 Boltz-2 或 OpenFold3 的复合物预测与置信度。|NVIDIA BioNeMo|多种许可|
 |[protein-binder-design](third_party/Mistletoe-git/protein-binder-design-skills/SKILL.md)|用 1RSU 案例比较结合位点假设、候选姿势与实验证据。|Protein Binder Design|MIT|
-|[protein-binder-design](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/protein-binder-design/SKILL.md)|结合目标表面与设计约束，选择结合蛋白设计方法并对候选结构排序。|K-Dense · Drug Discovery|MIT|
+|[protein-binder-design](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/protein-binder-design/SKILL.md)|比较 BindCraft 与组合工作流的结合蛋白设计及界面指标。组合工作流中，RFdiffusion 负责骨架生成，ProteinMPNN 负责逆折叠。|K-Dense · Drug Discovery|MIT|
 |[proteina-complexa-binder](third_party/devxia/pie-protein-design-skills/skills/proteina-complexa-binder/SKILL.md)|用 Proteina-Complexa 生成可结合蛋白或小分子靶点的候选结构。|PIE Protein Design|MIT|
 |[rfdiffusion-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfdiffusion-nim/SKILL.md)|通过 NVIDIA NIM 生成蛋白骨架，处理功能基序与结合界面约束。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[tooluniverse-protein-design-campaign](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-design-campaign/SKILL.md)|汇总多轮 Binder 设计、结构约束和候选筛选记录，比较不同模型表现。|ToolUniverse|Apache-2.0|
+|[tooluniverse-protein-therapeutic-design](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-therapeutic-design/SKILL.md)|RFdiffusion 生成骨架，ProteinMPNN 预测相容序列，ESMFold 或 OpenFold2 提供结构预测和评估。|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>骨架与从头设计</strong> (28)</summary>
+<summary><strong>蛋白质骨架生成</strong> (14)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[chroma-backbone](third_party/devxia/pie-protein-design-skills/skills/chroma-backbone/SKILL.md)|用 Chroma 建模或生成符合空间约束的蛋白骨架。|PIE Protein Design|MIT|
-|[colabdesign-workflow](third_party/devxia/pie-protein-design-skills/skills/colabdesign-workflow/SKILL.md)|以 ColabDesign 组织蛋白从头设计、局部补全和固定骨架设计。|PIE Protein Design|MIT|
+|[colabdesign-workflow](third_party/devxia/pie-protein-design-skills/skills/colabdesign-workflow/SKILL.md)|ColabDesign 涵盖结构生成、局部补全和固定骨架上的序列设计。|PIE Protein Design|MIT|
 |[fadiff-multimotif](third_party/devxia/pie-protein-design-skills/skills/fadiff-multimotif/SKILL.md)|为多个功能基序构建联合支架，保留各基序的空间关系。|PIE Protein Design|MIT|
 |[foldflow-backbone](third_party/devxia/pie-protein-design-skills/skills/foldflow-backbone/SKILL.md)|通过 FoldFlow 生成三维蛋白骨架。|PIE Protein Design|MIT|
 |[framediff-backbone](third_party/devxia/pie-protein-design-skills/skills/framediff-backbone/SKILL.md)|通过 FrameDiff 的几何扩散过程生成蛋白骨架。|PIE Protein Design|MIT|
 |[genie3-backbone](third_party/devxia/pie-protein-design-skills/skills/genie3-backbone/SKILL.md)|用 Genie3 联合生成蛋白骨架和侧链结构。|PIE Protein Design|MIT|
-|[la-proteina-backbone](third_party/devxia/pie-protein-design-skills/skills/la-proteina-backbone/SKILL.md)|使用 La-Proteina 联合生成序列和结构。|PIE Protein Design|MIT|
 |[molclaw-chroma-toolkit](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-chroma-toolkit/SKILL.md)|用 Chroma 生成单链、多链和对称约束下的蛋白骨架。|MolClaw|MIT|
-|[multiflow-codesign](third_party/devxia/pie-protein-design-skills/skills/multiflow-codesign/SKILL.md)|借助 MultiFlow 同时设计蛋白骨架与氨基酸序列。|PIE Protein Design|MIT|
 |[protcomposer-workflow](third_party/devxia/pie-protein-design-skills/skills/protcomposer-workflow/SKILL.md)|以三维椭球布局为约束构建目标蛋白构象。|PIE Protein Design|MIT|
-|[protein-generator](third_party/devxia/pie-protein-design-skills/skills/protein-generator/SKILL.md)|对蛋白序列和结构进行联合生成与设计。|PIE Protein Design|MIT|
 |[protpardelle-allatom](third_party/devxia/pie-protein-design-skills/skills/protpardelle-allatom/SKILL.md)|用 Protpardelle 在全原子层面建模蛋白骨架和侧链。|PIE Protein Design|MIT|
-|[rfd4-proteina-annotated-cif](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-annotated-cif/SKILL.md)|检查和编辑含设计条件的 CIF 文件，核对原子与残基标注。|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
-|[rfd4-proteina-autoresearch](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-autoresearch/SKILL.md)|组织多轮生成与筛选，并记录奖励指标、参数和预算。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[rfd4-proteina-campaign](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-campaign/SKILL.md)|组织多轮 RFD4-Proteina 设计和评选，汇总候选与指标。|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
-|[rfd4-proteina-commitment-curves](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-commitment-curves/SKILL.md)|比较不同扩散阶段的指标分布与亲子结构相关性。|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
-|[rfd4-proteina-evaluate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-evaluate/SKILL.md)|汇总设计指标，按结构或序列多样性比较候选。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[rfd4-proteina-generate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-generate/SKILL.md)|根据注释结构生成蛋白候选，覆盖结合界面、酶活性位点等任务。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[rfd4-proteina-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-nim/SKILL.md)|用 RFD4-Proteina NIM 联合设计蛋白结构与序列，支持 Binder 和酶基序场景。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[rfd4-proteina-package](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-package/SKILL.md)|汇集设计结构、回折结果、筛选条件和评分，打包为归档文件。|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
-|[rfd4-proteina-search](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-search/SKILL.md)|在计算预算内按目标评分搜索候选设计分支。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[rfdiffusion](third_party/adaptyvbio/protein-design-skills/skills/rfdiffusion/SKILL.md)|在指定结构约束下生成全新蛋白骨架，支持基序支架与界面设计。|Proteinbase|MIT|
 |[rfdiffusion-all-atom](third_party/devxia/pie-protein-design-skills/skills/rfdiffusion-all-atom/SKILL.md)|在配体和其他原子环境约束下生成蛋白结构。|PIE Protein Design|MIT|
 |[rfdiffusion3-workflow](third_party/devxia/pie-protein-design-skills/skills/rfdiffusion3-workflow/SKILL.md)|汇总 RFdiffusion3 的全原子建模任务，含结合蛋白和酶支架设计。|PIE Protein Design|MIT|
 |[rfdpoly-multipolymer](third_party/devxia/pie-protein-design-skills/skills/rfdpoly-multipolymer/SKILL.md)|在蛋白和 DNA、RNA 等组分共存的体系中进行结构设计。|PIE Protein Design|MIT|
 |[structure-generation](third_party/devxia/pie-protein-design-skills/skills/structure-generation/SKILL.md)|用 RFdiffusion 构建蛋白骨架，包含结合蛋白和大环肽设计模式。|PIE Protein Design|MIT|
-|[tooluniverse-protein-therapeutic-design](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-therapeutic-design/SKILL.md)|串联骨架生成、序列设计与回折评估，适用于结合蛋白和酶变体。|ToolUniverse|Apache-2.0|
 |[topodiff-workflow](third_party/devxia/pie-protein-design-skills/skills/topodiff-workflow/SKILL.md)|以拓扑特征为条件生成蛋白骨架。|PIE Protein Design|MIT|
 
 </details>
 
 <details>
-<summary><strong>序列设计与逆折叠</strong> (11)</summary>
+<summary><strong>逆折叠</strong> (13)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[bcdesign-inverse](third_party/devxia/pie-protein-design-skills/skills/bcdesign-inverse/SKILL.md)|利用氨基酸理化性质与进化信息进行逆折叠序列设计。|PIE Protein Design|MIT|
-|[ligandmpnn](third_party/adaptyvbio/protein-design-skills/skills/ligandmpnn/SKILL.md)|以配体和邻近原子的化学环境为条件进行蛋白序列设计。|Proteinbase|MIT|
-|[ligandmpnn-design](third_party/devxia/pie-protein-design-skills/skills/ligandmpnn-design/SKILL.md)|设计与配体环境匹配的序列，含 VHH 纳米抗体的示例。|PIE Protein Design|MIT|
-|[molclaw-protein-sequence-design-validation](third_party/InternScience/MolClaw/skills/L2_workflows/10-protein-sequence-design-validation.md) · 工作流|整理逆折叠序列和结构复核结果，比较候选一致性。|MolClaw|MIT|
+|[aligninversepro-optimization](third_party/devxia/pie-protein-design-skills/skills/aligninversepro-optimization/SKILL.md)|AlignInversePro 在给定骨架的条件下，对逆折叠生成的序列进行推理阶段优化。|PIE Protein Design|MIT|
+|[bcdesign-inverse](third_party/devxia/pie-protein-design-skills/skills/bcdesign-inverse/SKILL.md)|BC-Design 根据骨架几何形状，结合生化与进化信息预测序列。|PIE Protein Design|MIT|
+|[esm-if1-design](third_party/devxia/pie-protein-design-skills/skills/esm-if1-design/SKILL.md)|ESM-IF1 根据给定的蛋白质骨架预测相容序列，也能评估已有序列与骨架的匹配程度。|PIE Protein Design|MIT|
+|[ligandmpnn](third_party/adaptyvbio/protein-design-skills/skills/ligandmpnn/SKILL.md)|LigandMPNN 根据给定骨架和附近的配体原子环境预测序列。|Proteinbase|MIT|
+|[ligandmpnn-design](third_party/devxia/pie-protein-design-skills/skills/ligandmpnn-design/SKILL.md)|LigandMPNN 根据骨架几何形状和局部化学环境预测氨基酸序列。|PIE Protein Design|MIT|
+|[molclaw-protein-sequence-design-validation](third_party/InternScience/MolClaw/skills/L2_workflows/10-protein-sequence-design-validation.md) · 工作流|该指南介绍 ProteinMPNN 的逆折叠、序列与骨架匹配评分，以及变体效应预测。|MolClaw|MIT|
 |[molclaw-proteinmpnn-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-proteinmpnn-tool/SKILL.md)|调用 MolClaw 的 ProteinMPNN 工具进行骨架条件下的序列设计。|MolClaw|MIT|
-|[pifold-sequence-design](third_party/devxia/pie-protein-design-skills/skills/pifold-sequence-design/SKILL.md)|使用 PiFold 从结构预测适配的蛋白序列。|PIE Protein Design|MIT|
-|[proteinmpnn](third_party/adaptyvbio/protein-design-skills/skills/proteinmpnn/SKILL.md)|根据给定蛋白骨架，通过 ProteinMPNN 生成适配序列。|Proteinbase|MIT|
+|[pifold-sequence-design](third_party/devxia/pie-protein-design-skills/skills/pifold-sequence-design/SKILL.md)|PiFold 从给定蛋白质骨架的几何特征预测各位置的氨基酸种类。|PIE Protein Design|MIT|
+|[proteinmpnn](third_party/adaptyvbio/protein-design-skills/skills/proteinmpnn/SKILL.md)|ProteinMPNN 根据给定的三维骨架预测相容的氨基酸序列。|Proteinbase|MIT|
 |[proteinmpnn-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/proteinmpnn-nim/SKILL.md)|用 NVIDIA ProteinMPNN NIM 为已有骨架设计氨基酸序列。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[proteinmpnn_design_workflow](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/proteinmpnn_design_workflow/SKILL.md) ↗|在固定骨架上进行 ProteinMPNN 逆折叠与序列打分。|VenusFactory2|VenusFactory 非商业|
-|[sequence-design](third_party/devxia/pie-protein-design-skills/skills/sequence-design/SKILL.md)|从目标骨架出发设计兼容其折叠的氨基酸序列。|PIE Protein Design|MIT|
-|[solublempnn](third_party/adaptyvbio/protein-design-skills/skills/solublempnn/SKILL.md)|用可溶性蛋白专用模型为骨架设计序列。|Proteinbase|MIT|
+|[sequence-design](third_party/devxia/pie-protein-design-skills/skills/sequence-design/SKILL.md)|比较 ProteinMPNN 等以骨架为条件的序列预测模型。|PIE Protein Design|MIT|
+|[solublempnn](third_party/adaptyvbio/protein-design-skills/skills/solublempnn/SKILL.md)|SolubleMPNN 使用在可溶蛋白上训练的 ProteinMPNN 权重，为指定骨架预测相容序列。|Proteinbase|MIT|
 
 </details>
 
 <details>
-<summary><strong>定向进化与蛋白优化</strong> (8)</summary>
+<summary><strong>定向进化与蛋白优化</strong> (9)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -396,9 +397,10 @@
 |[glycoengineering](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/glycoengineering/SKILL.md) ↗|识别糖基化候选位点，分析糖基化对蛋白性质的影响。|K-Dense AI|授权未明确|
 |[glycoengineering](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/glycoengineering/SKILL.md)|识别糖基化候选位点，分析糖基化对蛋白性质的影响。|K-Dense · Drug Discovery|MIT|
 |[pipeline-selection](third_party/devxia/pie-protein-design-skills/skills/pipeline-selection/SKILL.md)|按设计目标和计算条件对比多肽、抗体和结合蛋白等流程。|PIE Protein Design|MIT|
-|[pro-ldm-workflow](third_party/devxia/pie-protein-design-skills/skills/pro-ldm-workflow/SKILL.md)|用条件潜在扩散模型生成蛋白序列并优化目标性质。|PIE Protein Design|MIT|
 |[protein-design-context](third_party/devxia/pie-protein-design-skills/skills/protein-design-context/SKILL.md)|根据设计对象、输入和约束选择抗体、多肽或结合蛋白等流程。|PIE Protein Design|MIT|
 |[protein-design-workflow](third_party/adaptyvbio/protein-design-skills/skills/protein-design-workflow/SKILL.md)|组织蛋白设计中的骨架生成、序列设计、回折和筛选流程。|Proteinbase|MIT|
+|[rfd4-proteina-autoresearch](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-autoresearch/SKILL.md)|组织多轮生成与筛选，并记录奖励指标、参数和预算。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[rfd4-proteina-search](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-search/SKILL.md)|在计算预算内按目标评分搜索候选设计分支。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 
 </details>
 
@@ -414,6 +416,56 @@
 |[cell-free-expression](THIRD_PARTY_NOTICES.md#source-register) ↗|可开发性与实验表征 · cell free expression|Protein Binder Design|MIT|
 |[cell-free-expression](THIRD_PARTY_NOTICES.md#source-register) ↗|可开发性与实验表征 · cell free expression|Proteinbase|MIT|
 |[immunogenicity](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/immunogenicity/SKILL.md)|从序列与免疫学证据评估蛋白药物的潜在免疫原性。|K-Dense · Drug Discovery|MIT|
+
+</details>
+
+<details>
+<summary><strong>蛋白质序列生成</strong> (6)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[dima-workflow](third_party/devxia/pie-protein-design-skills/skills/dima-workflow/SKILL.md)|DiMA 在蛋白质语言模型的表示空间中进行扩散，生成氨基酸序列。|PIE Protein Design|MIT|
+|[esm3-generative](third_party/devxia/pie-protein-design-skills/skills/esm3-generative/SKILL.md)|ESM3 根据部分提示补全序列和结构。往返预测示例还涉及逆折叠和回折。|PIE Protein Design|MIT|
+|[evodiff-sequence](third_party/devxia/pie-protein-design-skills/skills/evodiff-sequence/SKILL.md)|EvoDiff 在氨基酸序列或多序列比对上进行离散扩散，生成蛋白质序列。|PIE Protein Design|MIT|
+|[pro-ldm-workflow](third_party/devxia/pie-protein-design-skills/skills/pro-ldm-workflow/SKILL.md)|PRO-LDM 通过条件潜空间扩散生成序列，支持按目标性质优化蛋白质。|PIE Protein Design|MIT|
+|[progen2-sequence](third_party/devxia/pie-protein-design-skills/skills/progen2-sequence/SKILL.md)|ProGen2 以自回归方式生成蛋白质序列，也可根据氨基酸条件概率为已有序列评分。|PIE Protein Design|MIT|
+|[proteindt-workflow](third_party/devxia/pie-protein-design-skills/skills/proteindt-workflow/SKILL.md)|ProteinDT 根据自然语言描述生成或编辑蛋白质序列。|PIE Protein Design|MIT|
+
+</details>
+
+<details>
+<summary><strong>序列与结构联合设计</strong> (6)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[chroma-backbone](third_party/devxia/pie-protein-design-skills/skills/chroma-backbone/SKILL.md)|Chroma 支持生成蛋白质骨架，以及联合采样蛋白质的序列与结构。|PIE Protein Design|MIT|
+|[la-proteina-backbone](third_party/devxia/pie-protein-design-skills/skills/la-proteina-backbone/SKILL.md)|La-Proteina 使用潜空间流匹配联合生成残基种类与三维坐标。|PIE Protein Design|MIT|
+|[multiflow-codesign](third_party/devxia/pie-protein-design-skills/skills/multiflow-codesign/SKILL.md)|MultiFlow 用流匹配联合生成离散的氨基酸种类与连续的骨架坐标。|PIE Protein Design|MIT|
+|[protein-generator](third_party/devxia/pie-protein-design-skills/skills/protein-generator/SKILL.md)|Protein Generator 通过序列空间扩散生成蛋白质序列及对应的三维结构。|PIE Protein Design|MIT|
+|[rfd4-proteina-generate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-generate/SKILL.md)|RFD4-Proteina 生成指南涵盖序列与结构联合设计，以及骨架生成、折叠和逆折叠等独立任务。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[rfd4-proteina-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-nim/SKILL.md)|RFD4-Proteina 支持序列和结构联合设计。该指南也涵盖固定骨架的逆折叠和带约束的骨架生成。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>序列与骨架匹配评分</strong> (1)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[score-first-screening](third_party/devxia/pie-protein-design-skills/skills/score-first-screening/SKILL.md)|ProteinMPNN 的纯评分模式衡量已有序列与指定骨架的匹配程度。|PIE Protein Design|MIT|
+
+</details>
+
+<details>
+<summary><strong>设计输出核查</strong> (5)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[ligandmpnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/ligandmpnn/SKILL.md)|对照原始结构中的配体环境，检查 LigandMPNN 保存的序列。|Protein Binder Design|MIT|
+|[proteinmpnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/proteinmpnn/SKILL.md)|核对 ProteinMPNN 导出的 FASTA 序列、多链分隔符与评分标头。|Protein Binder Design|MIT|
+|[rfd4-proteina-commitment-curves](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-commitment-curves/SKILL.md)|比较不同扩散阶段的指标分布与亲子结构相关性。|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
+|[rfd4-proteina-evaluate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-evaluate/SKILL.md)|汇总设计指标，按结构或序列多样性比较候选。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[solublempnn](third_party/Mistletoe-git/protein-binder-design-skills/skills/solublempnn/SKILL.md)|复查可溶性蛋白模型已生成的序列结果。|Protein Binder Design|MIT|
 
 </details>
 
@@ -477,7 +529,7 @@
 </details>
 
 <details>
-<summary><strong>结构域与功能注释</strong> (10)</summary>
+<summary><strong>结构域与功能注释</strong> (9)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -489,44 +541,34 @@
 |[quickgo-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/quickgo-skill/SKILL.md) ↗|查询 GO 术语、基因产物注释及本体层级关系。|Life Sciences Research|授权未明确|
 |[quickgo-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/quickgo-skill/SKILL.md) ↗|查询 GO 术语、基因产物注释及本体层级关系。|Life Sciences Databases|提供方条款|
 |[tooluniverse-protein-lof-mechanism](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-lof-mechanism/SKILL.md)|从蛋白序列、结构和功能位点解释功能缺失机制。|ToolUniverse|Apache-2.0|
-|[tooluniverse-protein-structural-annotation-pdb](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-structural-annotation-pdb/SKILL.md)|将序列和残基映射到 PDB，查看结构、配体与功能位点。|ToolUniverse|Apache-2.0|
 |[tooluniverse-residue-functional-mechanism-interpretation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-residue-functional-mechanism-interpretation/SKILL.md)|结合结构、功能域和位点注释解释指定蛋白残基的作用。|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>蛋白语言模型</strong> (16)</summary>
+<summary><strong>蛋白语言模型</strong> (5)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[ablang-antibody](third_party/devxia/pie-protein-design-skills/skills/ablang-antibody/SKILL.md)|通过 AbLang 补全缺失抗体残基，提取序列嵌入。|PIE Protein Design|MIT|
-|[aligninversepro-optimization](third_party/devxia/pie-protein-design-skills/skills/aligninversepro-optimization/SKILL.md)|在蛋白扩散模型推断时比较和优化多种奖励目标。|PIE Protein Design|MIT|
-|[dima-workflow](third_party/devxia/pie-protein-design-skills/skills/dima-workflow/SKILL.md)|利用蛋白语言模型的潜在表示进行序列扩散生成。|PIE Protein Design|MIT|
-|[esm](third_party/Mistletoe-git/protein-binder-design-skills/skills/esm/SKILL.md)|解读已有 ESM 嵌入、序列似然和结构预测结果。|Protein Binder Design|MIT|
-|[esm](third_party/K-Dense-AI/scientific-agent-skills/skills/esm/SKILL.md)|调用 ESM 系列模型生成蛋白序列、提取嵌入或预测结构。|K-Dense AI|MIT|
-|[esm](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/esm/SKILL.md)|调用 ESM 系列模型生成蛋白序列、提取嵌入或预测结构。|K-Dense · Drug Discovery|MIT|
-|[esm-if1-design](third_party/devxia/pie-protein-design-skills/skills/esm-if1-design/SKILL.md)|根据蛋白三维骨架，使用 ESM-IF1 推断匹配序列。|PIE Protein Design|MIT|
-|[esm3-generative](third_party/devxia/pie-protein-design-skills/skills/esm3-generative/SKILL.md)|用 ESM3 联合处理序列、结构和功能条件，生成蛋白候选。|PIE Protein Design|MIT|
-|[evodiff-sequence](third_party/devxia/pie-protein-design-skills/skills/evodiff-sequence/SKILL.md)|用 EvoDiff 生成或补全蛋白序列。|PIE Protein Design|MIT|
+|[esm](third_party/K-Dense-AI/scientific-agent-skills/skills/esm/SKILL.md)|ESM3 补全序列、预测结构，ESMC 提取残基嵌入，ESMFold2 预测三维坐标。|K-Dense AI|MIT|
+|[esm](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/esm/SKILL.md)|ESM3 支持序列补全、折叠和逆折叠。指南还介绍 ESMC 的序列嵌入和 ESMFold2 的结构预测。|K-Dense · Drug Discovery|MIT|
 |[evolla-llm](third_party/devxia/pie-protein-design-skills/skills/evolla-llm/SKILL.md)|使用 Evolla 对蛋白序列和功能提出自然语言查询。|PIE Protein Design|MIT|
-|[progen2-sequence](third_party/devxia/pie-protein-design-skills/skills/progen2-sequence/SKILL.md)|使用 ProGen2 根据序列上下文生成候选蛋白。|PIE Protein Design|MIT|
-|[proteinbase-esm](third_party/adaptyvbio/protein-design-skills/skills/esm/SKILL.md)|用 ESM 做表征、突变打分、结构及复合物预测和结合蛋白设计。|Proteinbase|MIT|
-|[proteindt-workflow](third_party/devxia/pie-protein-design-skills/skills/proteindt-workflow/SKILL.md)|依据文字描述生成或编辑对应的蛋白序列。|PIE Protein Design|MIT|
-|[tooluniverse-protein-sae-variant-interpretation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-sae-variant-interpretation/SKILL.md)|比较 ESMC 稀疏自编码器特征，解释错义突变引起的表征变化。|ToolUniverse|Apache-2.0|
+|[proteinbase-esm](third_party/adaptyvbio/protein-design-skills/skills/esm/SKILL.md)|ESMC 和 ESM-2 提供序列嵌入、似然和变体评分。ESMFold2 涉及单链结构预测、复合物预测和结合蛋白设计。|Proteinbase|MIT|
 |[venus_finetune_workflow](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/venus_finetune_workflow/SKILL.md) ↗|用带标签的序列数据微调蛋白模型，并在新样本上预测。|VenusFactory2|VenusFactory 非商业|
-|[zero_shot_mutation_workflow](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/zero_shot_mutation_workflow/SKILL.md) ↗|通过蛋白语言模型给单点突变打分，输出排序表和位点热图。|VenusFactory2|VenusFactory 非商业|
 
 </details>
 
 <details>
-<summary><strong>突变效应与稳定性</strong> (4)</summary>
+<summary><strong>突变效应与稳定性</strong> (6)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[molclaw-foldx-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-foldx-tool/SKILL.md)|利用 FoldX 比较结构稳定性和突变前后的能量变化。|MolClaw|MIT|
 |[protein_engineering_hypothesis](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/protein_engineering_hypothesis/SKILL.md) ↗|结合蛋白功能、结构和文献提出可核对的蛋白质工程假设。|VenusFactory2|VenusFactory 非商业|
 |[relso-sequence-optimization](third_party/devxia/pie-protein-design-skills/skills/relso-sequence-optimization/SKILL.md)|在潜在表示空间中搜索目标性质更优的蛋白序列。|PIE Protein Design|MIT|
+|[tooluniverse-protein-sae-variant-interpretation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-protein-sae-variant-interpretation/SKILL.md)|使用从 ESMC 残基表示中提取的稀疏自编码器特征解读变体效应。|ToolUniverse|Apache-2.0|
 |[tooluniverse-variant-predictor-dms-validation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-variant-predictor-dms-validation/SKILL.md)|将预测的变异分数与深度突变扫描实测值对照。|ToolUniverse|Apache-2.0|
+|[zero_shot_mutation_workflow](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/zero_shot_mutation_workflow/SKILL.md) ↗|通过蛋白语言模型给单点突变打分，输出排序表和位点热图。|VenusFactory2|VenusFactory 非商业|
 
 </details>
 
@@ -539,6 +581,27 @@
 |[rhea-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/rhea-skill/SKILL.md) ↗|根据反应名称或编号检索 Rhea 生化反应记录。|Life Sciences Research|授权未明确|
 |[rhea-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/rhea-skill/SKILL.md) ↗|根据反应名称或编号检索 Rhea 生化反应记录。|Life Sciences Databases|提供方条款|
 |[tooluniverse-enzyme-kinetics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-enzyme-kinetics/SKILL.md)|分析 Km、Vmax、kcat 和催化效率等酶动力学参数。|ToolUniverse|Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>蛋白质序列嵌入</strong> (1)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[esm](third_party/Mistletoe-git/protein-binder-design-skills/skills/esm/SKILL.md)|核对已有 ESM 嵌入与序列标识，解读序列的伪对数似然。|Protein Binder Design|MIT|
+
+</details>
+
+[序列似然评分](https://llm4bio.github.io/skills/?tag=seqscore) · 3 条相关记录归在其他主要任务下。
+
+<details>
+<summary><strong>抗体序列分析</strong> (2)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[ablang-antibody](third_party/devxia/pie-protein-design-skills/skills/ablang-antibody/SKILL.md)|用 AbLang 补全抗体序列缺失的残基，提取序列嵌入。|PIE Protein Design|MIT|
+|[antibody-engineering](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/antibody-engineering/SKILL.md)|进行抗体可变区编号、CDR 注释与序列可开发性评估。|K-Dense · Drug Discovery|MIT|
 
 </details>
 
@@ -616,14 +679,14 @@
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[peptide-chemberta](skills/peptide-chemberta/SKILL.md)|核对 ChemBERTa 分词后的长度，检查多肽 SMILES 是否被截断。|LLM4Bio|MIT|
-|[peptide-esm](skills/peptide-esm/SKILL.md)|用 ESM 或 ESM-2 提取逐残基特征。|LLM4Bio|MIT|
+|[peptide-esm](skills/peptide-esm/SKILL.md)|用 ESM-2 将多肽序列转换为逐残基嵌入向量。|LLM4Bio|MIT|
 |[peptide-fegs](skills/peptide-fegs/SKILL.md)|核对从蛋白质或多肽序列计算的 FEGS 数值特征。|LLM4Bio|MIT|
 |[peptide-molformer](skills/peptide-molformer/SKILL.md)|检查 MoLFormer 为多肽 SMILES 生成的向量表示。|LLM4Bio|MIT|
 |[peptide-pdaug](skills/peptide-pdaug/SKILL.md)|查看 Galaxy 中 PDAUG 计算多肽描述符的流程。|LLM4Bio|MIT|
 |[peptide-pepland](skills/peptide-pepland/SKILL.md)|提取非标准多肽的异构图嵌入向量。|LLM4Bio|MIT|
 |[peptide-profet](skills/peptide-profet/SKILL.md)|检查 ProFET 从短肽序列计算的特征。|LLM4Bio|MIT|
-|[peptide-protbert](skills/peptide-protbert/SKILL.md)|准备 ProtBERT 输入，核对每个残基对应的嵌入向量。|LLM4Bio|MIT|
-|[peptide-prott5](skills/peptide-prott5/SKILL.md)|提取 ProtT5 编码器生成的序列表示。|LLM4Bio|MIT|
+|[peptide-protbert](skills/peptide-protbert/SKILL.md)|核对 ProtBERT 蛋白质语言模型输出的逐残基嵌入。|LLM4Bio|MIT|
+|[peptide-prott5](skills/peptide-prott5/SKILL.md)|用 ProtT5 编码器提取多肽序列的逐残基表示。|LLM4Bio|MIT|
 |[peptide-pyfeat](skills/peptide-pyfeat/SKILL.md)|从 FASTA 文件中提取蛋白质特征。|LLM4Bio|MIT|
 
 </details>
@@ -729,7 +792,7 @@
 |[genomics-workflow-acceleration](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/genomics-workflow-acceleration/SKILL.md)|评估基因组计算耗时与成本，选择适用的 Parabricks 加速方法。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[igv-validator](third_party/ClawBio/ClawBio/skills/igv-validator/SKILL.md)|借助 IGV 图像和测序比对证据复查变异。|ClawBio|MIT|
 |[parabricks](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/parabricks/SKILL.md)|在 GPU 上运行基因组读段处理、比对与变异检测流程。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[pysam](third_party/K-Dense-AI/scientific-agent-skills/skills/pysam/SKILL.md)|访问和处理 SAM、BAM、CRAM、VCF 等测序文件。|K-Dense AI|MIT|
+|[pysam](third_party/K-Dense-AI/scientific-agent-skills/skills/pysam/SKILL.md)|用 HTSlib 的 Python 接口读写比对文件和已有变异记录。|K-Dense AI|MIT|
 
 </details>
 
@@ -744,17 +807,15 @@
 </details>
 
 <details>
-<summary><strong>基因与基因组注释</strong> (12)</summary>
+<summary><strong>基因与基因组注释</strong> (10)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[ensembl-database](third_party/google-deepmind/science-skills/skills/ensembl_database/SKILL.md)|查询 Ensembl 中的基因、转录本、同源关系和变异。|DeepMind Science|Apache-2.0|
 |[ensembl-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/ensembl-skill/SKILL.md) ↗|检索 Ensembl 的基因组、基因及转录本注释。|Life Sciences Research|授权未明确|
 |[ensembl-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/ensembl-skill/SKILL.md) ↗|检索 Ensembl 的基因组、基因及转录本注释。|Life Sciences Databases|提供方条款|
-|[geniml](third_party/K-Dense-AI/scientific-agent-skills/skills/geniml/SKILL.md)|通过 Geniml 核对基因组区间并分析区域嵌入表示。|K-Dense AI|MIT|
 |[genome-compare](third_party/ClawBio/ClawBio/skills/genome-compare/SKILL.md)|对比个人基因组与参考样本的遗传特征和祖源。|ClawBio|MIT|
 |[genome-match](third_party/ClawBio/ClawBio/skills/genome-match/SKILL.md)|比较 Genomebook 模拟群体中不同配对的遗传相容性。|ClawBio|MIT|
-|[genomic-coordinates](third_party/K-Dense-AI/scientific-agent-skills/skills/genomic-coordinates/SKILL.md)|转换基因组坐标约定，检查变异表示和参考组装版本。|K-Dense AI|MIT|
 |[genomic-intelligence](third_party/K-Dense-AI/scientific-agent-skills/skills/genomic-intelligence/SKILL.md)|通过 DNA 语言模型预测调控特征、基因结构和表达。|K-Dense AI|MIT|
 |[gget](third_party/K-Dense-AI/scientific-agent-skills/skills/gget/SKILL.md)|查询基因组、转录本、基因与蛋白数据库信息。|K-Dense AI|BSD-2-Clause|
 |[gi-annotation](third_party/ClawBio/ClawBio/skills/gi-annotation/SKILL.md)|根据 DNA 序列预测基因、外显子和转录本结构。|ClawBio|MIT|
@@ -773,7 +834,7 @@
 |[ngs-dna-somatic-variants](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-somatic-variants/SKILL.md) ↗|整理和解释体细胞变异检测结果。|NGS Analysis|授权未明确|
 |[ngs-dna-umi-panel-variants](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-umi-panel-variants/SKILL.md) ↗|核对含 UMI 的靶向测序面板变异分析任务。|NGS Analysis|授权未明确|
 |[ngs-dna-variant-calling](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-dna-variant-calling/SKILL.md) ↗|管理 DNA 测序中的变异检测分析。|NGS Analysis|授权未明确|
-|[tiledbvcf](third_party/K-Dense-AI/scientific-agent-skills/skills/tiledbvcf/SKILL.md)|存储群体变异数据，按基因组区域和样本检索 VCF 记录。|K-Dense AI|MIT|
+|[variant-calling](third_party/awslabs/hcls-agent-skills/skills/variant-calling/SKILL.md)|从短读长测序数据中检测胚系和体细胞短变异。|AWS HCLS|MIT-0|
 
 </details>
 
@@ -782,6 +843,7 @@
 
 |名称|功能|来源|许可|
 |---|---|---|---|
+|[alphagenome-variant-impact-score](third_party/google-deepmind/science-skills/skills/alphagenome_variant_impact_score/SKILL.md)|用 AlphaGenome 变异影响评分（AVI）注释变异，比较其预测调控效应。|DeepMind Science|Apache-2.0|
 |[civic-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/civic-skill/SKILL.md) ↗|查询 CIViC 关于肿瘤变异临床意义的证据。|Life Sciences Research|授权未明确|
 |[civic-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/civic-skill/SKILL.md) ↗|查询 CIViC 关于肿瘤变异临床意义的证据。|Life Sciences Databases|提供方条款|
 |[clinical-variant-prioritizer](third_party/ClawBio/ClawBio/skills/clinical-variant-prioritizer/SKILL.md)|整合临床和基因组证据，对候选变异排序。|ClawBio|MIT|
@@ -807,7 +869,6 @@
 |[tooluniverse-variant-interpretation](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-variant-interpretation/SKILL.md)|整合群体频率、临床数据库和功能研究，解读遗传变异。|ToolUniverse|Apache-2.0|
 |[tooluniverse-variant-to-mechanism](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-variant-to-mechanism/SKILL.md)|从变异追踪调控环境、相关基因、分子通路和表型。|ToolUniverse|Apache-2.0|
 |[variant-annotation](third_party/ClawBio/ClawBio/skills/variant-annotation/SKILL.md)|汇总遗传变异的功能、频率及临床注释。|ClawBio|MIT|
-|[variant-calling](third_party/awslabs/hcls-agent-skills/skills/variant-calling/SKILL.md)|对测序数据进行变异检测，并核对结果文件和质量指标。|AWS HCLS|MIT-0|
 |[vcf-annotator](third_party/ClawBio/ClawBio/skills/vcf-annotator/SKILL.md)|为 VCF 记录补充基因和功能注释。|ClawBio|MIT|
 |[wes-clinical-report-en](https://github.com/ClawBio/ClawBio/blob/42b83cff1476e39794f4ee3eb4fe61a49ed5a5c0/skills/wes-clinical-report-en/SKILL.md) ↗|根据全外显子组结果生成英文临床研究报告。|ClawBio|专有|
 |[wes-clinical-report-es](https://github.com/ClawBio/ClawBio/blob/42b83cff1476e39794f4ee3eb4fe61a49ed5a5c0/skills/wes-clinical-report-es/SKILL.md) ↗|根据全外显子组结果生成西班牙语临床研究报告。|ClawBio|专有|
@@ -838,10 +899,23 @@
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[codonfm-embed](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-embed/SKILL.md)|从编码序列提取 CodonFM 表示向量，用于下游比较。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[codonfm-finetune](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-finetune/SKILL.md)|用带标签的编码序列或变异数据微调 CodonFM 模型。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[codonfm-score](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-score/SKILL.md)|检查编码序列变异，用 CodonFM 对原始和替换密码子打分。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[codonfm-embed](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-embed/SKILL.md)|用 CodonFM Encodon 提取编码序列的密码子级表征。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[codonfm-finetune](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-finetune/SKILL.md)|用带标签的编码序列或变异数据微调 CodonFM Encodon 模型。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[codonfm-score](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/codonfm-score/SKILL.md)|用 CodonFM Encodon 的掩码密码子概率为编码区变异评分。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[evo2-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/evo2-nim/SKILL.md)|通过 Evo 2 服务进行核酸序列建模和变异评分。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>基因组区间运算</strong> (5)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[geniml](third_party/K-Dense-AI/scientific-agent-skills/skills/geniml/SKILL.md)|为 Region2Vec 或 scEmbed 的基因组区间嵌入检查 BED 区域与参考区间集合。|K-Dense AI|MIT|
+|[genomic-coordinates](third_party/K-Dense-AI/scientific-agent-skills/skills/genomic-coordinates/SKILL.md)|转换基因组区间坐标，识别参考组装版本或序列名称不一致的问题。|K-Dense AI|MIT|
+|[gtars](third_party/K-Dense-AI/scientific-agent-skills/skills/gtars/SKILL.md)|用 Gtars 比较基因组区间集合，统计重叠和覆盖度，并将区域编码为词元。|K-Dense AI|MIT|
+|[polars-bio](third_party/K-Dense-AI/scientific-agent-skills/skills/polars-bio/SKILL.md)|用 Polars 计算基因组区间重叠、最近邻与覆盖度，并转换基因组文件格式。|K-Dense AI|Apache-2.0|
+|[polars-bio](third_party/ClawBio/ClawBio/skills/polars-bio/SKILL.md)|用 Polars 计算基因组区间重叠、最近邻与覆盖度，并转换基因组文件格式。|ClawBio|Apache-2.0|
 
 </details>
 
@@ -1071,19 +1145,17 @@
 </details>
 
 <details>
-<summary><strong>基因调控与染色质</strong> (15)</summary>
+<summary><strong>基因调控与染色质</strong> (13)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[alphagenome](third_party/K-Dense-AI/scientific-agent-skills/skills/alphagenome/SKILL.md)|用 AlphaGenome 研究 DNA 序列、变异和调控功能的关系。|K-Dense AI|MIT|
-|[alphagenome-atlas-website-links](third_party/google-deepmind/science-skills/skills/alphagenome_atlas_website_links/SKILL.md)|生成 AlphaGenome Atlas 的数据浏览与查询链接。|DeepMind Science|Apache-2.0|
-|[alphagenome-single-variant-analysis](third_party/google-deepmind/science-skills/skills/alphagenome_single_variant_analysis/SKILL.md)|解读单个变异在不同组织及调控轨迹上的预测影响。|DeepMind Science|Apache-2.0|
-|[alphagenome-variant-impact-score](third_party/google-deepmind/science-skills/skills/alphagenome_variant_impact_score/SKILL.md)|查询和比较变异对不同调控信号的预测分数。|DeepMind Science|Apache-2.0|
+|[alphagenome](third_party/K-Dense-AI/scientific-agent-skills/skills/alphagenome/SKILL.md)|用 AlphaGenome 及其图谱中的预计算分数比较变异对基因调控的预测影响。|K-Dense AI|MIT|
+|[alphagenome-atlas-website-links](third_party/google-deepmind/science-skills/skills/alphagenome_atlas_website_links/SKILL.md)|生成指向 AlphaGenome Atlas 中指定区域或变异的网页链接。|DeepMind Science|Apache-2.0|
+|[alphagenome-single-variant-analysis](third_party/google-deepmind/science-skills/skills/alphagenome_single_variant_analysis/SKILL.md)|用 AlphaGenome 比较单个变异的参考与替代等位基因对应的表达和染色质信号预测。|DeepMind Science|Apache-2.0|
 |[arboreto](third_party/K-Dense-AI/scientific-agent-skills/skills/arboreto/SKILL.md)|从表达矩阵推断转录因子与靶基因的调控网络。|K-Dense AI|BSD-3-Clause|
 |[gi-chromatin](third_party/ClawBio/ClawBio/skills/gi-chromatin/SKILL.md)|预测 DNA 序列对应的染色质状态和调控特征。|ClawBio|MIT|
 |[gi-enhancer](third_party/ClawBio/ClawBio/skills/gi-enhancer/SKILL.md)|分析给定序列的增强子活性预测结果。|ClawBio|MIT|
 |[gi-promoter](third_party/ClawBio/ClawBio/skills/gi-promoter/SKILL.md)|评估 DNA 模型给出的启动子特征。|ClawBio|MIT|
-|[gtars](third_party/K-Dense-AI/scientific-agent-skills/skills/gtars/SKILL.md)|处理基因组区域集合及其索引、比较和注释。|K-Dense AI|MIT|
 |[jaspar-database](third_party/google-deepmind/science-skills/skills/jaspar_database/SKILL.md)|检索 JASPAR 转录因子结合基序和位置矩阵。|DeepMind Science|Apache-2.0|
 |[tooluniverse-epigenomics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-epigenomics/SKILL.md)|综合甲基化、染色质可及性、组蛋白修饰和其他组学数据。|ToolUniverse|Apache-2.0|
 |[tooluniverse-epigenomics-chromatin](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-epigenomics-chromatin/SKILL.md)|检索染色质状态、组蛋白修饰、开放区域及转录因子结合证据。|ToolUniverse|Apache-2.0|
@@ -1102,8 +1174,6 @@
 |[methylation-clock](third_party/ClawBio/ClawBio/skills/methylation-clock/SKILL.md)|从甲基化数据估算表观遗传年龄。|ClawBio|MIT|
 
 </details>
-
-[三维基因组与 Hi-C](https://llm4bio.github.io/skills/?tag=chrom3d) · 1 条相关记录归在其他主要任务下。
 
 [返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=transcriptomics) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=transcriptomics&rank=stars)
 
@@ -1126,13 +1196,13 @@
 |[scrna-embedding](third_party/ClawBio/ClawBio/skills/scrna-embedding/SKILL.md)|为单细胞表达矩阵构建低维表示。|ClawBio|MIT|
 |[scrna-embedding-audit](third_party/ClawBio/ClawBio/skills/scrna-embedding-audit/SKILL.md)|根据细胞注释等信息比较单细胞嵌入表示的质量。|ClawBio|MIT|
 |[scrna-orchestrator](third_party/ClawBio/ClawBio/skills/scrna-orchestrator/SKILL.md)|协调单细胞的质控、整合、可视化和细胞注释。|ClawBio|MIT|
-|[scrna-seq-pipeline](third_party/awslabs/hcls-agent-skills/skills/scrna-seq-pipeline/SKILL.md)|组织单细胞 RNA 测序数据的质控、聚类和注释。|AWS HCLS|MIT-0|
+|[scrna-seq-pipeline](third_party/awslabs/hcls-agent-skills/skills/scrna-seq-pipeline/SKILL.md)|用 Scanpy 评估单细胞 RNA 测序质量，识别细胞群和标志基因。|AWS HCLS|MIT-0|
 |[scrna-seq-qc](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/scrna-seq-qc/SKILL.md) ↗|检查单细胞 RNA 数据的测序质量和细胞质量。|NGS Analysis|授权未明确|
 |[scvelo](third_party/K-Dense-AI/scientific-agent-skills/skills/scvelo/SKILL.md)|基于 RNA 剪接信息估计细胞状态变化方向和速度。|K-Dense AI|BSD-3-Clause|
 |[scvi-tools](third_party/K-Dense-AI/scientific-agent-skills/skills/scvi-tools/SKILL.md)|用 scVI、scANVI 等模型整合单细胞数据，进行批次校正和细胞注释。|K-Dense AI|BSD-3-Clause|
 |[scvi-tools](third_party/anthropics/knowledge-work-plugins/bio-research/skills/scvi-tools/SKILL.md)|用 scVI、scANVI 等模型整合单细胞数据，进行批次校正和细胞注释。|Anthropic|Apache-2.0|
 |[single-cell-rna-qc](third_party/anthropics/knowledge-work-plugins/bio-research/skills/single-cell-rna-qc/SKILL.md)|检查单细胞 RNA 数据的检测基因数、计数和线粒体比例。|Anthropic|Apache-2.0|
-|[single-cell-rnaseq](third_party/ssinder/bioinformatics-agent-skills/skills/single-cell-rnaseq/SKILL.md)|进行单细胞表达矩阵质控、降维、聚类和细胞类型分析。|Bioinformatics Agent|MIT|
+|[single-cell-rnaseq](third_party/ssinder/bioinformatics-agent-skills/skills/single-cell-rnaseq/SKILL.md)|评估单细胞计数质量，进行细胞聚类并标注细胞类型。|Bioinformatics Agent|MIT|
 |[tooluniverse-scvi-tools](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-scvi-tools/SKILL.md)|用 scVI、scANVI 等模型整合单细胞数据，进行批次校正和细胞注释。|ToolUniverse|Apache-2.0|
 |[tooluniverse-single-cell](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-single-cell/SKILL.md)|读取 h5ad 数据，用 Scanpy 或 AnnData 完成单细胞质控与分析。|ToolUniverse|Apache-2.0|
 |[trajectory-analysis](third_party/awslabs/hcls-agent-skills/skills/trajectory-analysis/SKILL.md)|从单细胞数据推断发育轨迹和状态转换。|AWS HCLS|MIT-0|
@@ -1157,8 +1227,8 @@
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[deepspot-m](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/deepspot-m/SKILL.md) ↗|从组织学图像预测空间表达模式，保留模型预测结果的来源。|K-Dense AI|非商业|
-|[deepspot-m](third_party/ClawBio/ClawBio/skills/deepspot-m/SKILL.md)|从组织学图像预测空间表达模式，保留模型预测结果的来源。|ClawBio|MIT|
+|[deepspot-m](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/deepspot-m/SKILL.md) ↗|用 DeepSpot-M 从 H&amp;E 染色组织图像预测基因表达的空间分布。|K-Dense AI|非商业|
+|[deepspot-m](third_party/ClawBio/ClawBio/skills/deepspot-m/SKILL.md)|用 DeepSpot-M 从 H&amp;E 染色组织图像预测基因表达的空间分布。|ClawBio|MIT|
 |[marker-dominance-mapper](third_party/ClawBio/ClawBio/skills/marker-dominance-mapper/SKILL.md)|依据空间表达点位的标志物丰度划分组织区域。|ClawBio|MIT|
 |[spatial-transcriptomics](third_party/ClawBio/ClawBio/skills/spatial-transcriptomics/SKILL.md)|将空间表达数据映射到组织位置，分析空间域和区域差异。|ClawBio|MIT|
 |[tooluniverse-spatial-omics-analysis](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-spatial-omics-analysis/SKILL.md)|将空间表达或蛋白信号与组织区域及邻域结构关联。|ToolUniverse|Apache-2.0|
@@ -1206,14 +1276,11 @@
 </details>
 
 <details>
-<summary><strong>质谱与谱图</strong> (4)</summary>
+<summary><strong>质谱与谱图</strong> (1)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[characterization-curation](third_party/ESRShbb/MedChemSkills/skills/characterization-curation/SKILL.md)|整理 NMR、红外、质谱和色谱表征记录，保留样品对应关系。|MedChemSkills|MIT|
 |[matchms](third_party/K-Dense-AI/scientific-agent-skills/skills/matchms/SKILL.md)|处理并比较质谱峰表，计算谱图相似性。|K-Dense AI|Apache-2.0|
-|[nmrglue](third_party/K-Dense-AI/scientific-agent-skills/skills/nmrglue/SKILL.md)|处理一维 NMR 原始信号，检查相位、化学位移和峰积分。|K-Dense AI|MIT|
-|[spectrum-atlas](third_party/ESRShbb/MedChemSkills/skills/spectrum-atlas/SKILL.md)|将 NMR、IR、HRMS 和色谱图编排为可编辑的 Word 谱图册。|MedChemSkills|MIT|
 
 </details>
 
@@ -1243,13 +1310,12 @@
 </details>
 
 <details>
-<summary><strong>代谢网络与通量</strong> (3)</summary>
+<summary><strong>代谢网络与通量</strong> (2)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[13c-metabolic-flux](third_party/K-Dense-AI/scientific-agent-skills/skills/13c-metabolic-flux/SKILL.md)|用碳同位素标记数据研究代谢通量和碳流向。|K-Dense AI|MIT|
-|[cobrapy](third_party/K-Dense-AI/scientific-agent-skills/skills/cobrapy/SKILL.md)|对代谢网络进行约束建模和通量平衡分析。|K-Dense AI|GPL-2.0|
-|[tellurium](third_party/K-Dense-AI/scientific-agent-skills/skills/tellurium/SKILL.md)|用生物化学反应网络模型模拟系统的动态行为。|K-Dense AI|MIT|
+|[13c-metabolic-flux](third_party/K-Dense-AI/scientific-agent-skills/skills/13c-metabolic-flux/SKILL.md)|用 mfapy 将代谢模型拟合到碳-13 示踪测量结果，估算细胞内代谢通量。|K-Dense AI|MIT|
+|[cobrapy](third_party/K-Dense-AI/scientific-agent-skills/skills/cobrapy/SKILL.md)|用 COBRApy 根据代谢网络及约束条件估算可行的稳态代谢通量。|K-Dense AI|GPL-2.0|
 
 </details>
 
@@ -1259,6 +1325,17 @@
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[tooluniverse-natural-product-dereplication](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-natural-product-dereplication/SKILL.md)|通过化学结构、质量和数据库记录识别已知天然产物。|ToolUniverse|Apache-2.0|
+
+</details>
+
+<details>
+<summary><strong>核磁共振波谱</strong> (3)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[characterization-curation](third_party/ESRShbb/MedChemSkills/skills/characterization-curation/SKILL.md)|按样品和批次整理核磁、红外、高分辨质谱与色谱证据。|MedChemSkills|MIT|
+|[nmr-processing](third_party/ESRShbb/MedChemSkills/skills/nmr-processing/SKILL.md)|整理核磁共振数据，核对一维谱图、处理记录与解析依据。|MedChemSkills|MIT|
+|[nmrglue](third_party/K-Dense-AI/scientific-agent-skills/skills/nmrglue/SKILL.md)|用 nmrglue 将一维核磁共振信号转换为相位校正后的谱图，检查谱峰与积分。|K-Dense AI|MIT|
 
 </details>
 
@@ -1449,6 +1526,16 @@
 
 </details>
 
+<details>
+<summary><strong>反应动力学与动态模型</strong> (2)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[cantera](third_party/K-Dense-AI/scientific-agent-skills/skills/cantera/SKILL.md)|用 Cantera 模拟均相反应器中的化学反应动力学，估算着火延迟时间。|K-Dense AI|MIT|
+|[tellurium](third_party/K-Dense-AI/scientific-agent-skills/skills/tellurium/SKILL.md)|用 Tellurium 模拟 SBML 或 Antimony 反应网络，比较物质浓度随时间的变化。|K-Dense AI|MIT|
+
+</details>
+
 [返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=systems) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=systems&rank=stars)
 
 <a name="area-discovery"></a>
@@ -1456,13 +1543,12 @@
 ## 药物发现与药化
 
 <details>
-<summary><strong>靶点发现与验证</strong> (21)</summary>
+<summary><strong>靶点发现与验证</strong> (20)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[16_DGIdb](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/dgidb/SKILL.md) ↗|查询 DGIdb 的药物与基因相互作用及可成药性。|DrugClaw|授权未明确|
 |[bindingdb-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/bindingdb/SKILL.md) ↗|从 BindingDB 检索化合物与靶点的实测结合亲和力。|DrugClaw|授权未明确|
-|[chembl-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/chembl/SKILL.md) ↗|检索 ChEMBL 中药物分子、靶点和活性实验记录。|DrugClaw|授权未明确|
 |[GDKD-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/gdkd/SKILL.md) ↗|从 GDKD 检索肿瘤特定变异的药物关联。|DrugClaw|授权未明确|
 |[molecular-targets-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/molecular_targets/SKILL.md) ↗|查询 NCI 儿童肿瘤靶点、疾病和药物的对应关系。|DrugClaw|授权未明确|
 |[NCI-DTP-MolTarget](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/molecular_targets_data/SKILL.md) ↗|查看 NCI-60 细胞系的蛋白表达和靶点数据。|DrugClaw|授权未明确|
@@ -1517,7 +1603,7 @@
 </details>
 
 <details>
-<summary><strong>化学信息学与性质</strong> (55)</summary>
+<summary><strong>化学信息学与性质</strong> (56)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -1526,6 +1612,7 @@
 |[chebi-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/chebi-skill/SKILL.md) ↗|查询 ChEBI 化学实体、本体术语和结构信息。|Life Sciences Databases|提供方条款|
 |[chembl](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/chembl/SKILL.md)|检索 ChEMBL 中化合物、活性、靶点及作用机制数据。|K-Dense · Drug Discovery|MIT|
 |[chembl-database](third_party/google-deepmind/science-skills/skills/chembl_database/SKILL.md)|查询 ChEMBL 分子、靶点、实验活性和药物记录。|DeepMind Science|Apache-2.0|
+|[chembl-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/dti/chembl/SKILL.md) ↗|从 ChEMBL 检索化合物、靶点及实验测得的生物活性。|DrugClaw|授权未明确|
 |[chembl-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/chembl-skill/SKILL.md) ↗|检索 ChEMBL 中化合物、活性、靶点及作用机制数据。|Life Sciences Research|授权未明确|
 |[chembl-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/chembl-skill/SKILL.md) ↗|检索 ChEMBL 中化合物、活性、靶点及作用机制数据。|Life Sciences Databases|提供方条款|
 |[chembl_database](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/chembl_database/SKILL.md) ↗|查询 ChEMBL 分子、靶点、实验活性和药物记录。|VenusFactory2|VenusFactory 非商业|
@@ -1541,8 +1628,9 @@
 |[kermt-embed](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-embed/SKILL.md)|用 KERMT 编码器把分子转换为向量表示。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[kermt-finetune](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-finetune/SKILL.md)|基于标记分子数据微调 KERMT 的性质预测任务。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[kermt-infer](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-infer/SKILL.md)|从 SMILES 表读取分子，用已微调的 KERMT 预测性质。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[kermt-monitor](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-monitor/SKILL.md)|查看 KERMT 训练日志、进度和检查点。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[kermt-pretrain-scratch](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-pretrain-scratch/SKILL.md)|准备分子语料并从头预训练 KERMT。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[medchem](third_party/K-Dense-AI/scientific-agent-skills/skills/medchem/SKILL.md)|用 MedChem 根据类药性规则和结构警示筛选化合物。|K-Dense AI|Apache-2.0|
+|[medchem](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/medchem/SKILL.md)|用 MedChem 根据类药性规则和结构警示筛选化合物。|K-Dense · Drug Discovery|MIT|
 |[molclaw-compound-retrieve](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-compound-retrieve/SKILL.md)|按化合物名称从 PubChem 等资源查找 SMILES。|MolClaw|MIT|
 |[molclaw-drug-likeness](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-drug-likeness/SKILL.md)|按类药性规则检查候选化合物。|MolClaw|MIT|
 |[molclaw-mol-basic-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mol-basic-metrics/SKILL.md)|计算分子量及常用分子组成描述符。|MolClaw|MIT|
@@ -1554,18 +1642,16 @@
 |[molclaw-mol-similarity](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mol-similarity/SKILL.md)|比较分子指纹与结构相似度。|MolClaw|MIT|
 |[molclaw-mol-structure-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mol-structure-metrics/SKILL.md)|统计分子结构组成及其复杂度特征。|MolClaw|MIT|
 |[molclaw-mol-topology-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mol-topology-metrics/SKILL.md)|计算分子图的拓扑描述符。|MolClaw|MIT|
-|[molclaw-molecular-property-analysis-filtering](third_party/InternScience/MolClaw/skills/L2_workflows/03-molecular-property-analysis-filtering.md) · 工作流|按分子性质和筛选条件比较化合物。|MolClaw|MIT|
+|[molclaw-molecular-property-analysis-filtering](third_party/InternScience/MolClaw/skills/L2_workflows/03-molecular-property-analysis-filtering.md) · 工作流|依据分子性质、类药性及 ADMET 预测结果筛选化合物库。|MolClaw|MIT|
 |[molclaw-smiles-fg-editor](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-smiles-fg-editor/SKILL.md)|编辑 SMILES 所表示分子中的官能团。|MolClaw|MIT|
 |[molclaw-smiles-valid-check](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-smiles-valid-check/SKILL.md)|检查 SMILES 能否被解析为有效分子结构。|MolClaw|MIT|
 |[molfeat](third_party/K-Dense-AI/scientific-agent-skills/skills/molfeat/SKILL.md)|计算分子指纹、描述符及学习得到的分子表示。|K-Dense AI|Apache-2.0|
 |[molfeat](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/molfeat/SKILL.md)|计算分子指纹、描述符及学习得到的分子表示。|K-Dense · Drug Discovery|MIT|
-|[nvmolkit-usage](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/nvmolkit-usage/SKILL.md)|使用 GPU 加速分子指纹、相似性搜索、构象生成和聚类。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[nvmolkit-usage](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/nvmolkit-usage/SKILL.md)|用 nvMolKit 在 GPU 上计算分子指纹、检索相似分子和处理分子构象。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[openbabel](third_party/jinzhezenggroup/computational-chemistry-agent-skills/data-processing/openbabel/SKILL.md)|进行化学结构格式转换、分子处理及属性计算。|Computational Chemistry|LGPL-3.0-or-later|
 |[pubchem-database](third_party/google-deepmind/science-skills/skills/pubchem_database/SKILL.md)|检索 PubChem 中化合物标识、结构和实验属性。|DeepMind Science|Apache-2.0|
 |[pubchem-pug-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/pubchem-pug-skill/SKILL.md) ↗|通过 PUG REST 查询 PubChem 化合物结构与性质。|Life Sciences Research|授权未明确|
 |[pubchem-pug-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/pubchem-pug-skill/SKILL.md) ↗|通过 PUG REST 查询 PubChem 化合物结构与性质。|Life Sciences Databases|提供方条款|
-|[pytdc](third_party/K-Dense-AI/scientific-agent-skills/skills/pytdc/SKILL.md)|读取 Therapeutics Data Commons 数据并开展药物性质基准评估。|K-Dense AI|MIT|
-|[pytdc](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/pytdc/SKILL.md)|读取 Therapeutics Data Commons 数据并开展药物性质基准评估。|K-Dense · Drug Discovery|MIT|
 |[rdkit](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/rdkit/SKILL.md) ↗|读取 SMILES、SDF 等分子数据，计算性质和指纹，进行相似性与子结构检索。|VenusFactory2|VenusFactory 非商业|
 |[rdkit](third_party/K-Dense-AI/scientific-agent-skills/skills/rdkit/SKILL.md)|读取 SMILES、SDF 等分子数据，计算性质和指纹，进行相似性与子结构检索。|K-Dense AI|BSD-3-Clause|
 |[rdkit](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/rdkit/SKILL.md)|读取 SMILES、SDF 等分子数据，计算性质和指纹，进行相似性与子结构检索。|K-Dense · Drug Discovery|MIT|
@@ -1574,8 +1660,9 @@
 |[search-species](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/search-species/SKILL.md)|按化学名称查询 SMILES、分子式、质量和结构图。|Computational Chemistry|LGPL-3.0-or-later|
 |[tooluniverse-chemical-compound-retrieval](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-chemical-compound-retrieval/SKILL.md)|解析化合物名称与编号，查询结构和理化属性。|ToolUniverse|Apache-2.0|
 |[tooluniverse-chemical-sourcing](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-chemical-sourcing/SKILL.md)|核对化合物身份并查询商业供应商收录情况。|ToolUniverse|Apache-2.0|
-|[torchdrug](third_party/K-Dense-AI/scientific-agent-skills/skills/torchdrug/SKILL.md)|对分子图和生物医学数据开展图学习任务。|K-Dense AI|Apache-2.0|
-|[unimol](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-representation/unimol/SKILL.md)|使用 Uni-Mol 三维表征模型开展分子性质分析。|Computational Chemistry|LGPL-3.0-or-later|
+|[tooluniverse-small-molecule-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-small-molecule-discovery/SKILL.md)|跨数据库检索化合物身份、实测活性、ADMET 预测和供应信息。|ToolUniverse|Apache-2.0|
+|[torchdrug](third_party/K-Dense-AI/scientific-agent-skills/skills/torchdrug/SKILL.md)|使用 TorchDrug 进行分子图学习、性质预测、分子生成与逆合成分析。|K-Dense AI|Apache-2.0|
+|[unimol](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-representation/unimol/SKILL.md)|用 Uni-Mol 提取分子表征，训练或评估分类与回归模型。|Computational Chemistry|LGPL-3.0-or-later|
 
 </details>
 
@@ -1585,7 +1672,7 @@
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[boltz-small-molecule-design](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-small-molecule-design/SKILL.md)|根据目标和约束组织 Boltz 小分子设计任务。|Boltz API CLI|MIT|
-|[drug-discovery-pipeline](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/drug-discovery-pipeline/SKILL.md)|通过 NVIDIA 托管服务比较 GenMol、DiffDock 和 Boltz-2 的分子生成、对接与亲和力预测结果。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[drug-discovery-pipeline](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/drug-discovery-pipeline/SKILL.md)|在 BioNeMo 流程中分别查看 GenMol 生成的分子、DiffDock 预测的结合姿势和 Boltz-2 估算的亲和力。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[generative-design](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/generative-design/SKILL.md)|使用 REINVENT 4 生成和优化小分子候选。|K-Dense · Drug Discovery|MIT|
 |[genmol-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/genmol-nim/SKILL.md)|基于 GenMol 进行小分子生成、骨架修饰与先导化合物优化。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[medchem-atom-walk](third_party/yangsong0626/medchem-design-skills/.agents/skills/medchem-atom-walk/SKILL.md)|系统比较分子上不同位置的原子或取代基变化。|MedChem Design|MIT|
@@ -1607,20 +1694,19 @@
 </details>
 
 <details>
-<summary><strong>分子对接与虚拟筛选</strong> (18)</summary>
+<summary><strong>配体对接与虚拟筛选</strong> (16)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[autodock-vina](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/autodock-vina/SKILL.md)|通过 Meeko 和 AutoDock Vina 准备对接体系并评价结合姿势。|K-Dense · Drug Discovery|MIT|
-|[boltz-small-molecule-screen](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-small-molecule-screen/SKILL.md)|用 Boltz 比较候选小分子在指定靶点上的预测结果。|Boltz API CLI|MIT|
+|[boltz-small-molecule-screen](third_party/openai/plugins/plugins/boltz-api-cli/skills/boltz-small-molecule-screen/SKILL.md)|用 Boltz 针对单个靶点筛选小分子库，对比候选分子排名与 ADME 预测。|Boltz API CLI|MIT|
 |[diffdock](third_party/K-Dense-AI/scientific-agent-skills/skills/diffdock/SKILL.md)|预测小分子与蛋白质的对接构象，并检查姿势排序。|K-Dense AI|MIT|
 |[diffdock](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/diffdock/SKILL.md)|预测小分子与蛋白质的对接构象，并检查姿势排序。|K-Dense · Drug Discovery|MIT|
 |[diffdock-ligand](third_party/devxia/pie-protein-design-skills/skills/diffdock-ligand/SKILL.md)|用 DiffDock 评估候选配体在蛋白上的结合姿势。|PIE Protein Design|MIT|
 |[diffdock-nim](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/diffdock-nim/SKILL.md)|通过 NVIDIA DiffDock NIM 预测配体在蛋白上的结合姿势。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[molclaw-diffdock-auto](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-diffdock-auto/SKILL.md)|用 DiffDock 预测蛋白与配体的对接姿势。|MolClaw|MIT|
 |[molclaw-docking-screening](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-docking-screening/SKILL.md)|对候选化合物进行批量分子对接和筛选。|MolClaw|MIT|
-|[molclaw-equiscore-docking](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-equiscore-docking/SKILL.md)|准备对接输入，并用 EquiScore 评价结合姿势。|MolClaw|MIT|
-|[molclaw-equiscore-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-equiscore-tool/SKILL.md)|对已有蛋白配体复合物进行 EquiScore 评分。|MolClaw|MIT|
+|[molclaw-equiscore-docking](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-equiscore-docking/SKILL.md)|使用 EquiScore 对已对接分子的结合姿势评分并排序。|MolClaw|MIT|
 |[molclaw-karmadock-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-karmadock-tool/SKILL.md)|用 KarmaDock 进行蛋白配体对接和姿势评价。|MolClaw|MIT|
 |[molclaw-molecular-docking-screening](third_party/InternScience/MolClaw/skills/L2_workflows/02-molecular-docking-screening.md) · 工作流|组织批量对接、打分和虚拟筛选结果。|MolClaw|MIT|
 |[molclaw-multi-target-selectivity-assessment](third_party/InternScience/MolClaw/skills/L2_workflows/11-multi-target-selectivity-assessment.md) · 工作流|比较同一分子在多个靶点上的预测选择性。|MolClaw|MIT|
@@ -1628,23 +1714,18 @@
 |[molecular-docking](third_party/awslabs/hcls-agent-skills/skills/molecular-docking/SKILL.md)|用 AutoDock Vina 进行蛋白与小分子对接分析。|AWS HCLS|MIT-0|
 |[structure-based-drug-design](third_party/awslabs/hcls-agent-skills/skills/structure-based-drug-design/SKILL.md)|依据靶点结构、口袋和配体结合信息开展药物设计分析。|AWS HCLS|MIT-0|
 |[tooluniverse-binder-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-binder-discovery/SKILL.md)|针对蛋白靶点寻找小分子配体，综合相似性、成药性与筛选证据。|ToolUniverse|Apache-2.0|
-|[tooluniverse-small-molecule-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-small-molecule-discovery/SKILL.md)|综合靶点、分子性质、对接和活性证据筛选小分子。|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>活性数据与构效关系</strong> (11)</summary>
+<summary><strong>活性数据与构效关系</strong> (7)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[bindingdb-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/bindingdb-skill/SKILL.md) ↗|检索 BindingDB 的靶点、配体和实测亲和力。|Life Sciences Research|授权未明确|
 |[bindingdb-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/bindingdb-skill/SKILL.md) ↗|检索 BindingDB 的靶点、配体和实测亲和力。|Life Sciences Databases|提供方条款|
-|[dose-response](third_party/RConsortium/pharma-skills/dose-response/SKILL.md)|从统计分析计划等文件提取剂量响应要求并生成 R 分析代码。|R Consortium|MIT|
-|[gdsc](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/drug_molecular_property/gdsc/SKILL.md) ↗|比较 GDSC 癌细胞系的药物反应和分子特征。|DrugClaw|授权未明确|
-|[medchem](third_party/K-Dense-AI/scientific-agent-skills/skills/medchem/SKILL.md)|用类药性规则、结构警示和药物化学过滤器评价分子。|K-Dense AI|Apache-2.0|
-|[medchem](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/medchem/SKILL.md)|用类药性规则、结构警示和药物化学过滤器评价分子。|K-Dense · Drug Discovery|MIT|
+|[gdsc](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/drug_molecular_property/gdsc/SKILL.md) ↗|从 GDSC 查询癌细胞系的药物敏感性及基因组特征。|DrugClaw|授权未明确|
 |[medchem-sar-analysis](third_party/ESRShbb/MedChemSkills/skills/medchem-sar-analysis/SKILL.md)|对比成对取代与活性差异，识别活性悬崖和效应反转，回查实验记录。|MedChemSkills|MIT|
-|[molclaw-boltz2-affinity](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-boltz2-affinity/SKILL.md)|用 Boltz-2 估计蛋白与候选分子的结合亲和力。|MolClaw|MIT|
 |[prism-ic50-analysis](third_party/ESRShbb/MedChemSkills/skills/prism-ic50-analysis/SKILL.md)|从 Prism 的 PZFX 表提取剂量反应数据，整理重复测定和 IC₅₀ 拟合结果。|MedChemSkills|MIT|
 |[tooluniverse-dose-response](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-dose-response/SKILL.md)|拟合浓度或剂量与响应的关系，估算 IC50、EC50 和最大效应等指标。|ToolUniverse|Apache-2.0|
 |[tooluniverse-drug-synergy](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-drug-synergy/SKILL.md)|比较药物联用的协同、相加或拮抗效应。|ToolUniverse|Apache-2.0|
@@ -1671,13 +1752,14 @@
 </details>
 
 <details>
-<summary><strong>药代与药效</strong> (4)</summary>
+<summary><strong>药代与药效</strong> (5)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[admiral-adpc](third_party/RConsortium/pharma-skills/admiral/admiral-adpc/SKILL.md)|构建药物浓度分析集，支持药代动力学分析。|R Consortium|MIT|
 |[pkpd-modeling](third_party/K-Dense-AI/scientific-agent-skills/skills/pkpd-modeling/SKILL.md)|建立药代动力学和药效学模型，解释暴露与效应关系。|K-Dense AI|MIT|
 |[pkpd-translation](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/pkpd-translation/SKILL.md)|基于体外活性与动物药代数据建立暴露量转化假设。|K-Dense · Drug Discovery|MIT|
+|[tooluniverse-computational-biophysics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-computational-biophysics/SKILL.md)|计算药代动力学、酶动力学、流行病学及相关生物物理问题中的定量指标。|ToolUniverse|Apache-2.0|
 |[tooluniverse-pharmacokinetics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-pharmacokinetics/SKILL.md)|整理药物吸收、分布、清除和暴露数据。|ToolUniverse|Apache-2.0|
 
 </details>
@@ -1705,11 +1787,10 @@
 </details>
 
 <details>
-<summary><strong>合成规划与反应</strong> (4)</summary>
+<summary><strong>合成规划与反应</strong> (3)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[nmr-processing](third_party/ESRShbb/MedChemSkills/skills/nmr-processing/SKILL.md)|整理核磁原始文件、谱图和一维 NMR 处理证据。|MedChemSkills|MIT|
 |[retrosynthesis](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/retrosynthesis/SKILL.md)|从目标分子回溯可能的合成路线与起始原料。|K-Dense · Drug Discovery|MIT|
 |[tooluniverse-organic-chemistry](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-organic-chemistry/SKILL.md)|整理有机化合物的结构、反应及合成信息。|ToolUniverse|Apache-2.0|
 |[tooluniverse-reaction-engineering](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-reaction-engineering/SKILL.md)|研究化学反应的动力学和工程参数。|ToolUniverse|Apache-2.0|
@@ -1787,6 +1868,27 @@
 
 </details>
 
+<details>
+<summary><strong>结合姿势检查与重评分</strong> (4)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[molclaw-equiscore-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-equiscore-tool/SKILL.md)|使用 EquiScore 提取口袋并对结合姿势重新评分，也可同时进行对接和评分。|MolClaw|MIT|
+|[molclaw-post-docking-evaluation](third_party/InternScience/MolClaw/skills/L2_workflows/08-post-docking-evaluation.md) · 工作流|对已有对接姿势重新评分，总结分子间接触并比较构效趋势。|MolClaw|MIT|
+|[molclaw-prolif-docking](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-prolif-docking/SKILL.md)|用 ProLIF 从已有对接姿势提取蛋白与配体的相互作用指纹。|MolClaw|MIT|
+|[posebusters](skills/posebusters/SKILL.md)|使用 PoseBusters 检查已有配体与环肽结合姿势的几何合理性、空间冲突及与蛋白的重叠。|LLM4Bio|MIT|
+
+</details>
+
+<details>
+<summary><strong>结合亲和力预测</strong> (1)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[molclaw-boltz2-affinity](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-boltz2-affinity/SKILL.md)|使用 Boltz-2 根据蛋白质序列和配体 SMILES 估算小分子的结合亲和力。|MolClaw|MIT|
+
+</details>
+
 [返回分类](#按研究方向浏览) · [筛选本方向](https://llm4bio.github.io/skills/?group=discovery) · [本分类 Star 排行榜](https://llm4bio.github.io/skills/?group=discovery&rank=stars)
 
 <a name="area-chemistry"></a>
@@ -1794,82 +1896,75 @@
 ## 分子模拟与计算化学
 
 <details>
-<summary><strong>分子动力学</strong> (27)</summary>
+<summary><strong>分子动力学</strong> (21)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[bioemu-ensemble](third_party/devxia/pie-protein-design-skills/skills/bioemu-ensemble/SKILL.md)|使用 BioEmu 研究蛋白质构象集合。|PIE Protein Design|MIT|
-|[bioemu-sample](third_party/matsunagalab/mdclaw/skills/bioemu-sample/SKILL.md)|用 BioEmu 生成单体候选构象，衔接分子模拟准备。|MDClaw|MIT|
-|[common](third_party/matsunagalab/mdclaw/skills/common/SKILL.md)|查看已有结构、模拟轨迹和任务进度。|MDClaw|MIT|
+|[cupotential-openmm](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-openmm/SKILL.md)|在 OpenMM 中使用 cuPotential 力项进行分子动力学模拟。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[lammps-deepmd](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/lammps-deepmd/SKILL.md)|在 LAMMPS 中使用 DeePMD-kit 提供的机器学习势进行分子动力学模拟。|Computational Chemistry|LGPL-3.0-or-later|
+|[lammps-reaxff](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/lammps-reaxff/SKILL.md)|用 LAMMPS 和 ReaxFF 反应力场进行反应分子动力学模拟。|Computational Chemistry|LGPL-3.0-or-later|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-workflows/md/SKILL.md)|ase-workflows · 准备分子动力学任务和运行输入。|Computational Chemistry / ase-workflows|MIT|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dft-abinit/md/SKILL.md)|dft-abinit · 准备分子动力学任务和运行输入。|Computational Chemistry / dft-abinit|MIT|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dft-cp2k/md/SKILL.md)|dft-cp2k · 准备分子动力学任务和运行输入。|Computational Chemistry / dft-cp2k|MIT|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dft-siesta/md/SKILL.md)|dft-siesta · 准备分子动力学任务和运行输入。|Computational Chemistry / dft-siesta|MIT|
 |[md](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dftbplus/md/SKILL.md)|dftbplus · 准备分子动力学任务和运行输入。|Computational Chemistry / dftbplus|LGPL-3.0-or-later|
 |[md-abfe](third_party/matsunagalab/mdclaw/skills/md-abfe/SKILL.md)|通过双解耦计算蛋白与单个中性非共价配体的绝对结合自由能。|MDClaw|MIT|
-|[md-analyze](third_party/matsunagalab/mdclaw/skills/md-analyze/SKILL.md)|处理模拟轨迹并分析结构随时间的变化和稳定性。|MDClaw|MIT|
 |[md-equilibration](third_party/matsunagalab/mdclaw/skills/md-equilibration/SKILL.md)|检查体系最小化和平衡过程，确认状态后转入生产模拟。|MDClaw|MIT|
 |[md-fep](third_party/matsunagalab/mdclaw/skills/md-fep/SKILL.md)|用自由能微扰比较蛋白单点突变引起的折叠稳定性变化。|MDClaw|MIT|
-|[md-prepare](third_party/matsunagalab/mdclaw/skills/md-prepare/SKILL.md)|整理结构、力场和溶剂体系，为分子动力学准备输入。|MDClaw|MIT|
 |[md-production](third_party/matsunagalab/mdclaw/skills/md-production/SKILL.md)|组织 OpenMM 生产模拟，记录运行状态、轨迹与恢复点。|MDClaw|MIT|
-|[md-report](third_party/matsunagalab/mdclaw/skills/md-report/SKILL.md)|汇总模拟条件、轨迹分析和图表，生成研究报告。|MDClaw|MIT|
 |[md-study](third_party/matsunagalab/mdclaw/skills/md-study/SKILL.md)|组织多个分子动力学任务，跟踪输入输出和阶段状态。|MDClaw|MIT|
 |[md-we](third_party/matsunagalab/mdclaw/skills/md-we/SKILL.md)|使用加权系综模拟研究动力学速率及平均首次到达时间。|MDClaw|MIT|
 |[molclaw-goca-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-goca-tool/SKILL.md)|整理 GoCa 粗粒化蛋白动力学模拟及其输出。|MolClaw|MIT|
 |[molclaw-openawsem-tool](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-openawsem-tool/SKILL.md)|整理 OpenAWSEM 粗粒化蛋白模拟任务。|MolClaw|MIT|
-|[molclaw-protein-openmm](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-openmm/SKILL.md)|通过 OpenMM 进行蛋白质分子动力学模拟。|MolClaw|MIT|
-|[molclaw-run-bioemu](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-run-bioemu/SKILL.md)|通过 BioEmu 采样蛋白质构象集合。|MolClaw|MIT|
-|[molecular-dynamics](third_party/ssinder/bioinformatics-agent-skills/skills/molecular-dynamics/SKILL.md)|准备分子模拟，分析体系稳定性和轨迹特征。|Bioinformatics Agent|MIT|
-|[molecular-dynamics](third_party/K-Dense-AI/scientific-agent-skills/skills/molecular-dynamics/SKILL.md)|准备分子模拟，分析体系稳定性和轨迹特征。|K-Dense AI|MIT|
-|[molecular-dynamics](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/molecular-dynamics/SKILL.md)|准备分子模拟，分析体系稳定性和轨迹特征。|K-Dense · Drug Discovery|MIT|
+|[molclaw-protein-openmm](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-openmm/SKILL.md)|用 OpenMM 对蛋白质进行分子动力学模拟，从轨迹中提取结构。|MolClaw|MIT|
+|[molecular-dynamics](third_party/K-Dense-AI/scientific-agent-skills/skills/molecular-dynamics/SKILL.md)|OpenMM 模拟分子运动，MDAnalysis 分析模拟轨迹中各帧的变化。|K-Dense AI|MIT|
+|[molecular-dynamics](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/molecular-dynamics/SKILL.md)|OpenMM 模拟分子运动，MDAnalysis 分析模拟轨迹中各帧的变化。|K-Dense · Drug Discovery|MIT|
 |[openmm](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/SKILL.md) ↗|用 OpenMM 管理分子模拟、力场、积分器与计算平台。|OpenMM · AREX|多种许可|
 |[simulation-workflows](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/simulation-workflows/SKILL.md) ↗|组织 OpenMM 的模拟准备、运行和结果分析。|OpenMM · AREX|多种许可|
-|[tooluniverse-computational-biophysics](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-computational-biophysics/SKILL.md)|用计算生物物理方法分析分子结构、运动与相互作用。|ToolUniverse|Apache-2.0|
 
 </details>
 
 <details>
-<summary><strong>构象采样与轨迹</strong> (2)</summary>
+<summary><strong>构象与轨迹分析</strong> (4)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
-|[alphaflow-ensemble](third_party/devxia/pie-protein-design-skills/skills/alphaflow-ensemble/SKILL.md)|用 AlphaFlow 采样蛋白构象集合，分析结构多样性。|PIE Protein Design|MIT|
+|[md-analyze](third_party/matsunagalab/mdclaw/skills/md-analyze/SKILL.md)|使用 MDClaw 分析已有的分子动力学轨迹并汇总结构变化。|MDClaw|MIT|
 |[molclaw-conformational-sampling-analysis](third_party/InternScience/MolClaw/skills/L2_workflows/07-conformational-sampling-analysis.md) · 工作流|汇总分子构象采样和分布分析结果。|MolClaw|MIT|
+|[molecular-dynamics](third_party/ssinder/bioinformatics-agent-skills/skills/molecular-dynamics/SKILL.md)|分析已有分子动力学轨迹中的波动、构象分群及结构描述量。|Bioinformatics Agent|MIT|
+|[reacnetgenerator](third_party/jinzhezenggroup/computational-chemistry-agent-skills/analysis/reacnetgenerator/SKILL.md)|用 ReacNetGenerator 从反应分子动力学轨迹提取化学反应网络。|Computational Chemistry|LGPL-3.0-or-later|
 
 </details>
 
 <details>
-<summary><strong>自由能计算</strong> (4)</summary>
+<summary><strong>自由能计算</strong> (5)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[free-energy-perturbation](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/free-energy-perturbation/SKILL.md)|通过 OpenFE 计算相对或绝对结合自由能并评估不确定性。|K-Dense · Drug Discovery|MIT|
-|[molclaw-binding-free-energy-calculation](third_party/InternScience/MolClaw/skills/L2_workflows/06-binding-free-energy-calculation.md) · 工作流|汇总复合物结合自由能的计算和分析流程。|MolClaw|MIT|
-|[molclaw-mmpbsa-toolkit](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mmpbsa-toolkit/SKILL.md)|用 MM/PBSA 方法估计分子结合自由能。|MolClaw|MIT|
+|[molclaw-binding-free-energy-calculation](third_party/InternScience/MolClaw/skills/L2_workflows/06-binding-free-energy-calculation.md) · 工作流|通过分子动力学估算复合物的结合自由能，分析模拟轨迹及残基贡献。|MolClaw|MIT|
+|[molclaw-mmpbsa-toolkit](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-mmpbsa-toolkit/SKILL.md)|用 MM/PBSA 或 MM/GBSA 评估结合自由能，也可对蛋白质复合物进行分子动力学模拟。|MolClaw|MIT|
 |[molclaw-protein-ligand-mmpbsa](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-ligand-mmpbsa/SKILL.md)|使用 MM/PBSA 分析蛋白与小分子配体的结合能。|MolClaw|MIT|
+|[molclaw-protein-protein-mmpbsa](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-protein-mmpbsa/SKILL.md)|通过分子动力学与 MM/PBSA 或 MM/GBSA 估算蛋白质之间的结合自由能。|MolClaw|MIT|
 
 </details>
 
 <details>
-<summary><strong>力场与参数化</strong> (10)</summary>
+<summary><strong>力场与参数化</strong> (6)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[antechamber](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/antechamber/SKILL.md)|为分子模拟整理小分子的原子类型、电荷与力场参数。|Computational Chemistry|LGPL-3.0-or-later|
 |[cupotential-benchmark](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-benchmark/SKILL.md)|测量并比较不同体系下势能计算的速度和资源开销。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[cupotential-custom-potentials](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-custom-potentials/SKILL.md)|在 cuPotential 中实现并测试自定义相互作用势。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
-|[cupotential-openmm](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-openmm/SKILL.md)|将 cuPotential 势能计算接入 OpenMM 分子模拟。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[cupotential-validate](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-validate/SKILL.md)|核对模拟势能、力及其数值一致性。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[custom-forces-integrators](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/custom-forces-integrators/SKILL.md) ↗|组织 OpenMM 自定义力及积分器的实现与检查。|OpenMM · AREX|多种许可|
-|[development-extensions](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/development-extensions/SKILL.md) ↗|了解 OpenMM 插件、接口扩展和开发流程。|OpenMM · AREX|多种许可|
 |[force-fields-modeling](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/force-fields-modeling/SKILL.md) ↗|用 OpenMM 组织分子建模、力场选择及参数设置。|OpenMM · AREX|多种许可|
-|[packmol-generate-mixture](third_party/jinzhezenggroup/computational-chemistry-agent-skills/data-processing/packmol-generate-mixture/SKILL.md)|用 Packmol 构建多组分分子模拟体系。|Computational Chemistry|LGPL-3.0-or-later|
-|[platforms-performance](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/platforms-performance/SKILL.md) ↗|比较 OpenMM 计算平台、硬件配置和运行性能。|OpenMM · AREX|多种许可|
 
 </details>
 
 <details>
-<summary><strong>量子化学与材料</strong> (57)</summary>
+<summary><strong>量子化学与材料</strong> (56)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -1895,7 +1990,6 @@
 |[electronic](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/dftbplus/electronic/SKILL.md)|dftbplus · 进行电子结构计算与结果分析。|Computational Chemistry / dftbplus|LGPL-3.0-or-later|
 |[gjf-flux](third_party/jinzhezenggroup/computational-chemistry-agent-skills/quantum-chemistry/gjf-flux/SKILL.md)|组装和提取 Gaussian 作业输入文件中的计算与分子信息。|Computational Chemistry|LGPL-3.0-or-later|
 |[gpaw](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-calculators/gpaw/SKILL.md)|配置 ASE 中的 GPAW 电子结构计算器。|Computational Chemistry|MIT|
-|[mace](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-calculators/mace/SKILL.md)|在 ASE 中配置 MACE 机器学习势计算器。|Computational Chemistry|MIT|
 |[neb](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-workflows/neb/SKILL.md)|通过 ASE 的弹性带方法研究两种结构之间的反应路径。|Computational Chemistry|MIT|
 |[phonopy](third_party/jinzhezenggroup/computational-chemistry-agent-skills/analysis/phonopy/SKILL.md)|利用 Phonopy 分析声子谱及晶格振动性质。|Computational Chemistry|LGPL-3.0-or-later|
 |[pycalphad](third_party/K-Dense-AI/scientific-agent-skills/skills/pycalphad/SKILL.md)|计算多组分材料的热力学平衡与相图。|K-Dense AI|MIT|
@@ -1934,21 +2028,29 @@
 </details>
 
 <details>
-<summary><strong>机器学习势能面</strong> (11)</summary>
+<summary><strong>机器学习势能面</strong> (7)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[deepmd-finetune-dpa3](third_party/jinzhezenggroup/computational-chemistry-agent-skills/machine-learning-potentials/deepmd-finetune-dpa3/SKILL.md)|在 DeePMD-kit 中微调 DPA3 预训练势能模型。|Computational Chemistry|LGPL-3.0-or-later|
 |[deepmd-python-inference](third_party/jinzhezenggroup/computational-chemistry-agent-skills/machine-learning-potentials/deepmd-python-inference/SKILL.md)|从 Python 调用 DeepMD 模型预测能量和原子受力。|Computational Chemistry|LGPL-3.0-or-later|
 |[deepmd-train](third_party/jinzhezenggroup/computational-chemistry-agent-skills/machine-learning-potentials/deepmd-train/SKILL.md)|配置和检查 DeepMD 势能模型训练任务。|Computational Chemistry|LGPL-3.0-or-later|
-|[dpdata-cli](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdata-cli/SKILL.md)|用 dpdata 命令行检查和转换原子模拟数据。|Computational Chemistry|LGPL-3.0|
 |[dpdata-driver](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdata-driver/SKILL.md)|在 dpdata 中配置计算驱动程序并管理结构标注。|Computational Chemistry|LGPL-3.0-or-later|
 |[dpdata-minimizer](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdata-minimizer/SKILL.md)|用 dpdata 优化结构的几何构型。|Computational Chemistry|LGPL-3.0|
-|[dpdisp-submit](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdisp-submit/SKILL.md)|使用 DPDispatcher 提交并管理批量计算任务。|Computational Chemistry|LGPL-3.0-or-later|
 |[dpgen-simplify](third_party/jinzhezenggroup/computational-chemistry-agent-skills/machine-learning-potentials/dpgen-simplify/SKILL.md)|从重复的 DeepMD 数据集中筛选代表性构型。|Computational Chemistry|LGPL-3.0-or-later|
-|[lammps-deepmd](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/lammps-deepmd/SKILL.md)|用 LAMMPS 与 DeepMD 势开展原子动力学模拟。|Computational Chemistry|LGPL-3.0-or-later|
-|[lammps-reaxff](third_party/jinzhezenggroup/computational-chemistry-agent-skills/molecular-dynamics/lammps-reaxff/SKILL.md)|用 LAMMPS 的 ReaxFF 力场分析反应动力学。|Computational Chemistry|LGPL-3.0-or-later|
-|[reacnetgenerator](third_party/jinzhezenggroup/computational-chemistry-agent-skills/analysis/reacnetgenerator/SKILL.md)|从反应型分子动力学轨迹中提取反应网络。|Computational Chemistry|LGPL-3.0-or-later|
+|[mace](third_party/jinzhezenggroup/computational-chemistry-agent-skills/atomistic-workflows/ase/ase-calculators/mace/SKILL.md)|在 ASE 中将 MACE 机器学习原子间势配置为计算器。|Computational Chemistry|MIT|
+
+</details>
+
+<details>
+<summary><strong>蛋白质构象集合采样</strong> (4)</summary>
+
+|名称|功能|来源|许可|
+|---|---|---|---|
+|[alphaflow-ensemble](third_party/devxia/pie-protein-design-skills/skills/alphaflow-ensemble/SKILL.md)|用 AlphaFlow 或 ESMFlow 生成模型对同一蛋白质的多种构象进行采样。|PIE Protein Design|MIT|
+|[bioemu-ensemble](third_party/devxia/pie-protein-design-skills/skills/bioemu-ensemble/SKILL.md)|用 BioEmu 从蛋白质序列直接采样平衡态构象集合。|PIE Protein Design|MIT|
+|[bioemu-sample](third_party/matsunagalab/mdclaw/skills/bioemu-sample/SKILL.md)|用 BioEmu 采样单体蛋白构象，作为后续分子动力学研究的候选初始结构。|MDClaw|MIT|
+|[molclaw-run-bioemu](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-run-bioemu/SKILL.md)|用 BioEmu 从蛋白质序列采样多种构象并提取结构用于分析。|MolClaw|MIT|
 
 </details>
 
@@ -1997,7 +2099,7 @@
 </details>
 
 <details>
-<summary><strong>临床试验与研究设计</strong> (14)</summary>
+<summary><strong>临床试验与研究设计</strong> (15)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -2009,6 +2111,7 @@
 |[clinicaltrials](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/clinicaltrials/SKILL.md)|通过 ClinicalTrials.gov v2 查询试验记录、状态和研究字段。|K-Dense · Drug Discovery|MIT|
 |[clinicaltrials-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/clinicaltrials-skill/SKILL.md) ↗|通过 ClinicalTrials.gov v2 查询试验记录、状态和研究字段。|Life Sciences Research|授权未明确|
 |[clinicaltrials-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/clinicaltrials-skill/SKILL.md) ↗|通过 ClinicalTrials.gov v2 查询试验记录、状态和研究字段。|Life Sciences Databases|提供方条款|
+|[dose-response](third_party/RConsortium/pharma-skills/dose-response/SKILL.md)|依据临床试验分析方案，使用方差分析或协方差分析评估剂量与反应的关系。|R Consortium|MIT|
 |[edc-data-validation](third_party/awslabs/hcls-agent-skills/skills/edc-data-validation/SKILL.md)|检查临床电子数据采集系统中的缺失、异常和逻辑冲突。|AWS HCLS|MIT-0|
 |[gsdose](third_party/RConsortium/pharma-skills/gsdose/SKILL.md)|设计和分析含剂量选择的自适应 II/III 期试验。|R Consortium|MIT|
 |[paperclip](third_party/K-Dense-AI/scientific-agent-skills/skills/paperclip/SKILL.md)|查询生物医学论文、监管文件、临床试验和蛋白记录。|K-Dense AI|MIT|
@@ -2162,7 +2265,7 @@
 ## 数据与研究方法
 
 <details>
-<summary><strong>数据资源与本体</strong> (24)</summary>
+<summary><strong>数据资源与本体</strong> (27)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -2186,8 +2289,11 @@
 |[ncbi-entrez-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/ncbi-entrez-skill/SKILL.md) ↗|通过 Entrez 检索 NCBI 的文献和生物医学数据库记录。|Life Sciences Databases|提供方条款|
 |[ncbi-entrez-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/ncbi-entrez-skill/SKILL.md) ↗|通过 Entrez 检索 NCBI 的文献和生物医学数据库记录。|Life Sciences Literature|提供方条款|
 |[ontology-term-resolution](third_party/K-Dense-AI/scientific-agent-skills/skills/ontology-term-resolution/SKILL.md)|解析生物医学术语，获取标准本体编号及同义词。|K-Dense AI|MIT|
+|[pytdc](third_party/K-Dense-AI/scientific-agent-skills/skills/pytdc/SKILL.md)|读取 Therapeutics Data Commons 数据集，按具体任务的数据划分和评测指标比较模型。|K-Dense AI|MIT|
+|[pytdc](third_party/K-Dense-AI/drug-discovery-agent-skills/skills/pytdc/SKILL.md)|读取 Therapeutics Data Commons 数据集，按具体任务的数据划分和评测指标比较模型。|K-Dense · Drug Discovery|MIT|
 |[roda-open-data](third_party/awslabs/hcls-agent-skills/skills/roda-open-data/SKILL.md)|在 AWS 开放数据登记库查找科研数据集。|AWS HCLS|MIT-0|
 |[rxnorm-query](https://github.com/QSong-github/DrugClaw/blob/bc7b93ede2159e505e4e5b431ed75316913fa6f3/skills/drug_ontology/rxnorm/SKILL.md) ↗|在 RxNorm 中规范化药名并查找对应编码。|DrugClaw|授权未明确|
+|[tiledbvcf](third_party/K-Dense-AI/scientific-agent-skills/skills/tiledbvcf/SKILL.md)|用 TileDB-VCF 存储和检索已有的基因组变异记录。|K-Dense AI|MIT|
 |[tooluniverse-bioinformatics-resource-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-bioinformatics-resource-discovery/SKILL.md)|根据分析任务寻找可用的软件、数据库、API 或教学资料。|ToolUniverse|Apache-2.0|
 |[tooluniverse-dataset-discovery](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-dataset-discovery/SKILL.md)|根据研究问题定位公开数据集并核对其元数据。|ToolUniverse|Apache-2.0|
 
@@ -2204,7 +2310,7 @@
 |[design-ngs-analysis](https://openai.com/business/plugins/ngs-analysis-workbench/) ↗|根据研究问题与现有数据规划测序分析。|NGS Analysis Workbench|提供方条款|
 |[dnanexus-integration](third_party/K-Dense-AI/scientific-agent-skills/skills/dnanexus-integration/SKILL.md)|管理 DNAnexus 云端的数据与分析流程。|K-Dense AI|MIT|
 |[flow-bio](third_party/ClawBio/ClawBio/skills/flow-bio/SKILL.md)|查询 Flow.bio 平台上的项目、样本和分析流程。|ClawBio|MIT|
-|[galaxy-bridge](third_party/ClawBio/ClawBio/skills/galaxy-bridge/SKILL.md)|在 Galaxy 中查找工具和流程模板，包括 Nanopore 长读长组装。|ClawBio|MIT|
+|[galaxy-bridge](third_party/ClawBio/ClawBio/skills/galaxy-bridge/SKILL.md)|按分析任务检索 Galaxy 工具和工作流。|ClawBio|MIT|
 |[illumina-bridge](third_party/ClawBio/ClawBio/skills/illumina-bridge/SKILL.md)|导入 Illumina DRAGEN 输出，衔接本地分析。|ClawBio|MIT|
 |[latchbio-integration](third_party/K-Dense-AI/scientific-agent-skills/skills/latchbio-integration/SKILL.md)|在 Latch 平台管理可复现的生信工作流和数据。|K-Dense AI|MIT|
 |[next-steps](third_party/devxia/pie-protein-design-skills/skills/next-steps/SKILL.md)|按设计流程当前进度识别后续任务。|PIE Protein Design|MIT|
@@ -2213,10 +2319,10 @@
 |[ngs-analysis-router](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-analysis-router/SKILL.md) ↗|根据输入文件和研究问题匹配相应的测序分析流程。|NGS Analysis|授权未明确|
 |[ngs-analysis-workbench](https://openai.com/business/plugins/ngs-analysis-workbench/) ↗|在 NGS 分析工作台选择数据解读、方案设计或运行任务。|NGS Analysis Workbench|提供方条款|
 |[periodic-summary](third_party/devxia/pie-protein-design-skills/skills/periodic-summary/SKILL.md)|汇总设计任务阶段进度与阶段性结果。|PIE Protein Design|MIT|
-|[polars-bio](third_party/K-Dense-AI/scientific-agent-skills/skills/polars-bio/SKILL.md)|用 Polars 处理基因组区间的重叠、邻近和覆盖度等计算。|K-Dense AI|Apache-2.0|
-|[polars-bio](third_party/ClawBio/ClawBio/skills/polars-bio/SKILL.md)|用 Polars 执行基因组区间运算，支持读取 Hi-C 接触对文件。|ClawBio|Apache-2.0|
 |[quickstart-guide](third_party/devxia/pie-protein-design-skills/skills/quickstart-guide/SKILL.md)|浏览 PIE 的蛋白设计入门流程。|PIE Protein Design|MIT|
 |[repro-enforcer](third_party/ClawBio/ClawBio/skills/repro-enforcer/SKILL.md)|将分析环境、流程与依赖整理成可复现的计算包。|ClawBio|MIT|
+|[rfd4-proteina-campaign](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-campaign/SKILL.md)|汇总多轮 RFD4-Proteina 设计、预测和指标的来源记录。|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
+|[rfd4-proteina-package](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-package/SKILL.md)|汇集设计结构、回折结果、筛选条件和评分，打包为归档文件。|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
 |[run-ngs-analysis](https://openai.com/business/plugins/ngs-analysis-workbench/) ↗|检查计算环境与测序流程的匹配情况并管理分析任务。|NGS Analysis Workbench|提供方条款|
 |[tooluniverse-data-wrangling](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-data-wrangling/SKILL.md)|对科研数据表做字段整理、转换、合并和质量检查。|ToolUniverse|Apache-2.0|
 |[tooluniverse-nfcore-pipelines](third_party/mims-harvard/ToolUniverse/skills/tooluniverse-nfcore-pipelines/SKILL.md)|查找 nf-core 生信流程，整理输入要求与结果。|ToolUniverse|Apache-2.0|
@@ -2254,13 +2360,13 @@
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[aeon](third_party/K-Dense-AI/scientific-agent-skills/skills/aeon/SKILL.md)|用 aeon 分析时间序列，处理分类、聚类和预测任务。|K-Dense AI|BSD-3-Clause|
-|[arbor](third_party/K-Dense-AI/scientific-agent-skills/skills/arbor/SKILL.md)|通过重复评价和假设树迭代比较研究方案与模型实验。|K-Dense AI|MIT|
+|[arbor](third_party/K-Dense-AI/scientific-agent-skills/skills/arbor/SKILL.md)|用 Arbor 假设树记录研究假设，按统一指标比较多轮实验。|K-Dense AI|MIT|
 |[cuequivariance](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cuequivariance/SKILL.md)|使用 NVIDIA 的等变运算库表示和计算分子模型中的张量。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[cuequivariance-jax](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cuequivariance-jax/SKILL.md)|在 JAX 中使用 NVIDIA 等变张量计算库构建模型。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[cuequivariance-torch](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cuequivariance-torch/SKILL.md)|将 NVIDIA 等变张量计算模块接入 PyTorch 模型。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[geomaster](third_party/K-Dense-AI/scientific-agent-skills/skills/geomaster/SKILL.md)|分析遥感、地理信息和空间统计数据。|K-Dense AI|MIT|
 |[ml-researcher](third_party/awslabs/hcls-agent-skills/skills/ml-researcher/SKILL.md)|为医疗和生命科学数据设计机器学习实验与评测。|AWS HCLS|MIT-0|
-|[protenix-training](third_party/devxia/pie-protein-design-skills/skills/protenix-training/SKILL.md)|整理 Protenix 训练或微调所需的数据、模型与运行参数。|PIE Protein Design|MIT|
+|[protenix-training](third_party/devxia/pie-protein-design-skills/skills/protenix-training/SKILL.md)|训练或微调 Protenix 结构预测模型。|PIE Protein Design|MIT|
 |[pufferlib](third_party/K-Dense-AI/scientific-agent-skills/skills/pufferlib/SKILL.md)|使用 PufferLib 管理强化学习环境与训练评估。|K-Dense AI|MIT|
 |[pymoo](third_party/K-Dense-AI/scientific-agent-skills/skills/pymoo/SKILL.md)|进行单目标或多目标优化与帕累托解分析。|K-Dense AI|Apache-2.0|
 |[pytorch-lightning](third_party/K-Dense-AI/scientific-agent-skills/skills/pytorch-lightning/SKILL.md)|组织深度学习模型训练、验证和检查点。|K-Dense AI|Apache-2.0|
@@ -2276,7 +2382,7 @@
 </details>
 
 <details>
-<summary><strong>模型部署与计算环境</strong> (100)</summary>
+<summary><strong>模型部署与计算环境</strong> (103)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -2289,15 +2395,18 @@
 |[config-management](third_party/devxia/pie-protein-design-skills/skills/config-management/SKILL.md)|维护蛋白设计工作流的配置和参数。|PIE Protein Design|MIT|
 |[credentials](third_party/google-deepmind/science-skills/skills/credentials/SKILL.md)|核对科研服务所需的访问配置及其可用状态。|DeepMind Science|Apache-2.0|
 |[cupotential-install](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/cupotential-install/SKILL.md)|配置 cuPotential 和所需的计算环境。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
+|[dpdisp-submit](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdisp-submit/SKILL.md)|用 DPDispatcher 在本地计算机或集群上提交并跟踪计算任务。|Computational Chemistry|LGPL-3.0-or-later|
 |[error-recovery](third_party/devxia/pie-protein-design-skills/skills/error-recovery/SKILL.md)|诊断蛋白设计任务的失败原因和可恢复步骤。|PIE Protein Design|MIT|
 |[get-available-resources](third_party/K-Dense-AI/scientific-agent-skills/skills/get-available-resources/SKILL.md)|检查可用 CPU、GPU、内存与存储资源。|K-Dense AI|MIT|
 |[host-and-share-remote-tool](third_party/mims-harvard/ToolUniverse/skills/host-and-share-remote-tool/SKILL.md)|配置 ToolUniverse 远程工具的托管与共享。|ToolUniverse|Apache-2.0|
 |[hpc-run](third_party/matsunagalab/mdclaw/skills/hpc-run/SKILL.md)|使用 Slurm 管理 MDClaw 集群计算任务和状态。|MDClaw|MIT|
 |[install-guide](third_party/devxia/pie-protein-design-skills/skills/install-guide/SKILL.md)|查询蛋白设计工具的安装要求及环境准备说明。|PIE Protein Design|MIT|
+|[kermt-monitor](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-monitor/SKILL.md)|检查 KERMT 预训练与微调作业的运行状态。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[kermt-setup](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/kermt-setup/SKILL.md)|配置 KERMT 的依赖、模型与运行环境。|NVIDIA BioNeMo|CC BY 4.0 + Apache-2.0|
 |[modal](third_party/K-Dense-AI/scientific-agent-skills/skills/modal/SKILL.md)|管理 Modal 云端计算环境、函数和任务资源。|K-Dense AI|Apache-2.0|
 |[ngs-runtime-env](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/ngs-analysis/skills/ngs-runtime-env/SKILL.md) ↗|检查测序分析所需的计算环境与依赖。|NGS Analysis|授权未明确|
 |[optimize-for-gpu](third_party/K-Dense-AI/scientific-agent-skills/skills/optimize-for-gpu/SKILL.md)|评估计算任务的 GPU 适配与性能优化方式。|K-Dense AI|MIT|
+|[platforms-performance](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/platforms-performance/SKILL.md) ↗|比较 OpenMM 的计算平台与模拟性能。|OpenMM · AREX|多种许可|
 |[pyrosetta-setup](third_party/ekko8600/enzyme_design_harness/src/enzyme_core/skills/utilities/pyrosetta-setup/SKILL.md)|检查 PyRosetta 的安装、授权和初始化状态，排查运行环境问题。|Enzyme Design Harness|Apache-2.0|
 |[research-router-skill](https://github.com/openai/plugins/blob/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/life-science-research/skills/research-router-skill/SKILL.md) ↗|识别生命科学研究问题并匹配所需的检索及分析技能。|Life Sciences Research|授权未明确|
 |[rfd4-proteina-setup](third_party/NVIDIA-BioNeMo/bionemo-agent-toolkit/skills/bionemo-agent-toolkit/skills/rfd4-proteina-setup/SKILL.md)|准备 RFD4-Proteina 及其依赖、权重和运行环境。|NVIDIA BioNeMo|CC BY 4.0 + BSD-3|
@@ -2437,12 +2546,13 @@
 </details>
 
 <details>
-<summary><strong>科研写作与同行评审</strong> (19)</summary>
+<summary><strong>科研写作与同行评审</strong> (20)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[hypogenic](third_party/K-Dense-AI/scientific-agent-skills/skills/hypogenic/SKILL.md)|规划并核查由标注数据驱动的假设生成和评价任务。|K-Dense AI|MIT|
 |[hypothesis-generation](third_party/K-Dense-AI/scientific-agent-skills/skills/hypothesis-generation/SKILL.md)|依据现有证据提出研究假设及可检验的预测。|K-Dense AI|MIT|
+|[md-report](third_party/matsunagalab/mdclaw/skills/md-report/SKILL.md)|汇总已有 MDClaw 结果，记录计算历史并编写方法说明或准备数据存档。|MDClaw|MIT|
 |[nature_polishing](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/nature_polishing/SKILL.md) ↗|润色科研英文，核对论文表达和段落衔接。|VenusFactory2|VenusFactory 非商业|
 |[nature_writing](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/nature_writing/SKILL.md) ↗|按研究论文的叙述结构组织科学问题、结果与讨论。|VenusFactory2|VenusFactory 非商业|
 |[paper-narrative](third_party/HughYau/AcademicForge/skills/claude-science/paper-narrative/SKILL.md)|组织科研论文的研究问题、证据顺序和结论。|AcademicForge|Apache-2.0|
@@ -2464,7 +2574,7 @@
 </details>
 
 <details>
-<summary><strong>科学绘图与报告</strong> (16)</summary>
+<summary><strong>科学绘图与报告</strong> (17)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -2484,6 +2594,7 @@
 |[scientific-visualization](third_party/HughYau/AcademicForge/skills/scientific-visualization/SKILL.md)|绘制可用于科研报告和论文的统计图与多面板图。|AcademicForge|MIT|
 |[seaborn](https://github.com/ai4protein/VenusFactory2/blob/7febdd6afbc76d9fd90e414406875e84685895f5/src/agent/skills/seaborn/SKILL.md) ↗|用 Seaborn 绘制分布、分组比较、相关性与热图。|VenusFactory2|VenusFactory 非商业|
 |[seaborn](third_party/K-Dense-AI/scientific-agent-skills/skills/seaborn/SKILL.md)|用 Seaborn 绘制分布、分组比较、相关性与热图。|K-Dense AI|BSD-3-Clause|
+|[spectrum-atlas](third_party/ESRShbb/MedChemSkills/skills/spectrum-atlas/SKILL.md)|将已审核的波谱和色谱图编排成可编辑的 Word 图册。|MedChemSkills|MIT|
 
 </details>
 
@@ -2526,7 +2637,7 @@
 </details>
 
 <details>
-<summary><strong>通用数据处理</strong> (18)</summary>
+<summary><strong>通用数据处理</strong> (19)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -2538,6 +2649,7 @@
 |[data-context-extractor](third_party/anthropics/knowledge-work-plugins/data/skills/data-context-extractor/SKILL.md)|提取数据结构与业务背景。|Anthropic|Apache-2.0|
 |[data-extractor](third_party/ClawBio/ClawBio/skills/data-extractor/SKILL.md)|从科研图中提取数值。|ClawBio|MIT|
 |[data-visualization](third_party/anthropics/knowledge-work-plugins/data/skills/data-visualization/SKILL.md)|将数据转换为图表。|Anthropic|Apache-2.0|
+|[dpdata-cli](third_party/jinzhezenggroup/computational-chemistry-agent-skills/tools/dpdata-cli/SKILL.md)|用 dpdata 在不同原子模拟文件格式之间转换数据。|Computational Chemistry|LGPL-3.0|
 |[explore-data](third_party/anthropics/knowledge-work-plugins/data/skills/explore-data/SKILL.md)|探索数据分布和异常。|Anthropic|Apache-2.0|
 |[matlab](third_party/K-Dense-AI/scientific-agent-skills/skills/matlab/SKILL.md)|使用 MATLAB 进行数值计算。|K-Dense AI|MIT|
 |[polars](https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/polars/SKILL.md) ↗|用 Polars 查询与转换数据表。|K-Dense AI|单项条款|
@@ -2749,7 +2861,7 @@
 </details>
 
 <details>
-<summary><strong>软件开发与工程</strong> (72)</summary>
+<summary><strong>软件开发与工程</strong> (73)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -2776,6 +2888,7 @@
 |[debug-zoom-integration](third_party/anthropics/knowledge-work-plugins/partner-built/zoom-plugin/skills/debug-zoom-integration/SKILL.md)|诊断 Zoom 集成问题。|Anthropic|MIT|
 |[deploy-checklist](third_party/anthropics/knowledge-work-plugins/engineering/skills/deploy-checklist/SKILL.md)|整理部署检查清单。|Anthropic|Apache-2.0|
 |[design-mcp-workflow](third_party/anthropics/knowledge-work-plugins/partner-built/zoom-plugin/skills/design-mcp-workflow/SKILL.md)|规划设计工具的 MCP 工作流。|Anthropic|MIT|
+|[development-extensions](https://github.com/VectorSpaceLab/AREX-Skill/blob/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6/skills/repositories/repo-skills/openmm/sub-skills/development-extensions/SKILL.md) ↗|了解 OpenMM 分子模拟扩展的开发方式。|OpenMM · AREX|多种许可|
 |[documentation](third_party/anthropics/knowledge-work-plugins/engineering/skills/documentation/SKILL.md)|编写技术说明。|Anthropic|Apache-2.0|
 |[incident-response](third_party/anthropics/knowledge-work-plugins/engineering/skills/incident-response/SKILL.md)|协调故障响应与记录。|Anthropic|Apache-2.0|
 |[meeting-sdk/linux](third_party/anthropics/knowledge-work-plugins/partner-built/zoom-plugin/skills/meeting-sdk/linux/SKILL.md)|集成 Linux 版会议 SDK。|Anthropic|MIT|
@@ -3027,12 +3140,11 @@
 </details>
 
 <details>
-<summary><strong>其他学科与工具</strong> (16)</summary>
+<summary><strong>其他学科与工具</strong> (15)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
 |[astropy](third_party/K-Dense-AI/scientific-agent-skills/skills/astropy/SKILL.md)|用 Astropy 处理天文数据和坐标。|K-Dense AI|BSD-3-Clause|
-|[cantera](third_party/K-Dense-AI/scientific-agent-skills/skills/cantera/SKILL.md)|用 Cantera 模拟化学反应和热力学。|K-Dense AI|MIT|
 |[cirq](third_party/K-Dense-AI/scientific-agent-skills/skills/cirq/SKILL.md)|用 Cirq 构建量子电路。|K-Dense AI|Apache-2.0|
 |[consciousness-council](third_party/K-Dense-AI/scientific-agent-skills/skills/consciousness-council/SKILL.md)|从多个视角分析决策取舍。|K-Dense AI|MIT|
 |[dhdna-profiler](third_party/K-Dense-AI/scientific-agent-skills/skills/dhdna-profiler/SKILL.md)|用 DHDNA 框架梳理推理和写作风格。|K-Dense AI|MIT|
