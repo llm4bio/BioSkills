@@ -2,9 +2,9 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Search all entries](https://llm4bio.github.io/skills/?group=all) · [Peptide guide](PEPTIDES.md) · [Sources and licenses](THIRD_PARTY_NOTICES.md)
 
-**1,397 research entries** across 16 areas of bioinformatics, protein science and drug discovery, plus **501 general tools**. Browse all 1,898 entries below by task.
+**1,398 research entries** across 16 areas of bioinformatics, protein science and drug discovery, plus **501 general tools**. Browse all 1,899 entries below by task.
 
-Open a name to read the guide. This repository contains **1,420 `SKILL.md` files** and 17 workflow or method documents. **↗** marks 461 index entries with a link to the upstream file, provider or source notes.
+Open a name to read the guide. This repository contains **1,421 `SKILL.md` files** and 17 workflow or method documents. **↗** marks 461 index entries with a link to the upstream file, provider or source notes.
 
 ## Find a protein skill
 
@@ -19,7 +19,7 @@ Task names jump to the tables below. Counts open the searchable directory with r
 
 ## Browse by area
 
-[Structural biology](#area-structure) (120) · [Protein design](#area-design) (93) · [Protein sequences](#area-proteins) (61) · [Peptide chemistry](#area-peptides) (86)
+[Structural biology](#area-structure) (121) · [Protein design](#area-design) (93) · [Protein sequences](#area-proteins) (61) · [Peptide chemistry](#area-peptides) (86)
 
 [Sequencing & genomes](#area-genomics) (69) · [Genetics & evolution](#area-genetics) (69) · [RNA & epigenomics](#area-transcriptomics) (57) · [Single cell & spatial](#area-cells) (29)
 
@@ -142,7 +142,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 </details>
 
 <details>
-<summary><strong>Model quality &amp; confidence</strong> (25)</summary>
+<summary><strong>Model quality &amp; confidence</strong> (26)</summary>
 
 |Name|Function|Source|License|
 |---|---|---|---|
@@ -161,6 +161,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 |[molclaw-post-docking-evaluation](third_party/InternScience/MolClaw/skills/L2_workflows/08-post-docking-evaluation.md) · Workflow|Deep evaluation of existing docking results: EquiScore rescoring, interaction-visualizer analysis (primary), ProLIF batch fingerprint analysis (supplement), multi-method consensus ranking, and preliminary SAR analysis.|MolClaw|MIT|
 |[molclaw-protein-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-metrics/SKILL.md)|Evaluate protein structure quality and design metrics.|MolClaw|MIT|
 |[mosaic](third_party/Mistletoe-git/protein-binder-design-skills/skills/mosaic/SKILL.md)|Read a completed Mosaic objective trace alongside independent evidence.|Protein Binder Design|MIT|
+|[posebusters](skills/posebusters/SKILL.md)|Check ligand and cyclic peptide bond geometry, clashes and protein overlap with PoseBusters across poses or movie frames.|LLM4Bio|MIT|
 |[protein-design-workflow](third_party/Mistletoe-git/protein-binder-design-skills/skills/protein-design-workflow/SKILL.md)|Review a pocket through target preparation, sequence inspection, model-confidence evaluation and results reporting.|Protein Binder Design|MIT|
 |[protein-qc](third_party/Mistletoe-git/protein-binder-design-skills/skills/protein-qc/SKILL.md)|Inspect sequence properties, interface confidence and structural agreement as separate quantities.|Protein Binder Design|MIT|
 |[protein-qc](third_party/adaptyvbio/protein-design-skills/skills/protein-qc/SKILL.md)|Quality control metrics and filtering thresholds for protein design.|Proteinbase|MIT|
@@ -3055,7 +3056,7 @@ Each record appears once under a primary task. Expand a task to see the names, f
 
 ### Directory format
 
-Of the 1,898 records in [directory.json](directory.json), 1,874 are skills, 7 are support guides, 15 are workflows and 2 are methods. The 1,420 `SKILL.md` files include 1,414 skills and six support guides. [skills/](skills/) holds 86 original guides and [third_party/](third_party/) holds 1,334 upstream `SKILL.md` files. [catalog.json](catalog.json) describes the original peptide collection.
+Of the 1,899 records in [directory.json](directory.json), 1,875 are skills, 7 are support guides, 15 are workflows and 2 are methods. The 1,421 `SKILL.md` files include 1,415 skills and six support guides. [skills/](skills/) holds 87 original guides and [third_party/](third_party/) holds 1,334 upstream `SKILL.md` files. [catalog.json](catalog.json) describes the original peptide collection.
 
 Use `id` to identify a record and `source` to look up the publisher and pinned revision. The optional `file` points to the copy here, `path` locates the upstream file, and `relatedURL` points to a related resource. The `related` array marks secondary uses among the task tags. The website reads the same data.
 

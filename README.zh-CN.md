@@ -2,9 +2,9 @@
 
 [English](README.md) · **简体中文** · [搜索全部条目](https://llm4bio.github.io/skills/?group=all) · [多肽指南](PEPTIDES.zh-CN.md) · [来源与许可](THIRD_PARTY_NOTICES.md)
 
-按研究任务查找生物信息学、蛋白质科学和药物研发技能。下方列出 **1,397 条科研记录**，涵盖 16 个研究方向，另有 **501 条通用工具记录**，共 1,898 条。
+按研究任务查找生物信息学、蛋白质科学和药物研发技能。下方列出 **1,398 条科研记录**，涵盖 16 个研究方向，另有 **501 条通用工具记录**，共 1,899 条。
 
-点击名称查看原文。仓库包含 **1,420 个 `SKILL.md` 文件**和 17 份工作流或方法文档。带 **↗** 的 461 条为仅索引记录，点击可查看上游文件、提供方页面或来源说明。
+点击名称查看原文。仓库包含 **1,421 个 `SKILL.md` 文件**和 17 份工作流或方法文档。带 **↗** 的 461 条为仅索引记录，点击可查看上游文件、提供方页面或来源说明。
 
 ## 蛋白研究常用任务
 
@@ -19,7 +19,7 @@
 
 ## 按研究方向浏览
 
-[结构生物学](#area-structure) (120) · [蛋白设计](#area-design) (93) · [蛋白质与序列](#area-proteins) (61) · [多肽化学信息学](#area-peptides) (86)
+[结构生物学](#area-structure) (121) · [蛋白设计](#area-design) (93) · [蛋白质与序列](#area-proteins) (61) · [多肽化学信息学](#area-peptides) (86)
 
 [测序与基因组](#area-genomics) (69) · [遗传与群体进化](#area-genetics) (69) · [转录与表观组](#area-transcriptomics) (57) · [单细胞与空间组](#area-cells) (29)
 
@@ -142,7 +142,7 @@
 </details>
 
 <details>
-<summary><strong>结构评估与置信度</strong> (25)</summary>
+<summary><strong>结构评估与置信度</strong> (26)</summary>
 
 |名称|功能|来源|许可|
 |---|---|---|---|
@@ -161,6 +161,7 @@
 |[molclaw-post-docking-evaluation](third_party/InternScience/MolClaw/skills/L2_workflows/08-post-docking-evaluation.md) · 工作流|按对接重评分、相互作用指纹及构效关系复核已有对接结果。|MolClaw|MIT|
 |[molclaw-protein-metrics](third_party/InternScience/MolClaw/skills/L1_tools/molclaw-protein-metrics/SKILL.md)|计算蛋白结构和候选设计的质量指标。|MolClaw|MIT|
 |[mosaic](third_party/Mistletoe-git/protein-binder-design-skills/skills/mosaic/SKILL.md)|将已有 Mosaic 优化曲线与独立验证证据进行对照。|Protein Binder Design|MIT|
+|[posebusters](skills/posebusters/SKILL.md)|用 PoseBusters 逐一检查配体和环肽的成键几何、原子冲突及蛋白重叠，支持批量构象和视频逐帧质检。|LLM4Bio|MIT|
 |[protein-design-workflow](third_party/Mistletoe-git/protein-binder-design-skills/skills/protein-design-workflow/SKILL.md)|从口袋与受体准备开始，核对序列、预测置信度和报告中的证据。|Protein Binder Design|MIT|
 |[protein-qc](third_party/Mistletoe-git/protein-binder-design-skills/skills/protein-qc/SKILL.md)|检查候选蛋白序列性质、预测界面质量及结构一致性。|Protein Binder Design|MIT|
 |[protein-qc](third_party/adaptyvbio/protein-design-skills/skills/protein-qc/SKILL.md)|检查候选蛋白序列性质、预测界面质量及结构一致性。|Proteinbase|MIT|
@@ -3055,7 +3056,7 @@
 
 ### 目录与文件
 
-[directory.json](directory.json) 中共有 1,874 条技能、7 条辅助指南、15 条工作流和 2 条方法记录。1,420 个 `SKILL.md` 文件中，1,414 个是技能，6 个是辅助指南。[skills/](skills/) 存放 86 个原创指南，[third_party/](third_party/) 存放 1,334 个上游 `SKILL.md` 文件。[catalog.json](catalog.json) 记录原创多肽技能的详细信息。
+[directory.json](directory.json) 中共有 1,875 条技能、7 条辅助指南、15 条工作流和 2 条方法记录。1,421 个 `SKILL.md` 文件中，1,415 个是技能，6 个是辅助指南。[skills/](skills/) 存放 87 个原创指南，[third_party/](third_party/) 存放 1,334 个上游 `SKILL.md` 文件。[catalog.json](catalog.json) 记录原创多肽技能的详细信息。
 
 用 `id` 唯一识别记录，按 `source` 查找来源与固定版本。`file` 指向仓库文件，缺失时表示仅收录索引。`path` 是上游文件路径，`relatedURL` 是关联资源，`related` 标出次要用途标签。网页使用同一份目录数据。
 

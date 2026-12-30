@@ -1,0 +1,4 @@
+interface:
+  display_name: "PoseBusters"
+  short_description: "Validate ligand poses and screen structural clashes"
+  default_prompt: "Use $posebusters to check these poses and report every failure."
